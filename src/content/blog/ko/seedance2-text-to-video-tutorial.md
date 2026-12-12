@@ -10,7 +10,7 @@ lang: "ko"
 
 **Seedance 2.0**은 AI 비디오 생성을 '추첨식'에서 '감독급' 제어 가능한 창작으로 이끌며, 텍스트, 이미지, 비디오, 오디오 등 멀티모달 입력을 지원합니다. 본문은 **Seedance 2.0 텍스트-비디오** 생성의 실전 튜토리얼로, 텍스트와 참조 소재를 활용해 제어 가능한 짧은 영상을 만드는 방법을 안내합니다.
 
-**[👉 지금 바로 Seedance 사용하기](https://app.seedance22.com/generate/video-tools/seedance2.0)**
+**[👉 지금 바로 Seedance 사용하기](https://app.seedance22.com/ko/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=ko_blog_detail&utm_content=article_body)**
 
 ![Seedance 2.0 텍스트-비디오 생성](https://img.seedance22.com/aiweb/seedance2-text-to-video-cover.png)
 
@@ -45,4 +45,4 @@ lang: "ko"
 
 위 단계를 따라가면 텍스트에서 비디오까지의 전 과정을 완료할 수 있습니다. 바로 체험해 보고 싶다면 아래 버튼을 클릭하세요.
 
-**[👉 지금 바로 Seedance 사용하기](https://app.seedance22.com/generate/video-tools/seedance2.0)**
+**[👉 지금 바로 Seedance 사용하기](https://app.seedance22.com/ko/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=ko_blog_detail&utm_content=article_body)**

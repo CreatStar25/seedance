@@ -10,7 +10,7 @@ lang: "sv"
 
 **Seedance 2.0** för AI-video från "lotteri" till "regissörskontrollerad" skapelse, med stöd för multimodal input som text, bilder, video och ljud. Den här artikeln är en praktisk handledning för **Seedance 2.0 Text-till-video** som hjälper dig att skapa kontrollerade kortfilmer med text + referensmaterial.
 
-**[👉 Använd Seedance nu](https://app.seedance22.com/generate/video-tools/seedance2.0)**
+**[👉 Använd Seedance nu](https://app.seedance22.com/sv/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=sv_blog_detail&utm_content=article_body)**
 
 ![Seedance 2.0 Text-till-video](https://img.seedance22.com/aiweb/seedance2-text-to-video-cover.png)
 
@@ -45,4 +45,4 @@ Rent **Seedance 2.0 Text-till-video** går också bra: Ange endast textbeskrivni
 
 Genom att följa stegen ovan kan du slutföra hela processen från text till video. Vill du testa direkt, klicka på knappen nedan.
 
-**[👉 Använd Seedance nu](https://app.seedance22.com/generate/video-tools/seedance2.0)**
+**[👉 Använd Seedance nu](https://app.seedance22.com/sv/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=sv_blog_detail&utm_content=article_body)**

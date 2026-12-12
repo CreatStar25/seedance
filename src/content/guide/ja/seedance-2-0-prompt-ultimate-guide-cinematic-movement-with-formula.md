@@ -125,5 +125,5 @@ Seedance 2.0は時系列を理解できます。カメラの変化を物語の�
 これらのテクニックをマスターすれば、Seedance 2.0を熟練して使いこなせるようになります。さっそく最初の「映画級」ショットを生成してみましょう！
 
 <div style="text-align:center; margin: 2rem 0;">
-  <a href="https://app.seedance22.com/ja/generate/video-tools/seedance/" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2rem; background: linear-gradient(135deg, #ec4899 0%, #8b5cf6 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 14px rgba(236,72,153,0.4);">Seedance 2.0を使い始める</a>
+  <a href="https://app.seedance22.com/ja/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=ja_guide_detail&utm_content=article_body" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2rem; background: linear-gradient(135deg, #ec4899 0%, #8b5cf6 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 14px rgba(236,72,153,0.4);">Seedance 2.0を使い始める</a>
 </div>

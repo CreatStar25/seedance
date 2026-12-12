@@ -90,81 +90,6 @@
       "intro": "پلتفرم یکپارچه تولید ویدئو چندوجهی با هوش مصنوعی. کنترل در سطح کارگردان و کیفیت سینمایی برای خالقان.",
       "email": "starwk@gmx.com"
     },
-    "ai_tools": {
-      "title": "ابزارهای هوش مصنوعی",
-      "links": [
-        {
-          "label": "LimaxAI",
-          "href": "https://www.limaxai.com/"
-        },
-        {
-          "label": "Suno",
-          "href": "https://suno.hk/"
-        },
-        {
-          "label": "deepseek 4",
-          "href": "https://deepseek4.hk/"
-        },
-        {
-          "label": "Notebooklm",
-          "href": "https://notebooklm.vip/"
-        },
-        {
-          "label": "Openclaw",
-          "href": "https://openclawd.hk/"
-        },
-        {
-          "label": "Gemini 3.0",
-          "href": "https://gemini3.hk/"
-        }
-      ]
-    },
-    "ai_video": {
-      "title": "ویدیوی هوش مصنوعی",
-      "links": [
-        {
-          "label": "Seedance 2.0",
-          "href": "https://seedance22.com/"
-        },
-        {
-          "label": "Seedance 1.5",
-          "href": "https://seedance2.hk/"
-        },
-        {
-          "label": "Veo 3",
-          "href": "https://veo3.hk/"
-        },
-        {
-          "label": "HappyHorse1.0",
-          "href": "https://happyhorse.fans/"
-        },
-        {
-          "label": "HappyHorse2.0",
-          "href": "https://happy-horse.hk/"
-        }
-      ]
-    },
-    "ai_image": {
-      "title": "تصویر هوش مصنوعی",
-      "links": [
-        {
-          "label": "Midjourney",
-          "href": "https://midjourney.cfd"
-        },
-        {
-          "label": "Nano Banana Pro",
-          "href": "https://nanobanana-pro.vip"
-        },
-        {
-          "label": "Nano Banana 2",
-          "href": "https://nanobananapro.hk"
-        },
-        {
-          "label": "Nano Banana 3",
-          "href": "https://nanobanana3.top"
-        }
-      ]
-    },
     "company": {
       "title": "شرکت",
       "links": [
@@ -186,24 +111,7 @@
         }
       ]
     },
-    "copyright": "© 2026 Seedance AI. تمامی حقوق محفوظ است.",
-    "ai_music": {
-      "title": "موسیقی هوش مصنوعی",
-      "links": [
-        {
-          "label": "Suno",
-          "href": "https://sunoai.me/"
-        },
-        {
-          "label": "SunoHK",
-          "href": "https://suno.hk/"
-        },
-        {
-          "label": "Udio",
-          "href": "https://udio.hk/"
-        }
-      ]
-    }
+    "copyright": "© 2026 Seedance AI. تمامی حقوق محفوظ است."
   },
   "features": {
     "title": "چرا Seedance 2.0؟",

@@ -32,5 +32,5 @@ Bu ne anlama geliyor? Eğer "Kadın bir kafede gülerek 'Bugün hava gerçekten 
 Bu teknikleri öğrendikten sonra yaygın hataların %80'inden kaçınabilirsiniz ve ürettiğiniz videoların kalitesi önemli ölçüde artacaktır. Daha önce başka AI video üretimi araçları kullandıysanız Seedance 2.0'u kullandığınızda çalışma verimliliğinizin önemli ölçüde arttığını fark edeceksiniz.
 
 <div style="text-align:center; margin: 2rem 0;">
-  <a href="https://app.seedance22.com/tr/generate/video-tools/seedance/" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2rem; background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 14px rgba(245,87,108,0.4);">Seedance 2.0'u kullanmaya başlayın</a>
+  <a href="https://app.seedance22.com/tr/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=tr_guide_detail&utm_content=article_body" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2rem; background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 14px rgba(245,87,108,0.4);">Seedance 2.0'u kullanmaya başlayın</a>
 </div>

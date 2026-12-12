@@ -21,12 +21,12 @@ export interface InternalLink {
 const topicRules: Array<[string, RegExp]> = [
   ['updates', /(?:2-5|2-1|launch|release|upgrade|update|preview|version)/],
   ['prompt-camera', /(?:prompt|camera|movement|director|physics|cinematic)/],
-  ['multimodal', /(?:multimodal|reference|multi-shot|multi-image|consistency|batch|asset)/],
+  ['multimodal', /(?:multimodal|reference|multi-shot|multi-image|consistency|voice|troubleshooting|batch|asset)/],
   ['use-cases', /(?:vlog|comic|advert|\bad\b|storytelling|live-action)/],
   ['quality-features', /(?:quality|feature|model|world-leading|beyond|generation)/],
-  ['access-platform', /(?:official|website|platform|entry|china)/],
-  ['comparison', /(?:\bvs\b|comparison|sundance|sandance|gemini|correction)/],
-  ['tutorial', /(?:tutorial|how-to|manual|usage|three-step|complete|tips)/],
+  ['access-platform', /(?:official|website|platform|entry|china|pricing|price|free)/],
+  ['comparison', /(?:\bvs\b|comparison|pricing|kling|veo|sundance|sandance|gemini|correction)/],
+  ['tutorial', /(?:tutorial|how-to|manual|usage|three-step|complete|tips|troubleshooting)/],
 ];
 
 const stopWords = new Set([

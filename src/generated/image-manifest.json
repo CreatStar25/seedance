@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T09:03:15.278Z",
+  "generatedAt": "2026-12-12T11:07:26.989Z",
   "images": {
     "https://img.seedance22.com/aiweb/seedance-260522-1.png": {
       "src": "/_responsive-images/db14b9ea648c5147-1530.webp",
@@ -156,24 +156,6 @@
       "srcset": "/_responsive-images/2837f37cb7bc06df-480.webp 480w, /_responsive-images/2837f37cb7bc06df-768.webp 768w, /_responsive-images/2837f37cb7bc06df-952.webp 952w",
       "width": 952,
       "height": 916
-    },
-    "https://img.seedance22.com/seedance/avatar1.webp": {
-      "src": "/_responsive-images/042da5e041439c92-200.webp",
-      "srcset": "/_responsive-images/042da5e041439c92-200.webp 200w",
-      "width": 200,
-      "height": 200
-    },
-    "https://img.seedance22.com/seedance/avatar2.webp": {
-      "src": "/_responsive-images/76a5625140ca0e2e-200.webp",
-      "srcset": "/_responsive-images/76a5625140ca0e2e-200.webp 200w",
-      "width": 200,
-      "height": 200
-    },
-    "https://img.seedance22.com/seedance/avatar3.webp": {
-      "src": "/_responsive-images/84441f925dccf967-200.webp",
-      "srcset": "/_responsive-images/84441f925dccf967-200.webp 200w",
-      "width": 200,
-      "height": 200
     },
     "https://img.seedance22.com/seedance/eedance-2-0-cover-1.png": {
       "src": "/_responsive-images/1c538f14eb4b2d48-900.webp",

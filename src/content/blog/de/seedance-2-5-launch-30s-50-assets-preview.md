@@ -16,7 +16,7 @@ Am 23. Juni auf der Volcano Engine FORCE 2026: **Seedance 2.5** debütiert mit *
 Dieses **Seedance-Tutorial** erklärt die drei Kern-Upgrades mit offiziellen Demos.
 
 <div style="text-align:center; margin: 2rem 0;">
-  <a href="https://app.seedance22.com/de/generate/video-tools/seedance/" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2.5rem; background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 20px rgba(99,102,241,0.4);">Mit Seedance starten</a>
+  <a href="https://app.seedance22.com/de/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=de_blog_detail&utm_content=article_body" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2.5rem; background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 20px rgba(99,102,241,0.4);">Mit Seedance starten</a>
 </div>
 
 ## Drei Kern-Upgrades
@@ -78,7 +78,7 @@ Vor dem Rollout: **Seedance chinesische Version**-Generator zum Testen.
 Seedance testen? Button unten.
 
 <div style="text-align:center; margin: 2rem 0;">
-  <a href="https://app.seedance22.com/de/generate/video-tools/seedance/" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2.5rem; background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 20px rgba(99,102,241,0.4);">Mit Seedance starten</a>
+  <a href="https://app.seedance22.com/de/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=de_blog_detail&utm_content=article_body" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2.5rem; background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 20px rgba(99,102,241,0.4);">Mit Seedance starten</a>
 </div>
 
 **Suche**: Seedance 2.5, Seedance Tutorial, Seedance chinesische Version

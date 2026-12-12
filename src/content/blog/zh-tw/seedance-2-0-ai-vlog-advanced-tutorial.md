@@ -16,7 +16,7 @@ lang: "zh-tw"
 以下按步驟說明。若只想先進生成頁，可直接點按鈕。
 
 <div style="text-align:center; margin: 2rem 0;">
-  <a href="https://app.seedance22.com/zh-tw/generate/video-tools/seedance/" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2.5rem; background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 20px rgba(99,102,241,0.4);">開始使用Seedance 2.0</a>
+  <a href="https://app.seedance22.com/zh-tw/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=zh-tw_blog_detail&utm_content=article_body" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2.5rem; background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 20px rgba(99,102,241,0.4);">開始使用Seedance 2.0</a>
 </div>
 
 ## 一、先做分鏡腳本
@@ -94,7 +94,7 @@ AI 影片最怕每鏡臉部不一致。沒有現成角色圖時，先用文生�
 可在站點上傳分鏡與人設試生成，支援多語介面。
 
 <div style="text-align:center; margin: 2rem 0;">
-  <a href="https://app.seedance22.com/zh-tw/generate/video-tools/seedance/" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2.5rem; background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 20px rgba(99,102,241,0.4);">開始使用Seedance 2.0</a>
+  <a href="https://app.seedance22.com/zh-tw/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=zh-tw_blog_detail&utm_content=article_body" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2.5rem; background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 20px rgba(99,102,241,0.4);">開始使用Seedance 2.0</a>
 </div>
 
 ****相關檢索**：Seedance 2.0、Seedance 教程、Seedance 中文版、AI vlog、全能參考模式。**

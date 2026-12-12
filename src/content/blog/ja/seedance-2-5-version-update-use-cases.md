@@ -89,7 +89,7 @@ lang: "ja"
 テーマ、参照素材、最初のプロンプトがそろったら、まず短いテストカットを作り、人物、商品、画風を確認してから全体へ広げます。
 
 <div style="text-align:center; margin:2.5rem 0;">
-  <a href="https://app.seedance22.com/ja/generate/video-tools/seedance/" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding:1rem 2rem; background:linear-gradient(135deg,#7c3aed 0%,#ec4899 55%,#f59e0b 100%); color:#fff; font-weight:800; font-size:1.125rem; border-radius:9999px; text-decoration:none; box-shadow:0 10px 30px rgba(124,58,237,.35);">Seedanceを使い始める</a>
+  <a href="https://app.seedance22.com/ja/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=ja_blog_detail&utm_content=article_body" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding:1rem 2rem; background:linear-gradient(135deg,#7c3aed 0%,#ec4899 55%,#f59e0b 100%); color:#fff; font-weight:800; font-size:1.125rem; border-radius:9999px; text-decoration:none; box-shadow:0 10px 30px rgba(124,58,237,.35);">Seedanceを使い始める</a>
 </div>
 
 Seedance 2.5を生かす鍵は、明確なプロンプト、整った参照素材、丁寧な確認です。小さなカットに分け、優先順位を明示し、少しずつ複雑にすると安定した結果につながります。

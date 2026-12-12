@@ -10,7 +10,7 @@ lang: "ja"
 
 **Seedance 2.0** は、AI動画生成を「ガチャ」から「ディレクター級」の制御可能な創作へと進化させ、テキスト、画像、動画、音声のマルチモーダル入力をサポートします。本記事は **Seedance 2.0 テキストから動画生成** の実践チュートリアルであり、文字と参照素材を組み合わせて制御可能なショート動画を作成する方法を解説します。
 
-**[👉 Seedanceを今すぐ使う](https://app.seedance22.com/generate/video-tools/seedance2.0)**
+**[👉 Seedanceを今すぐ使う](https://app.seedance22.com/ja/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=ja_blog_detail&utm_content=article_body)**
 
 ![Seedance 2.0 テキストから動画生成](https://img.seedance22.com/aiweb/seedance2-text-to-video-cover.png)
 
@@ -45,4 +45,4 @@ lang: "ja"
 
 以上の手順に従えば、テキストから動画までの全工程を完了できます。今すぐ体験したい方は、以下のボタンをクリックしてください。
 
-**[👉 Seedanceを今すぐ使う](https://app.seedance22.com/generate/video-tools/seedance2.0)**
+**[👉 Seedanceを今すぐ使う](https://app.seedance22.com/ja/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=ja_blog_detail&utm_content=article_body)**

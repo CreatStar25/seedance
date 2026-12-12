@@ -10,7 +10,7 @@ lang: "de"
 
 **Seedance 2.0** führt die KI-Videoerstellung von der "Zufallsgenerierung" in die Ära der "regisseurgesteuerten" Kontrolle und unterstützt multimodale Eingaben wie Text, Bilder, Videos und Audio. Dieser Artikel ist ein praktisches Tutorial für **Seedance 2.0 Text-zu-Video**, das dir hilft, mit Text + Referenzmaterial kontrollierbare Kurzvideos zu erstellen.
 
-**[👉 Jetzt Seedance nutzen](https://app.seedance22.com/generate/video-tools/seedance2.0)**
+**[👉 Jetzt Seedance nutzen](https://app.seedance22.com/de/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=de_blog_detail&utm_content=article_body)**
 
 ![Seedance 2.0 Text-zu-Video](https://img.seedance22.com/aiweb/seedance2-text-to-video-cover.png)
 
@@ -45,4 +45,4 @@ Auch reine **Seedance 2.0 Text-zu-Video**-Generierung ist möglich: Nur Textbesc
 
 Folge den oben genannten Schritten, um den gesamten Workflow von Text zu Video abzuschließen. Um sofort loszulegen, klicke auf den Button unten.
 
-**[👉 Jetzt Seedance nutzen](https://app.seedance22.com/generate/video-tools/seedance2.0)**
+**[👉 Jetzt Seedance nutzen](https://app.seedance22.com/de/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=de_blog_detail&utm_content=article_body)**

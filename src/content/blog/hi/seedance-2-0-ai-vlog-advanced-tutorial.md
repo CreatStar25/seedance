@@ -16,7 +16,7 @@ lang: "hi"
 नीचे के चरणों का पालन करें। जनरेटर पर सीधे जाने के लिए बटन दबाएँ।
 
 <div style="text-align:center; margin: 2rem 0;">
-  <a href="https://app.seedance22.com/hi/generate/video-tools/seedance/" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2.5rem; background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 20px rgba(99,102,241,0.4);">Seedance 2.0 का उपयोग शुरू करें</a>
+  <a href="https://app.seedance22.com/hi/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=hi_blog_detail&utm_content=article_body" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2.5rem; background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 20px rgba(99,102,241,0.4);">Seedance 2.0 का उपयोग शुरू करें</a>
 </div>
 
 ## 1. टेबल स्टोरीबोर्ड
@@ -94,7 +94,7 @@ PNG/JPG स्टोरीबोर्ड स्क्रीनशॉट के 
 साइट पर स्टोरीबोर्ड और कैरेक्टर अपलोड करके आज़माएँ।
 
 <div style="text-align:center; margin: 2rem 0;">
-  <a href="https://app.seedance22.com/hi/generate/video-tools/seedance/" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2.5rem; background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 20px rgba(99,102,241,0.4);">Seedance 2.0 का उपयोग शुरू करें</a>
+  <a href="https://app.seedance22.com/hi/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=hi_blog_detail&utm_content=article_body" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2.5rem; background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 20px rgba(99,102,241,0.4);">Seedance 2.0 का उपयोग शुरू करें</a>
 </div>
 
 ****खोज**: Seedance 2.0, Seedance ट्यूटोरियल, AI vlog, एनिमेटेड शॉर्ट, Full Reference।**

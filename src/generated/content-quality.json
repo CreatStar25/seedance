@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-11T09:03:15.159Z",
+  "generatedAt": "2026-12-12T11:07:26.867Z",
   "policyVersion": 2,
   "summary": {
-    "total": 911,
-    "indexable": 883,
+    "total": 959,
+    "indexable": 931,
     "noindex": 28
   },
   "entries": {
@@ -215,6 +215,16 @@
         "characters": 2718,
         "headings": 15,
         "substantialParagraphs": 18
+      }
+    },
+    "blog/ar/seedance-2-5-vs-2-0-pricing-comparison-guide": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 402,
+        "characters": 1990,
+        "headings": 10,
+        "substantialParagraphs": 13
       }
     },
     "blog/ar/seedance2-ai-video-generator-guide": {
@@ -477,6 +487,16 @@
         "substantialParagraphs": 18
       }
     },
+    "blog/de/seedance-2-5-vs-2-0-pricing-comparison-guide": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 385,
+        "characters": 2186,
+        "headings": 10,
+        "substantialParagraphs": 12
+      }
+    },
     "blog/de/seedance2-ai-video-generator-guide": {
       "indexable": true,
       "reasons": [],
@@ -734,6 +754,16 @@
         "words": 868,
         "characters": 4673,
         "headings": 15,
+        "substantialParagraphs": 18
+      }
+    },
+    "blog/en/seedance-2-5-vs-2-0-pricing-comparison-guide": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 901,
+        "characters": 4797,
+        "headings": 10,
         "substantialParagraphs": 18
       }
     },
@@ -995,6 +1025,16 @@
         "characters": 3562,
         "headings": 15,
         "substantialParagraphs": 18
+      }
+    },
+    "blog/es/seedance-2-5-vs-2-0-pricing-comparison-guide": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 508,
+        "characters": 2644,
+        "headings": 10,
+        "substantialParagraphs": 12
       }
     },
     "blog/es/seedance2-ai-video-generator-guide": {
@@ -1259,6 +1299,16 @@
         "substantialParagraphs": 18
       }
     },
+    "blog/fa/seedance-2-5-vs-2-0-pricing-comparison-guide": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 456,
+        "characters": 2039,
+        "headings": 10,
+        "substantialParagraphs": 12
+      }
+    },
     "blog/fa/seedance2-ai-video-generator-guide": {
       "indexable": true,
       "reasons": [],
@@ -1517,6 +1567,16 @@
         "characters": 3436,
         "headings": 15,
         "substantialParagraphs": 18
+      }
+    },
+    "blog/fr/seedance-2-5-vs-2-0-pricing-comparison-guide": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 481,
+        "characters": 2448,
+        "headings": 10,
+        "substantialParagraphs": 12
       }
     },
     "blog/fr/seedance2-ai-video-generator-guide": {
@@ -1781,6 +1841,16 @@
         "substantialParagraphs": 18
       }
     },
+    "blog/hi/seedance-2-5-vs-2-0-pricing-comparison-guide": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 453,
+        "characters": 2037,
+        "headings": 10,
+        "substantialParagraphs": 12
+      }
+    },
     "blog/hi/seedance2-ai-video-generator-guide": {
       "indexable": true,
       "reasons": [],
@@ -2039,6 +2109,16 @@
         "characters": 3316,
         "headings": 15,
         "substantialParagraphs": 18
+      }
+    },
+    "blog/id/seedance-2-5-vs-2-0-pricing-comparison-guide": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 399,
+        "characters": 2109,
+        "headings": 10,
+        "substantialParagraphs": 11
       }
     },
     "blog/id/seedance2-ai-video-generator-guide": {
@@ -2303,6 +2383,16 @@
         "substantialParagraphs": 18
       }
     },
+    "blog/it/seedance-2-5-vs-2-0-pricing-comparison-guide": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 414,
+        "characters": 2114,
+        "headings": 10,
+        "substantialParagraphs": 12
+      }
+    },
     "blog/it/seedance2-ai-video-generator-guide": {
       "indexable": true,
       "reasons": [],
@@ -2563,6 +2653,16 @@
         "substantialParagraphs": 18
       }
     },
+    "blog/ja/seedance-2-5-vs-2-0-pricing-comparison-guide": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 521,
+        "characters": 1606,
+        "headings": 10,
+        "substantialParagraphs": 16
+      }
+    },
     "blog/ja/seedance2-ai-video-generator-guide": {
       "indexable": true,
       "reasons": [],
@@ -2820,6 +2920,16 @@
         "words": 539,
         "characters": 1629,
         "headings": 15,
+        "substantialParagraphs": 18
+      }
+    },
+    "blog/ko/seedance-2-5-vs-2-0-pricing-comparison-guide": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 432,
+        "characters": 1555,
+        "headings": 10,
         "substantialParagraphs": 18
       }
     },
@@ -3085,6 +3195,16 @@
         "substantialParagraphs": 18
       }
     },
+    "blog/ms/seedance-2-5-vs-2-0-pricing-comparison-guide": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 395,
+        "characters": 2195,
+        "headings": 10,
+        "substantialParagraphs": 11
+      }
+    },
     "blog/ms/seedance2-ai-video-generator-guide": {
       "indexable": true,
       "reasons": [],
@@ -3345,6 +3465,16 @@
         "characters": 3322,
         "headings": 15,
         "substantialParagraphs": 18
+      }
+    },
+    "blog/nl/seedance-2-5-vs-2-0-pricing-comparison-guide": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 383,
+        "characters": 2094,
+        "headings": 10,
+        "substantialParagraphs": 11
       }
     },
     "blog/nl/seedance2-ai-video-generator-guide": {
@@ -3609,6 +3739,16 @@
         "substantialParagraphs": 18
       }
     },
+    "blog/pl/seedance-2-5-vs-2-0-pricing-comparison-guide": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 393,
+        "characters": 2095,
+        "headings": 10,
+        "substantialParagraphs": 10
+      }
+    },
     "blog/pl/seedance2-ai-video-generator-guide": {
       "indexable": true,
       "reasons": [],
@@ -3867,6 +4007,16 @@
         "characters": 3252,
         "headings": 15,
         "substantialParagraphs": 18
+      }
+    },
+    "blog/pt/seedance-2-5-vs-2-0-pricing-comparison-guide": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 423,
+        "characters": 2117,
+        "headings": 10,
+        "substantialParagraphs": 11
       }
     },
     "blog/pt/seedance2-ai-video-generator-guide": {
@@ -4131,6 +4281,16 @@
         "substantialParagraphs": 18
       }
     },
+    "blog/ro/seedance-2-5-vs-2-0-pricing-comparison-guide": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 397,
+        "characters": 2105,
+        "headings": 10,
+        "substantialParagraphs": 11
+      }
+    },
     "blog/ro/seedance2-ai-video-generator-guide": {
       "indexable": true,
       "reasons": [],
@@ -4389,6 +4549,16 @@
         "characters": 3251,
         "headings": 15,
         "substantialParagraphs": 18
+      }
+    },
+    "blog/ru/seedance-2-5-vs-2-0-pricing-comparison-guide": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 423,
+        "characters": 2354,
+        "headings": 10,
+        "substantialParagraphs": 12
       }
     },
     "blog/ru/seedance2-ai-video-generator-guide": {
@@ -4653,6 +4823,16 @@
         "substantialParagraphs": 18
       }
     },
+    "blog/sv/seedance-2-5-vs-2-0-pricing-comparison-guide": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 381,
+        "characters": 1999,
+        "headings": 10,
+        "substantialParagraphs": 11
+      }
+    },
     "blog/sv/seedance2-ai-video-generator-guide": {
       "indexable": true,
       "reasons": [],
@@ -4911,6 +5091,16 @@
         "characters": 2954,
         "headings": 15,
         "substantialParagraphs": 18
+      }
+    },
+    "blog/th/seedance-2-5-vs-2-0-pricing-comparison-guide": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 517,
+        "characters": 2223,
+        "headings": 10,
+        "substantialParagraphs": 10
       }
     },
     "blog/th/seedance2-ai-video-generator-guide": {
@@ -5175,6 +5365,16 @@
         "substantialParagraphs": 18
       }
     },
+    "blog/tr/seedance-2-5-vs-2-0-pricing-comparison-guide": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 384,
+        "characters": 2124,
+        "headings": 10,
+        "substantialParagraphs": 10
+      }
+    },
     "blog/tr/seedance2-ai-video-generator-guide": {
       "indexable": true,
       "reasons": [],
@@ -5437,6 +5637,16 @@
         "substantialParagraphs": 18
       }
     },
+    "blog/uk/seedance-2-5-vs-2-0-pricing-comparison-guide": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 381,
+        "characters": 2088,
+        "headings": 10,
+        "substantialParagraphs": 10
+      }
+    },
     "blog/uk/seedance2-ai-video-generator-guide": {
       "indexable": true,
       "reasons": [],
@@ -5695,6 +5905,16 @@
         "characters": 2918,
         "headings": 15,
         "substantialParagraphs": 18
+      }
+    },
+    "blog/vi/seedance-2-5-vs-2-0-pricing-comparison-guide": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 552,
+        "characters": 2242,
+        "headings": 10,
+        "substantialParagraphs": 12
       }
     },
     "blog/vi/seedance2-ai-video-generator-guide": {
@@ -5957,6 +6177,16 @@
         "substantialParagraphs": 19
       }
     },
+    "blog/zh-cn/seedance-2-5-vs-2-0-pricing-comparison-guide": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 1210,
+        "characters": 2501,
+        "headings": 10,
+        "substantialParagraphs": 20
+      }
+    },
     "blog/zh-cn/seedance2-ai-video-generator-guide": {
       "indexable": true,
       "reasons": [],
@@ -6217,6 +6447,16 @@
         "substantialParagraphs": 18
       }
     },
+    "blog/zh-tw/seedance-2-5-vs-2-0-pricing-comparison-guide": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 839,
+        "characters": 1876,
+        "headings": 10,
+        "substantialParagraphs": 19
+      }
+    },
     "blog/zh-tw/seedance2-ai-video-generator-guide": {
       "indexable": true,
       "reasons": [],
@@ -6367,6 +6607,16 @@
         "substantialParagraphs": 9
       }
     },
+    "guide/ar/seedance-2-5-multimodal-reference-voice-troubleshooting": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 261,
+        "characters": 1260,
+        "headings": 5,
+        "substantialParagraphs": 9
+      }
+    },
     "guide/ar/seedance2-batch-object-generation-tips": {
       "indexable": true,
       "reasons": [],
@@ -6485,6 +6735,16 @@
         "characters": 2069,
         "headings": 5,
         "substantialParagraphs": 11
+      }
+    },
+    "guide/de/seedance-2-5-multimodal-reference-voice-troubleshooting": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 266,
+        "characters": 1454,
+        "headings": 5,
+        "substantialParagraphs": 10
       }
     },
     "guide/de/seedance2-batch-object-generation-tips": {
@@ -6607,6 +6867,16 @@
         "substantialParagraphs": 11
       }
     },
+    "guide/en/seedance-2-5-multimodal-reference-voice-troubleshooting": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 705,
+        "characters": 3767,
+        "headings": 6,
+        "substantialParagraphs": 17
+      }
+    },
     "guide/en/seedance2-batch-object-generation-tips": {
       "indexable": true,
       "reasons": [],
@@ -6723,6 +6993,16 @@
       "metrics": {
         "words": 404,
         "characters": 1933,
+        "headings": 5,
+        "substantialParagraphs": 11
+      }
+    },
+    "guide/es/seedance-2-5-multimodal-reference-voice-troubleshooting": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 344,
+        "characters": 1749,
         "headings": 5,
         "substantialParagraphs": 11
       }
@@ -6853,6 +7133,16 @@
         "substantialParagraphs": 3
       }
     },
+    "guide/fa/seedance-2-5-multimodal-reference-voice-troubleshooting": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 304,
+        "characters": 1303,
+        "headings": 5,
+        "substantialParagraphs": 9
+      }
+    },
     "guide/fa/seedance2-batch-object-generation-tips": {
       "indexable": true,
       "reasons": [],
@@ -6973,6 +7263,16 @@
         "substantialParagraphs": 11
       }
     },
+    "guide/fr/seedance-2-5-multimodal-reference-voice-troubleshooting": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 309,
+        "characters": 1585,
+        "headings": 5,
+        "substantialParagraphs": 10
+      }
+    },
     "guide/fr/seedance2-batch-object-generation-tips": {
       "indexable": true,
       "reasons": [],
@@ -7081,6 +7381,16 @@
         "characters": 1774,
         "headings": 5,
         "substantialParagraphs": 9
+      }
+    },
+    "guide/hi/seedance-2-5-multimodal-reference-voice-troubleshooting": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 292,
+        "characters": 1330,
+        "headings": 5,
+        "substantialParagraphs": 11
       }
     },
     "guide/hi/seedance2-batch-object-generation-tips": {
@@ -7203,6 +7513,16 @@
         "substantialParagraphs": 9
       }
     },
+    "guide/id/seedance-2-5-multimodal-reference-voice-troubleshooting": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 273,
+        "characters": 1402,
+        "headings": 5,
+        "substantialParagraphs": 10
+      }
+    },
     "guide/id/seedance2-batch-object-generation-tips": {
       "indexable": true,
       "reasons": [],
@@ -7319,6 +7639,16 @@
       "metrics": {
         "words": 363,
         "characters": 1982,
+        "headings": 5,
+        "substantialParagraphs": 11
+      }
+    },
+    "guide/it/seedance-2-5-multimodal-reference-voice-troubleshooting": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 279,
+        "characters": 1418,
         "headings": 5,
         "substantialParagraphs": 11
       }
@@ -7443,6 +7773,16 @@
         "substantialParagraphs": 11
       }
     },
+    "guide/ja/seedance-2-5-multimodal-reference-voice-troubleshooting": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 379,
+        "characters": 1115,
+        "headings": 5,
+        "substantialParagraphs": 12
+      }
+    },
     "guide/ja/seedance2-batch-object-generation-tips": {
       "indexable": true,
       "reasons": [],
@@ -7563,6 +7903,16 @@
         "substantialParagraphs": 11
       }
     },
+    "guide/ko/seedance-2-5-multimodal-reference-voice-troubleshooting": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 308,
+        "characters": 1100,
+        "headings": 5,
+        "substantialParagraphs": 12
+      }
+    },
     "guide/ko/seedance2-batch-object-generation-tips": {
       "indexable": true,
       "reasons": [],
@@ -7681,6 +8031,16 @@
         "characters": 1807,
         "headings": 5,
         "substantialParagraphs": 9
+      }
+    },
+    "guide/ms/seedance-2-5-multimodal-reference-voice-troubleshooting": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 265,
+        "characters": 1417,
+        "headings": 5,
+        "substantialParagraphs": 10
       }
     },
     "guide/ms/seedance2-batch-object-generation-tips": {
@@ -7809,6 +8169,16 @@
         "substantialParagraphs": 3
       }
     },
+    "guide/nl/seedance-2-5-multimodal-reference-voice-troubleshooting": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 264,
+        "characters": 1403,
+        "headings": 5,
+        "substantialParagraphs": 10
+      }
+    },
     "guide/nl/seedance2-batch-object-generation-tips": {
       "indexable": true,
       "reasons": [],
@@ -7935,6 +8305,16 @@
         "substantialParagraphs": 3
       }
     },
+    "guide/pl/seedance-2-5-multimodal-reference-voice-troubleshooting": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 269,
+        "characters": 1356,
+        "headings": 5,
+        "substantialParagraphs": 10
+      }
+    },
     "guide/pl/seedance2-batch-object-generation-tips": {
       "indexable": true,
       "reasons": [],
@@ -8051,6 +8431,16 @@
       "metrics": {
         "words": 395,
         "characters": 1915,
+        "headings": 5,
+        "substantialParagraphs": 11
+      }
+    },
+    "guide/pt/seedance-2-5-multimodal-reference-voice-troubleshooting": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 283,
+        "characters": 1393,
         "headings": 5,
         "substantialParagraphs": 11
       }
@@ -8181,6 +8571,16 @@
         "substantialParagraphs": 3
       }
     },
+    "guide/ro/seedance-2-5-multimodal-reference-voice-troubleshooting": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 275,
+        "characters": 1383,
+        "headings": 5,
+        "substantialParagraphs": 10
+      }
+    },
     "guide/ro/seedance2-batch-object-generation-tips": {
       "indexable": true,
       "reasons": [],
@@ -8299,6 +8699,16 @@
         "characters": 1989,
         "headings": 5,
         "substantialParagraphs": 9
+      }
+    },
+    "guide/ru/seedance-2-5-multimodal-reference-voice-troubleshooting": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 289,
+        "characters": 1530,
+        "headings": 5,
+        "substantialParagraphs": 11
       }
     },
     "guide/ru/seedance2-batch-object-generation-tips": {
@@ -8427,6 +8837,16 @@
         "substantialParagraphs": 3
       }
     },
+    "guide/sv/seedance-2-5-multimodal-reference-voice-troubleshooting": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 268,
+        "characters": 1355,
+        "headings": 5,
+        "substantialParagraphs": 9
+      }
+    },
     "guide/sv/seedance2-batch-object-generation-tips": {
       "indexable": true,
       "reasons": [],
@@ -8543,6 +8963,16 @@
       "metrics": {
         "words": 416,
         "characters": 1644,
+        "headings": 5,
+        "substantialParagraphs": 9
+      }
+    },
+    "guide/th/seedance-2-5-multimodal-reference-voice-troubleshooting": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 356,
+        "characters": 1497,
         "headings": 5,
         "substantialParagraphs": 9
       }
@@ -8665,6 +9095,16 @@
         "characters": 1808,
         "headings": 5,
         "substantialParagraphs": 9
+      }
+    },
+    "guide/tr/seedance-2-5-multimodal-reference-voice-troubleshooting": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 262,
+        "characters": 1416,
+        "headings": 5,
+        "substantialParagraphs": 11
       }
     },
     "guide/tr/seedance2-batch-object-generation-tips": {
@@ -8793,6 +9233,16 @@
         "substantialParagraphs": 3
       }
     },
+    "guide/uk/seedance-2-5-multimodal-reference-voice-troubleshooting": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 262,
+        "characters": 1365,
+        "headings": 5,
+        "substantialParagraphs": 10
+      }
+    },
     "guide/uk/seedance2-batch-object-generation-tips": {
       "indexable": true,
       "reasons": [],
@@ -8911,6 +9361,16 @@
         "characters": 1619,
         "headings": 5,
         "substantialParagraphs": 9
+      }
+    },
+    "guide/vi/seedance-2-5-multimodal-reference-voice-troubleshooting": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 356,
+        "characters": 1421,
+        "headings": 5,
+        "substantialParagraphs": 10
       }
     },
     "guide/vi/seedance2-batch-object-generation-tips": {
@@ -9033,6 +9493,16 @@
         "substantialParagraphs": 9
       }
     },
+    "guide/zh-cn/seedance-2-5-multimodal-reference-voice-troubleshooting": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 966,
+        "characters": 1901,
+        "headings": 6,
+        "substantialParagraphs": 18
+      }
+    },
     "guide/zh-cn/seedance2-batch-object-generation-tips": {
       "indexable": true,
       "reasons": [],
@@ -9151,6 +9621,16 @@
         "characters": 409,
         "headings": 5,
         "substantialParagraphs": 5
+      }
+    },
+    "guide/zh-tw/seedance-2-5-multimodal-reference-voice-troubleshooting": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 661,
+        "characters": 1348,
+        "headings": 6,
+        "substantialParagraphs": 15
       }
     },
     "guide/zh-tw/seedance2-batch-object-generation-tips": {

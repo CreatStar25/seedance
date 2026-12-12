@@ -9,7 +9,7 @@ lang: "nl"
 
 **Seedance 2.0** brengt AI-videocreatie van 'gacha' naar 'regisseursniveau' controle, met ondersteuning voor multimodale input zoals tekst, afbeeldingen, video en audio. Dit is een praktische handleiding voor **Seedance 2.0 Tekst-naar-Video**, om je te helpen gecontroleerde korte video's te maken met tekst + referentiemateriaal.
 
-**[👉 Gebruik Seedance Nu](https://app.seedance22.com/generate/video-tools/seedance2.0)**
+**[👉 Gebruik Seedance Nu](https://app.seedance22.com/nl/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=nl_blog_detail&utm_content=article_body)**
 
 ![Seedance 2.0 Tekst-naar-Video](https://img.seedance22.com/aiweb/seedance2-text-to-video-cover.png)
 
@@ -44,4 +44,4 @@ Pure **Seedance 2.0 Tekst-naar-Video** is ook mogelijk: voer alleen een tekstbes
 
 Volg de bovenstaande stappen om het volledige proces van tekst naar video te doorlopen. Klik op de onderstaande knop om het direct uit te proberen.
 
-**[👉 Gebruik Seedance Nu](https://app.seedance22.com/generate/video-tools/seedance2.0)**
+**[👉 Gebruik Seedance Nu](https://app.seedance22.com/nl/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=nl_blog_detail&utm_content=article_body)**

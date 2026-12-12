@@ -9,13 +9,13 @@ lang: "en"
 
 **How to use Seedance 2.0**? It's ByteDance's multimodal video generation model, available on JIMENG for image-to-video, text-to-video, camera movement, and audiovisual control. This article is a **complete beginner's tutorial for Seedance 2.0**.
 
-**[👉 Use Seedance Now](https://app.seedance22.com/generate/video-tools/seedance2.0)**
+**[👉 Use Seedance Now](https://app.seedance22.com/en/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=en_blog_detail&utm_content=article_body)**
 
 ![How to use Seedance 2.0](https://img.seedance22.com/aiweb/seedance2-how-to-use-cover.png)
 
 ## 1. Access
 
-JIMENG is the complete platform for **Seedance 2.0**. One-click access: https://app.seedance22.com/generate/video-tools/seedance2.0
+JIMENG is the complete platform for **Seedance 2.0**. One-click access: https://app.seedance22.com/en/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=en_blog_detail&utm_content=article_body
 
 ## 2. Two Modes
 
@@ -32,4 +32,4 @@ JIMENG is the complete platform for **Seedance 2.0**. One-click access: https://
 
 Follow this **How to use Seedance 2.0** tutorial to go from zero to a finished video. To try it immediately, click the button below.
 
-**[👉 Use Seedance Now](https://app.seedance22.com/generate/video-tools/seedance2.0)**
+**[👉 Use Seedance Now](https://app.seedance22.com/en/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=en_blog_detail&utm_content=article_body)**

@@ -9,13 +9,13 @@ lang: "sv"
 
 **Hur använder man Seedance 2.0**? Det är Bytes multimodella videogenereringsmodell, tillgänglig på JiMeng för att skapa video från bilder eller text, samt kontrollera kamerarörelser och ljud-bild-synk. Det här är en **komplett nybörjarguide för Seedance 2.0**.
 
-**[👉 Använd Seedance nu](https://app.seedance22.com/generate/video-tools/seedance2.0)**
+**[👉 Använd Seedance nu](https://app.seedance22.com/sv/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=sv_blog_detail&utm_content=article_body)**
 
 ![Hur använder man Seedance 2.0](https://img.seedance22.com/aiweb/seedance2-how-to-use-cover.png)
 
 ## 1. Åtkomst
 
-JiMeng är den fullständiga plattformen för **Seedance 2.0**. Direktlänk: https://app.seedance22.com/generate/video-tools/seedance2.0
+JiMeng är den fullständiga plattformen för **Seedance 2.0**. Direktlänk: https://app.seedance22.com/sv/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=sv_blog_detail&utm_content=article_body
 
 ## 2. Två lägen
 
@@ -32,4 +32,4 @@ JiMeng är den fullständiga plattformen för **Seedance 2.0**. Direktlänk: htt
 
 Följ denna guide om **hur man använder Seedance 2.0** för att gå från noll till färdig video. Vill du testa direkt, klicka på knappen nedan.
 
-**[👉 Använd Seedance nu](https://app.seedance22.com/generate/video-tools/seedance2.0)**
+**[👉 Använd Seedance nu](https://app.seedance22.com/sv/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=sv_blog_detail&utm_content=article_body)**

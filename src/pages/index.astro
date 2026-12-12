@@ -1,4 +1,5 @@
 ---
+import { getCollection } from 'astro:content';
 import { languages } from '../i18n/locales';
 import SEOHead from '../components/SEOHead.astro';
 import Header from '../components/Header.astro';
@@ -7,9 +8,37 @@ import PersistLang from '../components/PersistLang.astro';
 import { loadTranslations } from '../i18n/loadTranslations';
 import ResponsiveImage from '../components/ResponsiveImage.astro';
 import { updateHomeVersion } from '../i18n/homeTranslations';
+import HeroPromptBox from '../components/HeroPromptBox.astro';
+import Seedance25HomeSections from '../components/Seedance25HomeSections.astro';
+import { getSeedance25HomePack } from '../i18n/seedance25Home';
+import { getHomePillarArticles } from '../utils/homePillarLinks';
+import { buildAppUrl } from '../utils/appUrl';
 
 const { lang = 'en' } = Astro.params;
 const t = updateHomeVersion(await loadTranslations(lang));
+const pack = getSeedance25HomePack(lang);
+const allGuides = await getCollection('guide');
+const allBlogs = await getCollection('blog');
+const pillarArticles = getHomePillarArticles(lang, allGuides, allBlogs);
+
+const showcaseVideoUrls = [
+  'https://img.seedance22.com/aiweb/seedance2-0-demo-1.mp4',
+  'https://img.seedance22.com/aiweb/seedance2-0-demo-2.mp4',
+  'https://img.seedance22.com/aiweb/seedance2-0-demo-3.mp4',
+  'https://img.seedance22.com/aiweb/seedance2-0-demo-4.mp4',
+];
+const showcaseVideos = showcaseVideoUrls.map((contentUrl, idx) => ({
+  name: pack.showcaseVideos[idx]?.name ?? `Seedance 2.5 Demo ${idx + 1}`,
+  description: pack.showcaseVideos[idx]?.description ?? t.seo.description,
+  thumbnailUrl: 'https://img.seedance22.com/aiweb/seedance2-260812-1.png',
+  contentUrl,
+  uploadDate: '2026-08-12',
+}));
+
+const heroAppUrl = buildAppUrl(lang, { pageType: 'home', placement: 'hero' });
+const t2vAppUrl = buildAppUrl(lang, { pageType: 'home', placement: 'text_to_video' });
+const i2vAppUrl = buildAppUrl(lang, { pageType: 'home', placement: 'image_to_video' });
+const toolsAppUrl = buildAppUrl(lang, { pageType: 'home', placement: 'ai_tools' });
 ---
 
 <html lang={lang} dir={['ar','fa'].includes(lang) ? 'rtl' : 'ltr'} class="scroll-smooth" data-lang={lang}>
@@ -64,10 +93,11 @@ const t = updateHomeVersion(await loadTranslations(lang));
       lang={lang} 
       image="https://img.seedance22.com/aiweb/seedance2-260812-1.png"
       schemaType="faq"
-      faqs={t.faq.items.map((item: any) => ({
+      faqs={pack.faqs.map((item) => ({
         question: item.q,
         answer: item.a
       }))}
+      videos={showcaseVideos}
     />
   </head>
   <body class="bg-white text-gray-900 font-sans antialiased selection:bg-yellow-200 selection:text-black">
@@ -96,7 +126,7 @@ const t = updateHomeVersion(await loadTranslations(lang));
           </p>
           
           <div class="flex flex-col sm:flex-row justify-center items-center gap-6">
-            <a href="https://app.seedance22.com/generate/video-tools/seedance2.0" target="_blank" rel="noopener noreferrer" data-cta-placement="hero" class="w-full sm:w-auto px-10 py-4 bg-black text-white rounded-full font-bold text-lg hover:bg-gray-800 hover:scale-105 transition-all shadow-xl hover:shadow-yellow-500/20">
+            <a href={heroAppUrl} target="_blank" rel="noopener noreferrer" data-cta-placement="hero" class="w-full sm:w-auto px-10 py-4 bg-black text-white rounded-full font-bold text-lg hover:bg-gray-800 hover:scale-105 transition-all shadow-xl hover:shadow-yellow-500/20">
               {t.hero.button}
             </a>
             <p class="text-sm font-semibold text-gray-500 flex items-center gap-2">
@@ -107,6 +137,8 @@ const t = updateHomeVersion(await loadTranslations(lang));
               {t.hero.users}
             </p>
           </div>
+
+          <HeroPromptBox lang={lang} promptBox={pack.promptBox} />
 
           <div class="mt-20 p-2 bg-gray-900/5 rounded-3xl backdrop-blur-sm max-w-5xl mx-auto">
              <div class="rounded-2xl border-4 border-white shadow-2xl overflow-hidden aspect-[16/9] bg-gray-900 relative group">
@@ -166,7 +198,7 @@ const t = updateHomeVersion(await loadTranslations(lang));
                   {t.product_features?.text_to_video?.bullets?.[2]}
                 </li>
               </ul>
-              <a href="https://app.seedance22.com/generate/video-tools/seedance2.0" target="_blank" rel="noopener noreferrer" data-cta-placement="text_to_video" class="inline-flex items-center justify-center px-8 py-3 bg-black text-white rounded-full font-bold hover:bg-gray-800 transition-all group">
+              <a href={t2vAppUrl} target="_blank" rel="noopener noreferrer" data-cta-placement="text_to_video" class="inline-flex items-center justify-center px-8 py-3 bg-black text-white rounded-full font-bold hover:bg-gray-800 transition-all group">
                 {t.product_features?.text_to_video?.cta}
                 <svg class="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
               </a>
@@ -216,7 +248,7 @@ const t = updateHomeVersion(await loadTranslations(lang));
                   {t.product_features?.image_to_video?.bullets?.[1]}
                 </li>
               </ul>
-              <a href="https://app.seedance22.com/generate/video-tools/seedance2.0" target="_blank" rel="noopener noreferrer" data-cta-placement="image_to_video" class="inline-flex items-center justify-center px-8 py-3 bg-white text-black border border-gray-200 rounded-full font-bold hover:bg-gray-100 transition-all group shadow-sm">
+              <a href={i2vAppUrl} target="_blank" rel="noopener noreferrer" data-cta-placement="image_to_video" class="inline-flex items-center justify-center px-8 py-3 bg-white text-black border border-gray-200 rounded-full font-bold hover:bg-gray-100 transition-all group shadow-sm">
                 {t.product_features?.image_to_video?.cta}
                 <svg class="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
               </a>
@@ -274,7 +306,7 @@ const t = updateHomeVersion(await loadTranslations(lang));
                    <p class="text-sm text-gray-500">{t.product_features?.ai_tools?.cards?.[1]?.desc}</p>
                 </div>
               </div>
-              <a href="https://app.seedance22.com/generate/video-tools/seedance2.0" target="_blank" rel="noopener noreferrer" data-cta-placement="ai_tools" class="inline-flex items-center justify-center px-8 py-3 bg-black text-white rounded-full font-bold hover:bg-gray-800 transition-all group">
+              <a href={toolsAppUrl} target="_blank" rel="noopener noreferrer" data-cta-placement="ai_tools" class="inline-flex items-center justify-center px-8 py-3 bg-black text-white rounded-full font-bold hover:bg-gray-800 transition-all group">
                 {t.product_features?.ai_tools?.cta}
                 <svg class="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
               </a>
@@ -338,43 +370,11 @@ const t = updateHomeVersion(await loadTranslations(lang));
         </div>
       </section>
 
-      <section class="py-32 bg-black text-white rounded-t-[3rem] -mt-10 relative z-10">
-        <div class="max-w-5xl mx-auto px-6">
-          <h2 class="text-4xl md:text-5xl font-black text-center mb-16">{t.comparison.title}</h2>
-          
-          <div class="overflow-x-auto">
-            <table class="w-full text-left border-collapse">
-              <thead>
-                <tr>
-                  <th class="p-6 text-gray-400 font-medium uppercase tracking-wider border-b border-gray-800 w-1/3">{t.comparison.headers[0]}</th>
-                  <th class="p-6 text-yellow-400 font-bold text-xl border-b border-gray-800 w-1/3">{t.comparison.headers[1]}</th>
-                  <th class="p-6 text-gray-500 font-bold border-b border-gray-800 w-1/3">{t.comparison.headers[2]}</th>
-                </tr>
-              </thead>
-              <tbody class="divide-y divide-gray-800">
-                {t.comparison.rows.map((row: any) => (
-                  <tr class="group hover:bg-white/5 transition-colors">
-                    <td class="p-6 font-bold text-white">{row.label}</td>
-                    <td class="p-6 font-medium text-white" set:html={row.us}></td>
-                    <td class="p-6 text-gray-500" set:html={row.others}></td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-        </div>
-      </section>
-
-      <section class="py-32 bg-white">
+      <section class="py-28 bg-white">
         <div class="max-w-7xl mx-auto px-6">
-          <h2 class="text-4xl font-black text-center mb-20">{t.showcase.title}</h2>
+          <h2 class="text-4xl font-black text-center mb-16">{t.showcase.title}</h2>
           <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-            {[
-              'https://img.seedance22.com/aiweb/seedance2-0-demo-1.mp4',
-              'https://img.seedance22.com/aiweb/seedance2-0-demo-2.mp4',
-              'https://img.seedance22.com/aiweb/seedance2-0-demo-3.mp4',
-              'https://img.seedance22.com/aiweb/seedance2-0-demo-4.mp4',
-            ].map((videoSrc, i) => (
+            {showcaseVideoUrls.map((videoSrc, i) => (
               <div data-video-card class="group relative rounded-2xl overflow-hidden aspect-[3/4] bg-gray-900">
                 <video
                   src={videoSrc}
@@ -386,6 +386,7 @@ const t = updateHomeVersion(await loadTranslations(lang));
                 ></video>
                 <button
                   class="play-btn absolute inset-0 flex items-center justify-center cursor-pointer z-10"
+                  aria-label={showcaseVideos[i]?.name}
                   onclick={`this.closest('[data-video-card]').querySelector('video').play().then(()=>this.classList.add('hidden')).catch(()=>{})`}
                 >
                   <div class="w-14 h-14 rounded-full bg-white/25 backdrop-blur-sm flex items-center justify-center transition-all duration-300 hover:bg-white/35 hover:scale-110">
@@ -398,45 +399,13 @@ const t = updateHomeVersion(await loadTranslations(lang));
         </div>
       </section>
 
-      <section class="py-24 bg-yellow-50">
-        <div class="max-w-7xl mx-auto px-6">
-          <h2 class="text-4xl font-black text-center mb-16">{t.testimonials.title}</h2>
-          <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-            {t.testimonials.list.map((item: any, i: number) => (
-              <div class="bg-gray-50 p-8 rounded-3xl border border-gray-100 relative">
-                <svg class="w-10 h-10 text-yellow-300 absolute top-6 left-6 -z-0" fill="currentColor" viewBox="0 0 24 24"><path d="M14.017 21L14.017 18C14.017 16.896 14.389 16.03 15.133 15.401C15.877 14.773 16.924 14.459 18.274 14.459L18.736 14.459L18.736 11.459L18.064 11.459C16.974 11.459 15.897 11.085 14.833 10.338C13.769 9.591 13.044 8.528 12.658 7.149L12.5 6.5L15.5 6.5L15.659 7.426C15.877 8.653 16.38 9.576 17.169 10.194C17.958 10.812 19.096 11.121 20.582 11.121L21 11.121L21 21L14.017 21ZM5.01699 21L5.01699 18C5.01699 16.896 5.389 16.03 6.13299 15.401C6.87699 14.773 7.92399 14.459 9.27399 14.459L9.73599 14.459L9.73599 11.459L9.06399 11.459C7.97399 11.459 6.89699 11.085 5.83299 10.338C4.76899 9.591 4.04399 8.528 3.65799 7.149L3.49999 6.5L6.49999 6.5L6.65899 7.426C6.87699 8.653 7.37999 9.576 8.16899 10.194C8.95799 10.812 10.096 11.121 11.582 11.121L12 11.121L12 21L5.01699 21Z" /></svg>
-                <p class="text-gray-700 italic mb-6 relative z-10">"{item.review}"</p>
-                <div class="flex items-center gap-4">
-                  <ResponsiveImage src={['https://img.seedance22.com/seedance/avatar1.webp','https://img.seedance22.com/seedance/avatar2.webp','https://img.seedance22.com/seedance/avatar3.webp'][i % 3]} sizes="40px" alt={item.author} class="w-10 h-10 rounded-full object-cover" />
-                  <div>
-                    <div class="font-bold text-gray-900">{item.author}</div>
-                    <div class="text-sm text-gray-500">{item.role}</div>
-                  </div>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section class="py-32 bg-white max-w-4xl mx-auto px-6">
-        <h2 class="text-4xl font-black text-center mb-16">{t.faq.title}</h2>
-        <div class="space-y-4">
-          {t.faq.items.map((item: any) => (
-            <details class="group bg-gray-50 rounded-2xl border border-gray-100 overflow-hidden">
-              <summary class="flex justify-between items-center font-bold cursor-pointer list-none p-6 text-lg text-gray-900 hover:bg-gray-100 transition-colors select-none">
-                <span>{item.q}</span>
-                <span class="transition-transform duration-300 group-open:rotate-180 text-yellow-500">
-                  <svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
-                </span>
-              </summary>
-              <div class="text-gray-600 px-6 pb-6 pt-0 leading-relaxed animate-fade-in">
-                <div>{item.a}</div>
-              </div>
-            </details>
-          ))}
-        </div>
-      </section>
+      <Seedance25HomeSections
+        lang={lang}
+        pack={pack}
+        pillarArticles={pillarArticles}
+        guideLabel={t.nav.guide}
+        blogLabel={t.nav.blog}
+      />
 
     </main>
     <Footer lang={lang} t={t} />

@@ -9,13 +9,13 @@ lang: "th"
 
 **วิธีใช้ Seedance 2.0**? มันคือโมเดลสร้างวิดีโอแบบมัลติโมดัลจาก ByteDance ที่สามารถสร้างวิดีโอจากภาพหรือข้อความ พร้อมควบคุมการเคลื่อนกล้องและเสียงกับภาพบนแพลตฟอร์ม จิม่ง (即梦) บทความนี้คือ **คู่มือฉบับสมบูรณ์สำหรับมือใหม่** เกี่ยวกับ **Seedance 2.0**
 
-**[👉 ใช้ Seedance ทันที](https://app.seedance22.com/generate/video-tools/seedance2.0)**
+**[👉 ใช้ Seedance ทันที](https://app.seedance22.com/th/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=th_blog_detail&utm_content=article_body)**
 
 ![วิธีใช้ Seedance 2.0](https://img.seedance22.com/aiweb/seedance2-how-to-use-cover.png)
 
 ## 1. ทางเข้า
 
-จิม่ง (即梦) คือแพลตฟอร์มแบบครบวงจรสำหรับ **Seedance 2.0** ทางเข้าด้วยคลิกเดียว: https://app.seedance22.com/generate/video-tools/seedance2.0
+จิม่ง (即梦) คือแพลตฟอร์มแบบครบวงจรสำหรับ **Seedance 2.0** ทางเข้าด้วยคลิกเดียว: https://app.seedance22.com/th/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=th_blog_detail&utm_content=article_body
 
 ## 2. โหมดสองแบบ
 
@@ -32,4 +32,4 @@ lang: "th"
 
 ทำตาม **คู่มือวิธีใช้ Seedance 2.0** นี้ คุณจะสามารถสร้างวิดีโอได้ตั้งแต่เริ่มต้นจนสำเร็จ หากต้องการทดลองใช้ทันที สามารถคลิกปุ่มด้านล่างได้
 
-**[👉 ใช้ Seedance ทันที](https://app.seedance22.com/generate/video-tools/seedance2.0)**
+**[👉 ใช้ Seedance ทันที](https://app.seedance22.com/th/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=th_blog_detail&utm_content=article_body)**

@@ -27,5 +27,5 @@ Seedance 2.0으로 생성한 많은 영상이 전문성과 영화 같은 질감�
 이 감독급 카메라 테크닉을 마스터하면 Seedance 2.0에서 전문 영화 수준의 영상을 생성할 수 있습니다. 지금 바로 이 기법들을 시도해보고 AI 영상 제작을 다음 단계로 끌어올리세요!
 
 <div style="text-align:center; margin: 2rem 0;">
-  <a href="https://app.seedance22.com/ko/generate/video-tools/seedance/" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2rem; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 14px rgba(102,126,234,0.4);">Seedance 2.0 시작하기</a>
+  <a href="https://app.seedance22.com/ko/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=ko_guide_detail&utm_content=article_body" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2rem; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 14px rgba(102,126,234,0.4);">Seedance 2.0 시작하기</a>
 </div>

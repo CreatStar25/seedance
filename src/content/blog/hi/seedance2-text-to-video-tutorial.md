@@ -9,7 +9,7 @@ lang: "hi"
 
 **Seedance 2.0** AI वीडियो को 'लकी ड्रॉ' से 'डायरेक्टर-लेवल' नियंत्रित रचना में ले आया है, जो टेक्स्ट, इमेज, वीडियो, ऑडियो जैसे मल्टीमॉडल इनपुट को सपोर्ट करता है। यह लेख **Seedance 2.0 टेक्स्ट-टू-वीडियो** का एक प्रैक्टिकल ट्यूटोरियल है, जो आपको टेक्स्ट + रेफरेंस मटेरियल का उपयोग करके नियंत्रित शॉर्ट वीडियो बनाने में मदद करेगा।
 
-**[👉 अभी Seedance का उपयोग करें](https://app.seedance22.com/generate/video-tools/seedance2.0)**
+**[👉 अभी Seedance का उपयोग करें](https://app.seedance22.com/hi/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=hi_blog_detail&utm_content=article_body)**
 
 ![Seedance 2.0 टेक्स्ट-टू-वीडियो](https://img.seedance22.com/aiweb/seedance2-text-to-video-cover.png)
 
@@ -44,4 +44,4 @@ lang: "hi"
 
 उपरोक्त चरणों का पालन करके टेक्स्ट से वीडियो तक का पूरा वर्कफ़्लो पूरा किया जा सकता है। तुरंत अनुभव करने के लिए, नीचे दिए गए बटन पर क्लिक करें।
 
-**[👉 अभी Seedance का उपयोग करें](https://app.seedance22.com/generate/video-tools/seedance2.0)**
+**[👉 अभी Seedance का उपयोग करें](https://app.seedance22.com/hi/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=hi_blog_detail&utm_content=article_body)**

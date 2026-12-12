@@ -16,7 +16,7 @@ Wazige tekst in shorts en live ondertitels breekt het begrip. **Seedance 2.0** v
 De secties hieronder behandelen theorie en knoppen. Gebruik de knop om direct te testen.
 
 <div style="text-align:center; margin: 2rem 0;">
-  <a href="https://app.seedance22.com/nl/generate/video-tools/seedance/" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2.5rem; background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 20px rgba(99,102,241,0.4);">Aan de slag met Seedance 2.0</a>
+  <a href="https://app.seedance22.com/nl/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=nl_blog_detail&utm_content=article_body" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2.5rem; background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 20px rgba(99,102,241,0.4);">Aan de slag met Seedance 2.0</a>
 </div>
 
 ## Kern van tekstrendering in Seedance 2.0
@@ -80,7 +80,7 @@ A: Standaard presets: weinig impact. Max scherpte op schaal: spreiden of segment
 Klaar om te testen? Open de generator via de knop.
 
 <div style="text-align:center; margin: 2rem 0;">
-  <a href="https://app.seedance22.com/nl/generate/video-tools/seedance/" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2.5rem; background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 20px rgba(99,102,241,0.4);">Aan de slag met Seedance 2.0</a>
+  <a href="https://app.seedance22.com/nl/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=nl_blog_detail&utm_content=article_body" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2.5rem; background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 20px rgba(99,102,241,0.4);">Aan de slag met Seedance 2.0</a>
 </div>
 
 **Zoeken**: Seedance 2.0, Seedance tutorial, Seedance Chinese versie, scherpe ondertitels, tekstrendering

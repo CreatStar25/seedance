@@ -9,13 +9,13 @@ lang: "id"
 
 **Bagaimana cara menggunakan Seedance 2.0**? Ini adalah model generasi video multimodal dari ByteDance, tersedia di JIMENG untuk membuat video dari gambar, teks, serta mengontrol pergerakan kamera dan sinkronisasi audio-visual. Artikel ini adalah **tutorial lengkap Seedance 2.0** untuk pemula.
 
-**[👉 Gunakan Seedance Sekarang](https://app.seedance22.com/generate/video-tools/seedance2.0)**
+**[👉 Gunakan Seedance Sekarang](https://app.seedance22.com/id/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=id_blog_detail&utm_content=article_body)**
 
 ![Cara Menggunakan Seedance 2.0](https://img.seedance22.com/aiweb/seedance2-how-to-use-cover.png)
 
 ## 1. Pintu Masuk
 
-JIMENG adalah platform lengkap untuk **Seedance 2.0**. Pintu masuk satu klik: https://app.seedance22.com/generate/video-tools/seedance2.0
+JIMENG adalah platform lengkap untuk **Seedance 2.0**. Pintu masuk satu klik: https://app.seedance22.com/id/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=id_blog_detail&utm_content=article_body
 
 ## 2. Dua Mode
 
@@ -32,4 +32,4 @@ JIMENG adalah platform lengkap untuk **Seedance 2.0**. Pintu masuk satu klik: ht
 
 Ikuti tutorial **cara menggunakan Seedance 2.0** ini untuk membuat video dari nol. Ingin mencoba langsung? Klik tombol di bawah.
 
-**[👉 Gunakan Seedance Sekarang](https://app.seedance22.com/generate/video-tools/seedance2.0)**
+**[👉 Gunakan Seedance Sekarang](https://app.seedance22.com/id/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=id_blog_detail&utm_content=article_body)**

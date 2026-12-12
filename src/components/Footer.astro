@@ -1,121 +1,172 @@
 ---
-const { lang, t } = Astro.props;
+import { getCollection } from 'astro:content';
+import { contentRobots } from '../utils/contentQuality';
+import { buildAppUrl } from '../utils/appUrl';
 
-function companyPath(path: string) {
-  if (lang === 'en') return `/${path}/`;
-  return `/${lang}/${path}/`;
+const { lang, t } = Astro.props;
+const prefix = lang === 'en' ? '' : `/${lang}`;
+const homeHref = lang === 'en' ? '/' : `/${lang}/`;
+
+const footer = (t.footer || {}) as Record<string, unknown>;
+const brand = (footer.brand || {}) as { title?: string; intro?: string; email?: string };
+const companyI18n = (footer.company || {}) as { title?: string; links?: Array<{ label: string; path?: string }> };
+const copyright = (footer.copyright as string) ?? '© 2026 Seedance AI. All rights reserved.';
+
+const colHeadings: Record<string, { models: string; guides: string; updates: string; company: string; launch: string; modelsPro: string; modelsFlash: string; specs: string; prompts: string; allGuides: string; allBlogs: string }> = {
+  en: { models: 'Seedance 2.5', guides: 'Core Guides', updates: '2.5 & Featured', company: 'Resources', launch: 'Launch 2.5 Studio', modelsPro: 'Seedance 2.5 / Pro', modelsFlash: '2.5 Flash & Lite', specs: '2.5 vs 2.0 Specs', prompts: '2.5 Prompt Templates', allGuides: 'All Guides', allBlogs: 'All Articles' },
+  'zh-cn': { models: 'Seedance 2.5 模型', guides: '核心使用手册', updates: '2.5 专题与动态', company: '网站信息', launch: '进入 2.5 在线工作台', modelsPro: 'Seedance 2.5 / Pro 旗舰', modelsFlash: '2.5 Flash 极速 / Lite', specs: '2.5 vs 2.0 规格对比', prompts: '2.5 提示词模板', allGuides: '全部使用手册', allBlogs: '全部博客文章' },
+  'zh-tw': { models: 'Seedance 2.5 模型', guides: '核心使用手冊', updates: '2.5 專題與動態', company: '網站資訊', launch: '進入 2.5 線上工作台', modelsPro: 'Seedance 2.5 / Pro 旗艦', modelsFlash: '2.5 Flash 極速 / Lite', specs: '2.5 vs 2.0 規格對比', prompts: '2.5 提示詞範本', allGuides: '全部使用手冊', allBlogs: '全部部落格文章' },
+  es: { models: 'Seedance 2.5', guides: 'Guías Clave', updates: 'Novedades 2.5', company: 'Sitio', launch: 'Abrir Studio 2.5', modelsPro: 'Seedance 2.5 / Pro', modelsFlash: '2.5 Flash y Lite', specs: 'Comparativa 2.5 vs 2.0', prompts: 'Plantillas de Prompts', allGuides: 'Todas las Guías', allBlogs: 'Todos los Artículos' },
+  fr: { models: 'Seedance 2.5', guides: 'Guides Clés', updates: 'Dossiers 2.5', company: 'Infos', launch: 'Ouvrir Studio 2.5', modelsPro: 'Seedance 2.5 / Pro', modelsFlash: '2.5 Flash & Lite', specs: 'Specs 2.5 vs 2.0', prompts: 'Exemples de Prompts', allGuides: 'Tous les Guides', allBlogs: 'Tous les Articles' },
+  ru: { models: 'Seedance 2.5', guides: 'Главные гайды', updates: 'Обзоры 2.5', company: 'О сайте', launch: 'Открыть Studio 2.5', modelsPro: 'Seedance 2.5 / Pro', modelsFlash: '2.5 Flash и Lite', specs: 'Сравнение 2.5 и 2.0', prompts: 'Шаблоны промптов', allGuides: 'Все гайды', allBlogs: 'Все статьи' },
+  th: { models: 'Seedance 2.5', guides: 'คู่มือหลัก', updates: 'บทความ 2.5 เด่น', company: 'เกี่ยวกับเว็บ', launch: 'เปิดใช้งาน Studio 2.5', modelsPro: 'Seedance 2.5 / Pro', modelsFlash: '2.5 Flash & Lite', specs: 'เทียบสเปก 2.5 vs 2.0', prompts: 'เทมเพลต Prompt 2.5', allGuides: 'คู่มือทั้งหมด', allBlogs: 'บทความทั้งหมด' },
+  vi: { models: 'Seedance 2.5', guides: 'Hướng Dẫn Chính', updates: 'Chuyên Đề 2.5', company: 'Thông Tin', launch: 'Mở Studio 2.5', modelsPro: 'Seedance 2.5 / Pro', modelsFlash: '2.5 Flash & Lite', specs: 'So sánh 2.5 vs 2.0', prompts: 'Mẫu Prompt 2.5', allGuides: 'Tất cả hướng dẫn', allBlogs: 'Tất cả bài viết' },
+  ko: { models: 'Seedance 2.5', guides: '핵심 가이드', updates: '2.5 주요 아티클', company: '사이트 정보', launch: '2.5 스튜디오 실행', modelsPro: 'Seedance 2.5 / Pro', modelsFlash: '2.5 Flash & Lite', specs: '2.5 vs 2.0 스펙 비교', prompts: '2.5 프롬프트 템플릿', allGuides: '전체 가이드', allBlogs: '전체 블로그' },
+  ja: { models: 'Seedance 2.5', guides: '主要ガイド', updates: '2.5 特集記事', company: 'サイト情報', launch: '2.5 スタジオを起動', modelsPro: 'Seedance 2.5 / Pro', modelsFlash: '2.5 Flash & Lite', specs: '2.5 vs 2.0 仕様比較', prompts: '2.5 プロンプト集', allGuides: 'ガイド一覧', allBlogs: '記事一覧' },
+  de: { models: 'Seedance 2.5', guides: 'Kern-Guides', updates: '2.5 Highlights', company: 'Info', launch: '2.5 Studio starten', modelsPro: 'Seedance 2.5 / Pro', modelsFlash: '2.5 Flash & Lite', specs: '2.5 vs 2.0 Vergleich', prompts: '2.5 Prompt-Vorlagen', allGuides: 'Alle Guides', allBlogs: 'Alle Artikel' },
+  pt: { models: 'Seedance 2.5', guides: 'Guias Essenciais', updates: 'Destaques 2.5', company: 'Informações', launch: 'Abrir Studio 2.5', modelsPro: 'Seedance 2.5 / Pro', modelsFlash: '2.5 Flash & Lite', specs: 'Specs 2.5 vs 2.0', prompts: 'Modelos de Prompt', allGuides: 'Todos os Guias', allBlogs: 'Todos os Artigos' },
+  it: { models: 'Seedance 2.5', guides: 'Guide Principali', updates: 'Focus 2.5', company: 'Informazioni', launch: 'Apri Studio 2.5', modelsPro: 'Seedance 2.5 / Pro', modelsFlash: '2.5 Flash & Lite', specs: 'Confronto 2.5 vs 2.0', prompts: 'Template Prompt 2.5', allGuides: 'Tutte le Guide', allBlogs: 'Tutti gli Articoli' },
+};
+
+const h = colHeadings[lang] ?? colHeadings.en;
+
+function shortenTitle(raw: string, maxLen = 44): string {
+  const clean = raw.replace(/\s*[|\-—｜]\s*Seedance.*$/i, '').trim();
+  return clean.length > maxLen ? `${clean.slice(0, maxLen - 1).trim()}…` : clean;
 }
 
-// 列定义顺序（key 对应 footer 字典中的子键）
-const columnKeys = ['ai_image', 'ai_video', 'ai_music', 'ai_tools', 'company'];
+const allGuides = await getCollection('guide');
+const allBlogs = await getCollection('blog');
 
-// 默认列配置（i18n 缺失时的兜底）
-const defaultColumns: Record<string, { title: string; links: { label: string; href?: string; path?: string }[] }> = {
-  ai_image: {
-    title: 'AI Image',
-    links: [
-      { label: 'Midjourney', href: 'https://midjourney.cfd' },
-      { label: 'Nano Banana Pro', href: 'https://nanobanana-pro.vip' },
-      { label: 'Nano Banana 2', href: 'https://nanobananapro.hk' },
-      { label: 'Nano Banana 3', href: 'https://nanobanana3.top' },
-    ],
-  },
-  ai_video: {
-    title: 'AI Video',
-    links: [
-      { label: 'Seedance 2.5', href: 'https://seedance22.com' },
-      { label: 'Seedance 1.5', href: 'https://seedance2.hk' },
-      { label: 'Veo 3', href: 'https://veo3.hk' },
-      { label: 'HappyHorse1.0', href: 'https://happyhorse.fans/' },
-      { label: 'HappyHorse2.0', href: 'https://happy-horse.hk/' },
-    ],
-  },
-  ai_music: {
-    title: 'AI Music',
-    links: [
-      { label: 'Suno', href: 'https://sunoai.me/' },
-      { label: 'SunoHK', href: 'https://suno.hk/' },
-      { label: 'Udio', href: 'https://udio.hk/' },
-    ],
-  },
-  ai_tools: {
-    title: 'AI Tools',
-    links: [
-      { label: 'LimaxAI', href: 'https://www.limaxai.com/' },
-      { label: 'deepseek 4', href: 'https://deepseek4.hk' },
-      { label: 'Notebooklm', href: 'https://notebooklm.vip' },
-      { label: 'Openclaw', href: 'https://openclawd.hk' },
-      { label: 'Gemini 3.0', href: 'https://gemini3.hk' },
-      { label: 'Gemini Watermark Erase', href: 'https://geminiwatermarkerase.com/' },
-    ],
-  },
-  company: {
-    title: 'Company',
-    links: [
-      { label: 'Blog', path: 'blog' },
+const featuredGuideSlugs = [
+  'seedance-2-5-multimodal-reference-voice-troubleshooting',
+  'seedance-2-0-prompt-manual',
+  'seedance-2-0-usage-manual',
+  'seedance2-multi-shot-voice-consistency',
+];
+
+const featuredBlogSlugs = [
+  'seedance-2-5-vs-2-0-pricing-comparison-guide',
+  'seedance-2-5-launch-30s-50-assets-preview',
+  'seedance-2-5-version-update-use-cases',
+  'seedance2-official-entry-guide',
+];
+
+function pickLinks(collection: 'guide' | 'blog', entries: typeof allGuides | typeof allBlogs, slugs: string[]) {
+  const out: Array<{ label: string; href: string }> = [];
+  const used = new Set<string>();
+  for (const slug of slugs) {
+    const found = entries.find((e) => {
+      const s = e.id.split('/').slice(1).join('/').replace(/\.mdx?$/, '');
+      return e.id.startsWith(`${lang}/`) && s === slug;
+    });
+    if (found && contentRobots(collection, found.id) === 'index, follow') {
+      out.push({ label: shortenTitle(found.data.title), href: `${prefix}/${collection}/${slug}/` });
+      used.add(slug);
+    }
+  }
+  for (const e of entries) {
+    if (out.length >= 4) break;
+    if (!e.id.startsWith(`${lang}/`)) continue;
+    const s = e.id.split('/').slice(1).join('/').replace(/\.mdx?$/, '');
+    if (used.has(s)) continue;
+    if (contentRobots(collection, e.id) !== 'index, follow') continue;
+    out.push({ label: shortenTitle(e.data.title), href: `${prefix}/${collection}/${s}/` });
+    used.add(s);
+  }
+  return out;
+}
+
+const guideLinks = [
+  { label: h.allGuides, href: `${prefix}/guide/` },
+  ...pickLinks('guide', allGuides, featuredGuideSlugs),
+];
+
+const blogLinks = [
+  { label: h.allBlogs, href: `${prefix}/blog/` },
+  ...pickLinks('blog', allBlogs, featuredBlogSlugs),
+];
+
+const footerAppUrl = buildAppUrl(lang, { pageType: 'home', placement: 'footer_cta' });
+
+const companyPath = (p: string) => (lang === 'en' ? `/${p}/` : `/${lang}/${p}/`);
+const legalLinks = (companyI18n.links?.length
+  ? companyI18n.links
+  : [
       { label: 'About', path: 'about' },
       { label: 'Privacy', path: 'privacy' },
       { label: 'Terms', path: 'terms' },
+    ]
+)
+  .filter((l) => l.path && l.path !== 'blog')
+  .map((l) => ({ label: l.label, href: companyPath(l.path!) }));
+
+const columns = [
+  {
+    title: h.models,
+    links: [
+      { label: h.modelsPro, href: `${homeHref}#seedance-2-5-models` },
+      { label: h.modelsFlash, href: `${homeHref}#seedance-2-5-models` },
+      { label: h.specs, href: `${homeHref}#seedance-2-5-specs` },
+      { label: h.prompts, href: `${homeHref}#seedance-2-5-prompts` },
+      { label: h.launch, href: footerAppUrl, isApp: true },
     ],
   },
-};
-
-const footer = (t.footer || {}) as Record<string, unknown>;
-const brand = (footer.brand || defaultColumns.ai_image) as { title?: string; intro?: string; email?: string };
-const copyright = (footer.copyright as string) ?? defaultColumns.company.title;
-
-// 从 i18n 读取列，缺失时回退到默认配置
-const resolved = columnKeys.map((key) => {
-  const i18nCol = footer[key] as { title?: string; links?: { label: string; href: string; path?: string }[] } | undefined;
-  const defaultCol = defaultColumns[key];
-  return {
-    title: i18nCol?.title ?? defaultCol.title,
-    links: i18nCol?.links ?? defaultCol.links,
-  };
-});
+  {
+    title: h.guides,
+    links: guideLinks,
+  },
+  {
+    title: h.updates,
+    links: blogLinks,
+  },
+  {
+    title: companyI18n.title ?? h.company,
+    links: [
+      { label: (t.nav?.home as string) || 'Home', href: homeHref },
+      ...legalLinks,
+    ],
+  },
+];
 ---
 
 <footer class="bg-gray-900 text-gray-300 font-sans border-t border-gray-800">
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-16">
-    <div class="grid grid-cols-1 md:grid-cols-6 gap-10 lg:gap-6">
+    <div class="grid grid-cols-1 md:grid-cols-6 gap-10 lg:gap-8">
       <!-- 左侧：品牌区 -->
-      <div class="md:col-span-1 flex flex-col">
-        <a href={lang === 'en' ? '/' : `/${lang}/`} class="flex items-center gap-2 mb-4 w-fit group">
+      <div class="md:col-span-2 flex flex-col">
+        <a href={homeHref} class="flex items-center gap-2 mb-4 w-fit group">
           <img src="/seedance22.png" srcset="/web-app-manifest-192x192.png 1x, /web-app-manifest-512x512.png 2x" width="40" height="40" alt="Seedance Logo" loading="lazy" decoding="async" class="w-10 h-10 object-contain group-hover:scale-110 transition-transform duration-300" />
           <span class="text-xl font-black tracking-tighter text-white">Seed<span class="text-yellow-500">ance</span></span>
         </a>
-        <p class="text-sm leading-relaxed max-w-xs mb-4">{brand.intro}</p>
-        <a href={`mailto:${brand.email}`} class="text-sm text-gray-400 hover:text-yellow-400 transition-colors">{brand.email}</a>
+        <p class="text-sm leading-relaxed max-w-xs mb-4 text-gray-400">{brand.intro}</p>
+        {brand.email && (
+          <a href={`mailto:${brand.email}`} class="text-sm text-gray-400 hover:text-yellow-400 transition-colors w-fit">{brand.email}</a>
+        )}
       </div>
 
-      <!-- 右侧：五列导航 -->
-      <div class="md:col-span-5 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-8 lg:gap-6">
-        {resolved.map((col) => (
+      <!-- 右侧：四列高价值站内导航 -->
+      <div class="md:col-span-4 grid grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-6">
+        {columns.map((col) => (
           <div>
             <h3 class="font-bold text-base text-white mb-4">{col.title}</h3>
             <ul class="space-y-2.5">
-              {col.links.map((link: { label: string; href?: string; path?: string }) => {
-                const href = link.href ?? (link.path ? companyPath(link.path) : '#');
-                const isExternal = href.startsWith('http');
-                const isOwnDomain =
-                  href.startsWith('https://seedance22.com') ||
-                  href.startsWith('https://app.seedance22.com');
-                const relAttr = isExternal
-                  ? (isOwnDomain ? 'noopener noreferrer' : 'noopener noreferrer nofollow')
-                  : undefined;
-                return (
-                  <li>
-                    <a
-                      href={href}
-                      class="text-sm text-gray-400 hover:text-white transition-colors"
-                      target={isExternal && !isOwnDomain ? '_blank' : undefined}
-                      rel={relAttr}
-                    >
-                      {link.label}
-                    </a>
-                  </li>
-                );
-              })}
+              {col.links.map((link: { label: string; href: string; isApp?: boolean }) => (
+                <li>
+                  <a
+                    href={link.href}
+                    class:list={[
+                      'text-sm transition-colors leading-snug block',
+                      link.isApp ? 'text-amber-400 font-bold hover:text-amber-300' : 'text-gray-400 hover:text-white',
+                    ]}
+                    target={link.isApp ? '_blank' : undefined}
+                    rel={link.isApp ? 'noopener noreferrer' : undefined}
+                    data-cta-placement={link.isApp ? 'footer_cta' : undefined}
+                  >
+                    {link.label}
+                  </a>
+                </li>
+              ))}
             </ul>
           </div>
         ))}

@@ -9,7 +9,7 @@ lang: "fr"
 
 **Seedance 2.0** fait passer la création vidéo IA du « tirage aléatoire » à un contrôle créatif de **niveau réalisateur**, prenant en charge des entrées multimodales : texte, image, vidéo et audio. Cet article est un **tutoriel pratique pour générer des vidéos par texte avec Seedance 2.0**, vous aidant à créer des courts métrages contrôlés en combinant du texte et des matériaux de référence.
 
-**[👉 Utiliser Seedance maintenant](https://app.seedance22.com/generate/video-tools/seedance2.0)**
+**[👉 Utiliser Seedance maintenant](https://app.seedance22.com/fr/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=fr_blog_detail&utm_content=article_body)**
 
 ![Génération vidéo par texte avec Seedance 2.0](https://img.seedance22.com/aiweb/seedance2-text-to-video-cover.png)
 
@@ -44,4 +44,4 @@ La **génération vidéo par texte pure avec Seedance 2.0** est également possi
 
 En suivant les étapes ci-dessus, vous pouvez accomplir le processus complet du texte à la vidéo. Pour essayer immédiatement, cliquez sur le bouton ci-dessous.
 
-**[👉 Utiliser Seedance maintenant](https://app.seedance22.com/generate/video-tools/seedance2.0)**
+**[👉 Utiliser Seedance maintenant](https://app.seedance22.com/fr/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=fr_blog_detail&utm_content=article_body)**

@@ -32,5 +32,5 @@ heroImage: "https://img.seedance22.com/aiweb/seedance22-260427-2.png"
 بعد از اینکه این تکنیک‌ها را یاد گرفتید، می‌توانید از 80% اشتباهات رایج جلوگیری کنید و کیفیت ویدیوهایی که تولید می‌کنید به طور قابل توجهی بهبود می‌یابد. اگر قبلا از سایر ابزارهای تولید ویدیو توسط هوش مصنوعی استفاده کرده‌اید، هنگام استفاده از Seedance 2.0 افزایش قابل توجهی در بهره‌وری کار متوجه خواهید شد.
 
 <div style="text-align:center; margin: 2rem 0;">
-  <a href="https://app.seedance22.com/fa/generate/video-tools/seedance/" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2rem; background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 14px rgba(245,87,108,0.4);">شروع استفاده از Seedance 2.0</a>
+  <a href="https://app.seedance22.com/fa/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=fa_guide_detail&utm_content=article_body" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2rem; background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 14px rgba(245,87,108,0.4);">شروع استفاده از Seedance 2.0</a>
 </div>

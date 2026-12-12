@@ -89,7 +89,7 @@ lang: "zh-tw"
 準備好主題、參考素材和第一版提示詞後，可先生成一個短鏡頭，確認人物、產品與風格，再擴展成完整影片。
 
 <div style="text-align:center; margin:2.5rem 0;">
-  <a href="https://app.seedance22.com/zh-tw/generate/video-tools/seedance/" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding:1rem 2rem; background:linear-gradient(135deg,#7c3aed 0%,#ec4899 55%,#f59e0b 100%); color:#fff; font-weight:800; font-size:1.125rem; border-radius:9999px; text-decoration:none; box-shadow:0 10px 30px rgba(124,58,237,.35);">開始使用Seedance</a>
+  <a href="https://app.seedance22.com/zh-tw/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=zh-tw_blog_detail&utm_content=article_body" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding:1rem 2rem; background:linear-gradient(135deg,#7c3aed 0%,#ec4899 55%,#f59e0b 100%); color:#fff; font-weight:800; font-size:1.125rem; border-radius:9999px; text-decoration:none; box-shadow:0 10px 30px rgba(124,58,237,.35);">開始使用Seedance</a>
 </div>
 
 Seedance 2.5 能否提升效率，取決於提示詞、參考素材與檢查流程。先拆小任務、明確排序，再逐步增加鏡頭和細節，結果通常更穩定。

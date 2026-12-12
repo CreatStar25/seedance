@@ -16,7 +16,7 @@ lang: "zh-tw"
 這篇 **Seedance 教程** 把三項核心升級和官方演示影片放在一起講，方便你在 **Seedance 中文版** 上提前摸清 2.5 到底改了什麼。
 
 <div style="text-align:center; margin: 2rem 0;">
-  <a href="https://app.seedance22.com/zh-tw/generate/video-tools/seedance/" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2.5rem; background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 20px rgba(99,102,241,0.4);">開始使用Seedance</a>
+  <a href="https://app.seedance22.com/zh-tw/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=zh-tw_blog_detail&utm_content=article_body" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2.5rem; background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 20px rgba(99,102,241,0.4);">開始使用Seedance</a>
 </div>
 
 ## 三項核心升級一覽
@@ -78,7 +78,7 @@ lang: "zh-tw"
 想現在就試 Seedance？點下方按鈕進入生成頁。
 
 <div style="text-align:center; margin: 2rem 0;">
-  <a href="https://app.seedance22.com/zh-tw/generate/video-tools/seedance/" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2.5rem; background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 20px rgba(99,102,241,0.4);">開始使用Seedance</a>
+  <a href="https://app.seedance22.com/zh-tw/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=zh-tw_blog_detail&utm_content=article_body" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2.5rem; background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 20px rgba(99,102,241,0.4);">開始使用Seedance</a>
 </div>
 
 **相關搜尋**：Seedance 2.5、Seedance 教程、Seedance 中文版、30 秒 AI 影片

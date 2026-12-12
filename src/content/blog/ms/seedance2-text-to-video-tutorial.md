@@ -10,7 +10,7 @@ lang: "ms"
 
 **Seedance 2.0** membawa penciptaan video AI dari 'gacha' ke kawalan kreatif tahap pengarah, menyokong input multimodal seperti teks, imej, video dan audio. Artikel ini ialah tutorial praktikal **penghasilan video teks Seedance 2.0**, membantu anda menghasilkan video pendek terkawal menggunakan teks + bahan rujukan.
 
-**[👉 Gunakan Seedance Sekarang](https://app.seedance22.com/generate/video-tools/seedance2.0)**
+**[👉 Gunakan Seedance Sekarang](https://app.seedance22.com/ms/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=ms_blog_detail&utm_content=article_body)**
 
 ![Penghasilan Video Teks Seedance 2.0](https://img.seedance22.com/aiweb/seedance2-text-to-video-cover.png)
 
@@ -45,4 +45,4 @@ Dengan ini, **penghasilan video teks Seedance 2.0** akan melaksanakan mengikut n
 
 Ikuti langkah-langkah di atas untuk melengkapkan proses penuh dari teks ke video. Untuk pengalaman segera, klik butang di bawah.
 
-**[👉 Gunakan Seedance Sekarang](https://app.seedance22.com/generate/video-tools/seedance2.0)**
+**[👉 Gunakan Seedance Sekarang](https://app.seedance22.com/ms/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=ms_blog_detail&utm_content=article_body)**

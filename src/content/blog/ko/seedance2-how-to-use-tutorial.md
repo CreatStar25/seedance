@@ -9,13 +9,13 @@ lang: "ko"
 
 **Seedance 2.0 사용법**은? 바이트의 멀티모달 비디오 생성 모델로, 즉몽(即梦)에서 이미지로 비디오 생성, 텍스트로 비디오 생성, 카메라 워크 및 음향/영상 제어가 가능합니다. 본문은 **Seedance 2.0** 초보자를 위한 완전한 튜토리얼입니다.
 
-**[👉 지금 바로 Seedance 사용하기](https://app.seedance22.com/generate/video-tools/seedance2.0)**
+**[👉 지금 바로 Seedance 사용하기](https://app.seedance22.com/ko/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=ko_blog_detail&utm_content=article_body)**
 
 ![Seedance 2.0 사용법](https://img.seedance22.com/aiweb/seedance2-how-to-use-cover.png)
 
 ## 1. 입구
 
-즉몽(即梦)은 **Seedance 2.0**의 완전한 플랫폼입니다. 원클릭 입구: https://app.seedance22.com/generate/video-tools/seedance2.0
+즉몽(即梦)은 **Seedance 2.0**의 완전한 플랫폼입니다. 원클릭 입구: https://app.seedance22.com/ko/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=ko_blog_detail&utm_content=article_body
 
 ## 2. 두 가지 모드
 
@@ -32,4 +32,4 @@ lang: "ko"
 
 본 **Seedance 2.0 사용법** 튜토리얼을 따라 하면 처음부터 영상 제작까지 가능합니다. 바로 체험해 보고 싶다면 아래 버튼을 클릭하세요.
 
-**[👉 지금 바로 Seedance 사용하기](https://app.seedance22.com/generate/video-tools/seedance2.0)**
+**[👉 지금 바로 Seedance 사용하기](https://app.seedance22.com/ko/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=ko_blog_detail&utm_content=article_body)**

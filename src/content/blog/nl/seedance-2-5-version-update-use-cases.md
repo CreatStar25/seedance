@@ -89,7 +89,7 @@ Bekijk gezichten, handen, productvorm, achtergrondtekst en overlappingen beeld v
 Zijn onderwerp, referenties en eerste prompt gereed, maak dan één kort testshot. Controleer onderwerp, product en stijl voordat je de reeks uitbreidt.
 
 <div style="text-align:center; margin:2.5rem 0;">
-  <a href="https://app.seedance22.com/nl/generate/video-tools/seedance/" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding:1rem 2rem; background:linear-gradient(135deg,#7c3aed 0%,#ec4899 55%,#f59e0b 100%); color:#fff; font-weight:800; font-size:1.125rem; border-radius:9999px; text-decoration:none; box-shadow:0 10px 30px rgba(124,58,237,.35);">Seedance gaan gebruiken</a>
+  <a href="https://app.seedance22.com/nl/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=nl_blog_detail&utm_content=article_body" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding:1rem 2rem; background:linear-gradient(135deg,#7c3aed 0%,#ec4899 55%,#f59e0b 100%); color:#fff; font-weight:800; font-size:1.125rem; border-radius:9999px; text-decoration:none; box-shadow:0 10px 30px rgba(124,58,237,.35);">Seedance gaan gebruiken</a>
 </div>
 
 Seedance 2.5 werkt pas efficiënt met heldere prompts, consistente referenties en goede controle. Deel het werk op, benoem prioriteiten en bouw complexiteit rustig op.

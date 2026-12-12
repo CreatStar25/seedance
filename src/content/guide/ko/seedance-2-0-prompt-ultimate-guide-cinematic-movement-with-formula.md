@@ -29,5 +29,5 @@ AI 영상 생성 열풍 속에서 Seedance 2.0은 강력한 의미 이해 능력
 이 기술들을 마스터하면 Seedance 2.0을 능숙하게 다룰 수 있습니다. 지금 바로 첫 번째 "영화급" 영상을 생성해보세요!
 
 <div style="text-align:center; margin: 2rem 0;">
-  <a href="https://app.seedance22.com/ko/generate/video-tools/seedance/" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2rem; background: linear-gradient(135deg, #ec4899 0%, #8b5cf6 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 14px rgba(236,72,153,0.4);">Seedance 2.0 시작하기</a>
+  <a href="https://app.seedance22.com/ko/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=ko_guide_detail&utm_content=article_body" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2rem; background: linear-gradient(135deg, #ec4899 0%, #8b5cf6 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 14px rgba(236,72,153,0.4);">Seedance 2.0 시작하기</a>
 </div>

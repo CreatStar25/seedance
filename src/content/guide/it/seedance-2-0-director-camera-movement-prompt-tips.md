@@ -27,5 +27,5 @@ Il movimento base della camera è il fondamento delle immagini dinamiche, e il s
 Padroneggia queste tecniche di camera a livello di regista e potrai generare video con qualità cinematografica professionale su Seedance 2.0. Prova queste tecniche adesso e porta la tua creazione di video con IA al livello successivo!
 
 <div style="text-align:center; margin: 2rem 0;">
-  <a href="https://app.seedance22.com/it/generate/video-tools/seedance/" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2rem; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 14px rgba(102,126,234,0.4);">Inizia a usare Seedance 2.0</a>
+  <a href="https://app.seedance22.com/it/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=it_guide_detail&utm_content=article_body" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2rem; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 14px rgba(102,126,234,0.4);">Inizia a usare Seedance 2.0</a>
 </div>

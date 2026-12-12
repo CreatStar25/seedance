@@ -1,0 +1,96 @@
+---
+import { buildAppUrl } from '../utils/appUrl';
+import type { Seedance25HomePack } from '../i18n/seedance25Home';
+
+interface Props {
+  lang: string;
+  promptBox: Seedance25HomePack['promptBox'];
+}
+
+const { lang, promptBox } = Astro.props;
+const baseActionUrl = buildAppUrl(lang, {
+  pageType: 'home',
+  placement: 'hero_prompt',
+  model: 'seedance-2.5',
+});
+---
+
+<div class="mt-10 max-w-3xl mx-auto text-left">
+  <div class="rounded-2xl border border-gray-200 bg-white/95 shadow-xl shadow-gray-900/5 p-3 sm:p-4 backdrop-blur-md">
+    <div class="flex items-center justify-between gap-2 px-1 pb-2.5">
+      <label for="hero-seedance-prompt" class="text-xs font-extrabold uppercase tracking-wider text-amber-700">
+        {promptBox.label}
+      </label>
+      <span class="inline-flex items-center gap-1.5 rounded-full bg-gray-900 px-2.5 py-0.5 text-[11px] font-bold text-white">
+        <span class="h-1.5 w-1.5 rounded-full bg-emerald-400"></span>
+        Seedance 2.5 · 30s · 50 Refs
+      </span>
+    </div>
+
+    <div class="relative">
+      <textarea
+        id="hero-seedance-prompt"
+        rows="3"
+        placeholder={promptBox.placeholder}
+        class="w-full resize-none rounded-xl border border-gray-200 bg-gray-50/70 px-4 py-3 text-sm sm:text-base text-gray-900 placeholder:text-gray-400 focus:border-amber-500 focus:bg-white focus:outline-none focus:ring-2 focus:ring-amber-200 transition-all"
+      >{promptBox.presets[0]?.prompt ?? ''}</textarea>
+    </div>
+
+    <div class="mt-3 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+      <div class="flex flex-wrap gap-1.5">
+        {promptBox.presets.map((preset) => (
+          <button
+            type="button"
+            data-preset-prompt={preset.prompt}
+            class="hero-preset-chip rounded-full border border-gray-200 bg-gray-50 px-3 py-1.5 text-xs font-semibold text-gray-700 hover:border-amber-400 hover:bg-amber-50 hover:text-amber-900 transition-colors"
+          >
+            {preset.label}
+          </button>
+        ))}
+      </div>
+
+      <a
+        id="hero-seedance-launch"
+        href={baseActionUrl}
+        data-base-url={baseActionUrl}
+        data-cta-placement="hero_prompt"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="inline-flex shrink-0 items-center justify-center gap-2 rounded-full bg-black px-6 py-2.5 text-sm font-black text-white hover:bg-amber-600 transition-colors shadow-md"
+      >
+        <span>{promptBox.button}</span>
+        <span aria-hidden="true">→</span>
+      </a>
+    </div>
+  </div>
+</div>
+
+<script is:inline>
+  (function () {
+    var input = document.getElementById('hero-seedance-prompt');
+    var launch = document.getElementById('hero-seedance-launch');
+    if (!input || !launch) return;
+
+    function syncHref() {
+      var base = launch.getAttribute('data-base-url') || launch.href;
+      try {
+        var u = new URL(base);
+        var val = (input.value || '').trim();
+        if (val) u.searchParams.set('prompt', val.slice(0, 600));
+        else u.searchParams.delete('prompt');
+        launch.href = u.toString();
+      } catch (e) {}
+    }
+
+    input.addEventListener('input', syncHref);
+    document.querySelectorAll('.hero-preset-chip').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var text = btn.getAttribute('data-preset-prompt') || '';
+        input.value = text;
+        syncHref();
+        input.focus();
+      });
+    });
+    syncHref();
+  })();
+</script>

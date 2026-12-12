@@ -9,13 +9,13 @@ lang: "ar"
 
 **كيفية استخدام Seedance 2.0**؟ إنه نموذج توليد فيديو متعدد الوسائط من ByteDance، متاح على DreamNow لإنشاء فيديو من صورة أو نص، مع التحكم في حركة الكاميرا والصورة والصوت. هذه المقالة هي **دليل كامل للمبتدئين حول Seedance 2.0**.
 
-**[👉 استخدم Seedance الآن](https://app.seedance22.com/generate/video-tools/seedance2.0)**
+**[👉 استخدم Seedance الآن](https://app.seedance22.com/ar/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=ar_blog_detail&utm_content=article_body)**
 
 ![كيفية استخدام Seedance 2.0](https://img.seedance22.com/aiweb/seedance2-how-to-use-cover.png)
 
 ## 1. المدخل
 
-DreamNow هو المنصة الكاملة لـ **Seedance 2.0**. مدخل بنقرة واحدة: https://app.seedance22.com/generate/video-tools/seedance2.0
+DreamNow هو المنصة الكاملة لـ **Seedance 2.0**. مدخل بنقرة واحدة: https://app.seedance22.com/ar/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=ar_blog_detail&utm_content=article_body
 
 ## 2. وضعان
 
@@ -32,4 +32,4 @@ DreamNow هو المنصة الكاملة لـ **Seedance 2.0**. مدخل بنق
 
 باتباع هذا الدليل **كيفية استخدام Seedance 2.0**، يمكنك الانتقال من الصفر إلى إنتاج الفيديو. إذا كنت ترغب في تجربته على الفور، يمكنك النقر على الزر أدناه.
 
-**[👉 استخدم Seedance الآن](https://app.seedance22.com/generate/video-tools/seedance2.0)**
+**[👉 استخدم Seedance الآن](https://app.seedance22.com/ar/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=ar_blog_detail&utm_content=article_body)**

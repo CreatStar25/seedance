@@ -1,11 +1,17 @@
 ---
 import { languages } from '../i18n/locales';
 import { stripTrailingLangSegments } from '../i18n/pathNormalize';
+import { buildAppUrl, type AppPageType } from '../utils/appUrl';
 
 const { lang, t } = Astro.props;
 
 // 获取当前路径，以便切换语言时保持在同一页面（先规范化尾部误入的语种段）
 const pathname = stripTrailingLangSegments(Astro.url.pathname);
+let headerPageType: AppPageType = 'home';
+if (pathname.includes('/guide/')) headerPageType = /\/guide\/$/.test(pathname) ? 'guide_index' : 'guide_detail';
+else if (pathname.includes('/blog/')) headerPageType = /\/blog\/$/.test(pathname) ? 'blog_index' : 'blog_detail';
+else if (/\/(about|privacy|terms)\/$/.test(pathname)) headerPageType = 'legal';
+const headerAppUrl = buildAppUrl(lang, { pageType: headerPageType, placement: 'header' });
 let cleanPath = pathname;
 
 // 移除当前语言前缀 (例如 /zh-cn/blog 或 /en/blog -> /blog)
@@ -117,7 +123,7 @@ cleanPath = cleanPath.replace(/\/\/+/g, '/');
         </div>
       </div>
       
-      <a href="https://app.seedance22.com/generate/video-tools/seedance2.0" target="_blank" rel="noopener noreferrer" data-cta-placement="header" class="hidden sm:inline-flex items-center justify-center px-6 py-2.5 border border-transparent text-base font-black rounded-full text-white bg-black hover:bg-gray-800 hover:shadow-lg hover:-translate-y-0.5 transition-all">
+      <a href={headerAppUrl} target="_blank" rel="noopener noreferrer" data-cta-placement="header" class="hidden sm:inline-flex items-center justify-center px-6 py-2.5 border border-transparent text-base font-black rounded-full text-white bg-black hover:bg-gray-800 hover:shadow-lg hover:-translate-y-0.5 transition-all">
         {t.nav.cta}
       </a>
     </div>

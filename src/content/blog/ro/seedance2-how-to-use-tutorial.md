@@ -9,13 +9,13 @@ lang: "ro"
 
 **Cum se folosește Seedance 2.0**? Este un model multimodal de generare video de la ByteDance, disponibil pe platforma JIMENG, care poate crea video din imagini sau text și poate controla mișcările camerei și sincronizarea audio-video. Acesta este un **ghid complet pentru începători** despre **Seedance 2.0**.
 
-**[👉 Începe să folosești Seedance acum](https://app.seedance22.com/generate/video-tools/seedance2.0)**
+**[👉 Începe să folosești Seedance acum](https://app.seedance22.com/ro/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=ro_blog_detail&utm_content=article_body)**
 
 ![Cum se folosește Seedance 2.0](https://img.seedance22.com/aiweb/seedance2-how-to-use-cover.png)
 
 ## 1. Intrarea
 
-JIMENG este platforma completă pentru **Seedance 2.0**. Intrarea directă: https://app.seedance22.com/generate/video-tools/seedance2.0
+JIMENG este platforma completă pentru **Seedance 2.0**. Intrarea directă: https://app.seedance22.com/ro/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=ro_blog_detail&utm_content=article_body
 
 ## 2. Cele două moduri
 
@@ -32,4 +32,4 @@ JIMENG este platforma completă pentru **Seedance 2.0**. Intrarea directă: http
 
 Urmând acest ghid **Cum se folosește Seedance 2.0**, poți trece de la zero la crearea unui clip video. Dacă vrei să încerci imediat, apasă butonul de mai jos.
 
-**[👉 Începe să folosești Seedance acum](https://app.seedance22.com/generate/video-tools/seedance2.0)**
+**[👉 Începe să folosești Seedance acum](https://app.seedance22.com/ro/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=ro_blog_detail&utm_content=article_body)**

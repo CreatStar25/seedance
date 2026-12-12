@@ -9,13 +9,13 @@ lang: "nl"
 
 **Hoe gebruik je Seedance 2.0**? Het is het multimodale videogeneratiemodel van ByteDance, beschikbaar op Jmeng voor beeld-naar-video, tekst-naar-video, en controle over camerabewegingen en audiovisuele elementen. Dit artikel is een **volledige beginnershandleiding voor Seedance 2.0**.
 
-**[👉 Gebruik Seedance nu](https://app.seedance22.com/generate/video-tools/seedance2.0)**
+**[👉 Gebruik Seedance nu](https://app.seedance22.com/nl/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=nl_blog_detail&utm_content=article_body)**
 
 ![Hoe gebruik je Seedance 2.0](https://img.seedance22.com/aiweb/seedance2-how-to-use-cover.png)
 
 ## 1. Toegang
 
-Jmeng is het complete platform voor **Seedance 2.0**. Directe toegang: https://app.seedance22.com/generate/video-tools/seedance2.0
+Jmeng is het complete platform voor **Seedance 2.0**. Directe toegang: https://app.seedance22.com/nl/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=nl_blog_detail&utm_content=article_body
 
 ## 2. Twee modi
 
@@ -32,4 +32,4 @@ Jmeng is het complete platform voor **Seedance 2.0**. Directe toegang: https://a
 
 Volg deze handleiding **Hoe gebruik je Seedance 2.0** om van nul tot video te komen. Wil je het direct uitproberen? Klik op de knop hieronder.
 
-**[👉 Gebruik Seedance nu](https://app.seedance22.com/generate/video-tools/seedance2.0)**
+**[👉 Gebruik Seedance nu](https://app.seedance22.com/nl/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=nl_blog_detail&utm_content=article_body)**

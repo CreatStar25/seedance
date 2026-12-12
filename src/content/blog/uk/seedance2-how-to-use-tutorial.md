@@ -9,13 +9,13 @@ lang: "uk"
 
 **Як користуватися Seedance 2.0**? Це багатомодальна модель генерації відео від ByteDance, доступна на платформі JIMENG для створення відео з зображень або тексту, а також для контролю руху камери та синхронізації аудіо та відео. Ця стаття є **повним посібником для новачків** по **Seedance 2.0**.
 
-**[👉 Почати використовувати Seedance зараз](https://app.seedance22.com/generate/video-tools/seedance2.0)**
+**[👉 Почати використовувати Seedance зараз](https://app.seedance22.com/uk/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=uk_blog_detail&utm_content=article_body)**
 
 ![Як користуватися Seedance 2.0](https://img.seedance22.com/aiweb/seedance2-how-to-use-cover.png)
 
 ## 1. Вхід
 
-JIMENG є повноцінною платформою для **Seedance 2.0**. Пряме посилання: https://app.seedance22.com/generate/video-tools/seedance2.0
+JIMENG є повноцінною платформою для **Seedance 2.0**. Пряме посилання: https://app.seedance22.com/uk/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=uk_blog_detail&utm_content=article_body
 
 ## 2. Два режими
 
@@ -32,4 +32,4 @@ JIMENG є повноцінною платформою для **Seedance 2.0**. �
 
 Дотримуючись цього посібника **як користуватися Seedance 2.0**, ви зможете створити відео з нуля. Щоб спробувати негайно, натисніть кнопку нижче.
 
-**[👉 Почати використовувати Seedance зараз](https://app.seedance22.com/generate/video-tools/seedance2.0)**
+**[👉 Почати використовувати Seedance зараз](https://app.seedance22.com/uk/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=uk_blog_detail&utm_content=article_body)**

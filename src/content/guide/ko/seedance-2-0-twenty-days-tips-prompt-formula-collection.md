@@ -32,5 +32,5 @@ heroImage: "https://img.seedance22.com/aiweb/seedance22-260427-2.png"
 이 기술들을 마스터하면 80%의 흔한 실수를 피할 수 있고 생성하는 영상의 품질이 눈에 띄게 좋아집니다. 이전에 다른 AI 영상 툴을 사용해보신 분이라면 Seedance 2.0을 사용했을 때 확연한 효율성 향상을 느끼실 겁니다.
 
 <div style="text-align:center; margin: 2rem 0;">
-  <a href="https://app.seedance22.com/ko/generate/video-tools/seedance/" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2rem; background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 14px rgba(245,87,108,0.4);">Seedance 2.0 시작하기</a>
+  <a href="https://app.seedance22.com/ko/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=ko_guide_detail&utm_content=article_body" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2rem; background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 14px rgba(245,87,108,0.4);">Seedance 2.0 시작하기</a>
 </div>

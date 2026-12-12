@@ -10,6 +10,7 @@ import GuideArticleShell from '../../components/guide/GuideArticleShell.astro';
 import RelatedContent from '../../components/RelatedContent.astro';
 import { contentRobots } from '../../utils/contentQuality';
 import { getRelatedContent } from '../../utils/internalLinks';
+import { buildAppUrl } from '../../utils/appUrl';
 
 function getPostDate(data: { pubDate?: Date; date?: Date }) {
   return data.pubDate ?? data.date ?? new Date(0);
@@ -58,7 +59,7 @@ const siblings = allGuides
 
 const guideIndexHref = '/guide/';
 const guideArticleBase = '/guide/';
-const appUrl = 'https://app.seedance22.com/generate/video-tools/seedance2.0';
+const appUrl = buildAppUrl(lang, { pageType: 'guide_detail', placement: 'guide_top' });
 const seoTitle =
   entry.data.appendBrandToTitle === false ||
   entry.data.title.toLowerCase().includes('seedance') ||

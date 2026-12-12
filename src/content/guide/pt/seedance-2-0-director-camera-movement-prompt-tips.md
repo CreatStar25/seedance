@@ -27,5 +27,5 @@ O movimento básico de câmera é a fundação das imagens dinâmicas, e seu uso
 Domine essas técnicas de câmera de nível de diretor e você poderá gerar vídeos com qualidade cinematográfica profissional no Seedance 2.0. Experimente essas técnicas agora e leve sua criação de vídeos por IA ao próximo nível!
 
 <div style="text-align:center; margin: 2rem 0;">
-  <a href="https://app.seedance22.com/pt/generate/video-tools/seedance/" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2rem; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 14px rgba(102,126,234,0.4);">Começar a usar o Seedance 2.0</a>
+  <a href="https://app.seedance22.com/pt/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=pt_guide_detail&utm_content=article_body" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2rem; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 14px rgba(102,126,234,0.4);">Começar a usar o Seedance 2.0</a>
 </div>

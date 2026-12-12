@@ -95,7 +95,7 @@ lang: "zh-cn"
 如果你已经准备好主题、参考素材和第一版中文提示词，可以直接进入生成页面。建议先做一个短镜头测试，确认人物、产品和画面风格，再扩展到完整视频。
 
 <div style="text-align:center; margin:2.5rem 0;">
-  <a href="https://app.seedance22.com/zh-cn/generate/video-tools/seedance/" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding:1rem 2rem; background:linear-gradient(135deg,#7c3aed 0%,#ec4899 55%,#f59e0b 100%); color:#fff; font-weight:800; font-size:1.125rem; border-radius:9999px; text-decoration:none; box-shadow:0 10px 30px rgba(124,58,237,.35);">开始使用Seedance</a>
+  <a href="https://app.seedance22.com/zh-cn/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=zh-cn_blog_detail&utm_content=article_body" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding:1rem 2rem; background:linear-gradient(135deg,#7c3aed 0%,#ec4899 55%,#f59e0b 100%); color:#fff; font-weight:800; font-size:1.125rem; border-radius:9999px; text-decoration:none; box-shadow:0 10px 30px rgba(124,58,237,.35);">开始使用Seedance</a>
 </div>
 
 Seedance 2.5 能否真正提升效率，最终取决于提示词结构、参考素材和检查流程。先把任务拆小、把要求写清楚，再逐步增加镜头与细节，通常比一次追求复杂成片更可靠。

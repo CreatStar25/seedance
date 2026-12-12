@@ -89,7 +89,7 @@ lang: "fa"
 پس از آماده کردن موضوع، مراجع و نخستین پرامپت، یک نمای آزمایشی کوتاه بسازید. پیش از گسترش صحنه، سوژه، محصول و سبک را تأیید کنید.
 
 <div style="text-align:center; margin:2.5rem 0;">
-  <a href="https://app.seedance22.com/fa/generate/video-tools/seedance/" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding:1rem 2rem; background:linear-gradient(135deg,#7c3aed 0%,#ec4899 55%,#f59e0b 100%); color:#fff; font-weight:800; font-size:1.125rem; border-radius:9999px; text-decoration:none; box-shadow:0 10px 30px rgba(124,58,237,.35);">استفاده از Seedance را شروع کنید</a>
+  <a href="https://app.seedance22.com/fa/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=fa_blog_detail&utm_content=article_body" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding:1rem 2rem; background:linear-gradient(135deg,#7c3aed 0%,#ec4899 55%,#f59e0b 100%); color:#fff; font-weight:800; font-size:1.125rem; border-radius:9999px; text-decoration:none; box-shadow:0 10px 30px rgba(124,58,237,.35);">استفاده از Seedance را شروع کنید</a>
 </div>
 
 Seedance 2.5 زمانی صرفه‌جویی می‌کند که پرامپت، مرجع و بازبینی درست باشند. کار را به نماهای کوچک تقسیم کنید، اولویت‌ها را بنویسید و پیچیدگی را تدریجی افزایش دهید.

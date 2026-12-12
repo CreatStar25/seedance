@@ -131,5 +131,5 @@ For more creative videos, these special effect shots can help you realize all ki
 Master these director-level camera techniques and you'll be able to generate professionally cinematic videos in Seedance 2.0. Try these techniques now and take your AI video creation to the next level!
 
 <div style="text-align:center; margin: 2rem 0;">
-  <a href="https://app.seedance22.com/en/generate/video-tools/seedance/" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2rem; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 14px rgba(102,126,234,0.4);">Start Using Seedance 2.0</a>
+  <a href="https://app.seedance22.com/en/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=en_guide_detail&utm_content=article_body" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2rem; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 14px rgba(102,126,234,0.4);">Start Using Seedance 2.0</a>
 </div>

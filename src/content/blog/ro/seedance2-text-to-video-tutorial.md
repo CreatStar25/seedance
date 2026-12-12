@@ -10,7 +10,7 @@ lang: "ro"
 
 **Seedance 2.0** aduce crearea video AI de la etapa „extragere la noroc” la o creație **controlabilă la nivel de regizor**, acceptând input multimodal: text, imagini, video și audio. Acesta este un **ghid practic pentru generarea video din text cu Seedance 2.0**, care te ajută să creezi scurtmetraje controlate folosind text + materiale de referință.
 
-**[👉 Începe să folosești Seedance acum](https://app.seedance22.com/generate/video-tools/seedance2.0)**
+**[👉 Începe să folosești Seedance acum](https://app.seedance22.com/ro/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=ro_blog_detail&utm_content=article_body)**
 
 ![Generarea video din text cu Seedance 2.0](https://img.seedance22.com/aiweb/seedance2-text-to-video-cover.png)
 
@@ -45,4 +45,4 @@ Poți folosi și **generarea pură video din text cu Seedance 2.0**: introdu doa
 
 Urmând pașii de mai sus, poți finaliza întregul flux de lucru de la text la video. Pentru a experimenta imediat, apasă butonul de mai jos.
 
-**[👉 Începe să folosești Seedance acum](https://app.seedance22.com/generate/video-tools/seedance2.0)**
+**[👉 Începe să folosești Seedance acum](https://app.seedance22.com/ro/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=ro_blog_detail&utm_content=article_body)**

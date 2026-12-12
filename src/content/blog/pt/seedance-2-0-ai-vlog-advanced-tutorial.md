@@ -16,7 +16,7 @@ Vlog animado sem se gravar nem montar cenário? O **Seedance 2.0** segue imagem 
 Siga os passos abaixo. Para ir direto ao gerador, use o botão.
 
 <div style="text-align:center; margin: 2rem 0;">
-  <a href="https://app.seedance22.com/pt/generate/video-tools/seedance/" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2.5rem; background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 20px rgba(99,102,241,0.4);">Comece a usar Seedance 2.0</a>
+  <a href="https://app.seedance22.com/pt/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=pt_blog_detail&utm_content=article_body" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2.5rem; background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 20px rgba(99,102,241,0.4);">Comece a usar Seedance 2.0</a>
 </div>
 
 ## 1. Storyboard em tabela
@@ -94,7 +94,7 @@ Loop **Seedance 2.0**: **storyboard → personagem → Referência completa → 
 Envie storyboard e personagem no site para testar.
 
 <div style="text-align:center; margin: 2rem 0;">
-  <a href="https://app.seedance22.com/pt/generate/video-tools/seedance/" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2.5rem; background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 20px rgba(99,102,241,0.4);">Comece a usar Seedance 2.0</a>
+  <a href="https://app.seedance22.com/pt/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=pt_blog_detail&utm_content=article_body" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2.5rem; background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 20px rgba(99,102,241,0.4);">Comece a usar Seedance 2.0</a>
 </div>
 
 ****Pesquisas**: Seedance 2.0, tutorial Seedance, vlog IA, animação curta, Referência completa.**

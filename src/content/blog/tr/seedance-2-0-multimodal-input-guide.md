@@ -146,6 +146,6 @@ C: Model ses ritmini takip edebilir ve prompt/moda göre yerel diyalog, SFX ve m
 
 ---
 
-<div style="text-align:center; margin: 2rem 0;"><a href="https://app.seedance22.com/tr/generate/video-tools/seedance/" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2.5rem; background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 20px rgba(99,102,241,0.4);">Seedance 2.0 ile Başlayın</a></div>
+<div style="text-align:center; margin: 2rem 0;"><a href="https://app.seedance22.com/tr/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=tr_blog_detail&utm_content=article_body" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2.5rem; background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 20px rgba(99,102,241,0.4);">Seedance 2.0 ile Başlayın</a></div>
 
 **İlgili aramalar**: Seedance 2.0, Seedance eğitimi, Seedance Çince sürüm, çok modlu AI video, @ referans promptları.

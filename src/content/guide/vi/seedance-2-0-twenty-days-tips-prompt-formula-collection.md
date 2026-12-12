@@ -32,5 +32,5 @@ Có một điểm nữa tôi không để ý lúc đầu, nhưng sau khi dùng t
 Sau khi thành thạo các kỹ thuật này, bạn có thể tránh được 80% lỗi thường gặp, và chất lượng video bạn tạo ra cũng sẽ cải thiện rõ rệt. Nếu bạn đã từng sử dụng các công cụ tạo video AI khác trước đây, bạn sẽ cảm nhận được hiệu quả làm việc tăng lên đáng kể khi dùng Seedance 2.0.
 
 <div style="text-align:center; margin: 2rem 0;">
-  <a href="https://app.seedance22.com/vi/generate/video-tools/seedance/" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2rem; background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 14px rgba(245,87,108,0.4);">Bắt đầu sử dụng Seedance 2.0</a>
+  <a href="https://app.seedance22.com/vi/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=vi_guide_detail&utm_content=article_body" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2rem; background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 14px rgba(245,87,108,0.4);">Bắt đầu sử dụng Seedance 2.0</a>
 </div>

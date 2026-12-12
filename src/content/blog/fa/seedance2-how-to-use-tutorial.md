@@ -9,13 +9,13 @@ lang: "fa"
 
 **چگونه از Seedance 2.0 استفاده کنیم**؟ این یک مدل تولید ویدیوی چندوجهی از بایت‌دنس است که روی پلتفرم JIMENG امکان تولید ویدیو از تصویر، تولید ویدیو از متن و همچنین کنترل حرکت دوربین و صدا-تصویر را فراهم می‌کند. این مقاله یک **آموزش کامل برای مبتدیان** در مورد **Seedance 2.0** است.
 
-**[👉 همین حالا از Seedance استفاده کنید](https://app.seedance22.com/generate/video-tools/seedance2.0)**
+**[👉 همین حالا از Seedance استفاده کنید](https://app.seedance22.com/fa/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=fa_blog_detail&utm_content=article_body)**
 
 ![چگونه از Seedance 2.0 استفاده کنیم](https://img.seedance22.com/aiweb/seedance2-how-to-use-cover.png)
 
 ## ۱. ورودی
 
-JIMENG پلتفرم کامل **Seedance 2.0** است. ورودی یک‌کلیک: https://app.seedance22.com/generate/video-tools/seedance2.0
+JIMENG پلتفرم کامل **Seedance 2.0** است. ورودی یک‌کلیک: https://app.seedance22.com/fa/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=fa_blog_detail&utm_content=article_body
 
 ## ۲. دو حالت
 
@@ -32,4 +32,4 @@ JIMENG پلتفرم کامل **Seedance 2.0** است. ورودی یک‌کلیک
 
 با دنبال کردن این آموزش **چگونه از Seedance 2.0 استفاده کنیم**، می‌توانید از صفر تا تولید ویدیو پیش بروید. برای تجربه فوری، می‌توانید روی دکمه زیر کلیک کنید.
 
-**[👉 همین حالا از Seedance استفاده کنید](https://app.seedance22.com/generate/video-tools/seedance2.0)**
+**[👉 همین حالا از Seedance استفاده کنید](https://app.seedance22.com/fa/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=fa_blog_detail&utm_content=article_body)**

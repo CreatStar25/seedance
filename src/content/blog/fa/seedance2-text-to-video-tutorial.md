@@ -10,7 +10,7 @@ lang: "fa"
 
 **Seedance 2.0** تولید ویدیوی هوش مصنوعی را از مرحله «شانس‌آزمایی» به مرحله «خلق قابل کنترل در سطح کارگردانی» می‌برد و از ورودی‌های چندوجهی شامل متن، تصویر، ویدیو و صدا پشتیبانی می‌کند. این مقاله یک **آموزش عملی تولید ویدیو از متن با Seedance 2.0** است که به شما کمک می‌کند با استفاده از متن + مواد مرجع، فیلم‌های کوتاه قابل کنترل بسازید.
 
-**[👉 همین حالا از Seedance استفاده کنید](https://app.seedance22.com/generate/video-tools/seedance2.0)**
+**[👉 همین حالا از Seedance استفاده کنید](https://app.seedance22.com/fa/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=fa_blog_detail&utm_content=article_body)**
 
 ![تولید ویدیو از متن با Seedance 2.0](https://img.seedance22.com/aiweb/seedance2-text-to-video-cover.png)
 
@@ -45,4 +45,4 @@ lang: "fa"
 
 با دنبال کردن مراحل فوق می‌توانید فرآیند کامل از متن تا ویدیو را انجام دهید. برای تجربه فوری، روی دکمه زیر کلیک کنید.
 
-**[👉 همین حالا از Seedance استفاده کنید](https://app.seedance22.com/generate/video-tools/seedance2.0)**
+**[👉 همین حالا از Seedance استفاده کنید](https://app.seedance22.com/fa/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=fa_blog_detail&utm_content=article_body)**

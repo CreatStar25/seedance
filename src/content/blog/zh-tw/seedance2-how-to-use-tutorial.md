@@ -9,13 +9,13 @@ lang: "zh-tw"
 
 **Seedance 2.0 怎麼用**？它是字節的多模態影片生成模型，在即夢上可圖生影片、文生影片並做運鏡與音畫控制。本文是 **Seedance 2.0** 新手完整教程。
 
-**[👉 立刻使用Seedance](https://app.seedance22.com/generate/video-tools/seedance2.0)**
+**[👉 立刻使用Seedance](https://app.seedance22.com/zh-tw/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=zh-tw_blog_detail&utm_content=article_body)**
 
 ![Seedance 2.0 怎麼用](https://img.seedance22.com/aiweb/seedance2-how-to-use-cover.png)
 
 ## 一、入口
 
-即夢是 **Seedance 2.0** 的完整平台。一鍵入口：https://app.seedance22.com/generate/video-tools/seedance2.0
+即夢是 **Seedance 2.0** 的完整平台。一鍵入口：https://app.seedance22.com/zh-tw/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=zh-tw_blog_detail&utm_content=article_body
 
 ## 二、兩種模式
 
@@ -32,4 +32,4 @@ lang: "zh-tw"
 
 按本 **Seedance 2.0 怎麼用** 教程即可從零到出片。想馬上體驗，可點下方按鈕。
 
-**[👉 立刻使用Seedance](https://app.seedance22.com/generate/video-tools/seedance2.0)**
+**[👉 立刻使用Seedance](https://app.seedance22.com/zh-tw/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=zh-tw_blog_detail&utm_content=article_body)**

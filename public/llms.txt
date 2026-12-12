@@ -16,6 +16,8 @@ Available languages (24): English, Simplified Chinese, Traditional Chinese, Span
 
 ## Core evergreen guides
 
+- Seedance 2.5 vs 2.0, Pricing, Models & Kling/Veo Comparison: https://seedance22.com/blog/seedance-2-5-vs-2-0-pricing-comparison-guide/
+- Seedance 2.5 @Image1/@Video1 Syntax, Voice Consistency & Text Fixes: https://seedance22.com/guide/seedance-2-5-multimodal-reference-voice-troubleshooting/
 - Prompt Manual: https://seedance22.com/guide/seedance-2-0-prompt-manual/
 - Usage Manual: https://seedance22.com/guide/seedance-2-0-usage-manual/
 - Multi-Shot & Voice Consistency: https://seedance22.com/guide/seedance2-multi-shot-voice-consistency/

@@ -32,5 +32,5 @@ Qu'est-ce que ça veut dire ? Si vous écrivez "Une femme sourit dans un café e
 En maîtrisant ces techniques, vous évitez 80% des erreurs courantes et la qualité de vos vidéos générées s'améliore nettement. Si vous avez déjà utilisé d'autres outils de génération vidéo par IA, vous remarquerez l'augmentation d'efficacité significative avec Seedance 2.0.
 
 <div style="text-align:center; margin: 2rem 0;">
-  <a href="https://app.seedance22.com/fr/generate/video-tools/seedance/" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2rem; background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 14px rgba(245,87,108,0.4);">Commencer à utiliser Seedance 2.0</a>
+  <a href="https://app.seedance22.com/fr/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=fr_guide_detail&utm_content=article_body" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2rem; background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 14px rgba(245,87,108,0.4);">Commencer à utiliser Seedance 2.0</a>
 </div>

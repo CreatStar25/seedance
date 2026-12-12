@@ -16,7 +16,7 @@ lang: "ko"
 아래 단계를 따르세요. 생성 페이지만 먼저 쓰려면 버튼을 누르세요.
 
 <div style="text-align:center; margin: 2rem 0;">
-  <a href="https://app.seedance22.com/ko/generate/video-tools/seedance/" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2.5rem; background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 20px rgba(99,102,241,0.4);">Seedance 2.0 시작하기</a>
+  <a href="https://app.seedance22.com/ko/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=ko_blog_detail&utm_content=article_body" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2.5rem; background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 20px rgba(99,102,241,0.4);">Seedance 2.0 시작하기</a>
 </div>
 
 ## 1. 스토리보드 표 작성
@@ -94,7 +94,7 @@ CapCut, Premiere 등에 가져와 자막·스티커·BGM 추가. 자막 타이�
 사이트에 스토리보드와 캐릭터를 올려 바로 테스트하세요.
 
 <div style="text-align:center; margin: 2rem 0;">
-  <a href="https://app.seedance22.com/ko/generate/video-tools/seedance/" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2.5rem; background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 20px rgba(99,102,241,0.4);">Seedance 2.0 시작하기</a>
+  <a href="https://app.seedance22.com/ko/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=ko_blog_detail&utm_content=article_body" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2.5rem; background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 20px rgba(99,102,241,0.4);">Seedance 2.0 시작하기</a>
 </div>
 
 ****관련 검색**: Seedance 2.0, Seedance 튜토리얼, AI vlog, 애니 숏, 풀 레퍼런스.**

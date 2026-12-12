@@ -10,7 +10,7 @@ lang: "vi"
 
 **Seedance 2.0** đưa AI video từ việc "rút thẻ may rủi" vào sáng tạo có thể kiểm soát ở "cấp độ đạo diễn", hỗ trợ đầu vào đa phương thức gồm văn bản, hình ảnh, video, âm thanh. Bài viết này là hướng dẫn thực hành **tạo video từ văn bản với Seedance 2.0**, giúp bạn tạo video ngắn có thể kiểm soát bằng chữ viết + tài liệu tham khảo.
 
-**[👉 Dùng Seedance Ngay](https://app.seedance22.com/generate/video-tools/seedance2.0)**
+**[👉 Dùng Seedance Ngay](https://app.seedance22.com/vi/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=vi_blog_detail&utm_content=article_body)**
 
 ![Seedance 2.0 文本生成视频](https://img.seedance22.com/aiweb/seedance2-text-to-video-cover.png)
 
@@ -45,4 +45,4 @@ Chỉ **tạo video từ văn bản với Seedance 2.0** thuần túy cũng đư
 
 Làm theo các bước trên để hoàn thành toàn bộ quy trình từ văn bản đến video. Muốn trải nghiệm ngay, hãy nhấp vào nút bên dưới.
 
-**[👉 Dùng Seedance Ngay](https://app.seedance22.com/generate/video-tools/seedance2.0)**
+**[👉 Dùng Seedance Ngay](https://app.seedance22.com/vi/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=vi_blog_detail&utm_content=article_body)**

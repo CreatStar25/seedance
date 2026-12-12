@@ -45,5 +45,5 @@ heroImage: "https://img.seedance22.com/aiweb/seedance22-260427-3.png"
 掌握了這些導演級的運鏡技巧，你就可以在Seedance 2.0中生成具有專業電影質感的影片了。現在就去試試這些技巧，讓你的AI影片創作更上一層樓！
 
 <div style="text-align:center; margin: 2rem 0;">
-  <a href="https://app.seedance22.com/zh-tw/generate/video-tools/seedance/" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2rem; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 14px rgba(102,126,234,0.4);">開始使用Seedance 2.0</a>
+  <a href="https://app.seedance22.com/zh-tw/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=zh-tw_guide_detail&utm_content=article_body" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2rem; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 14px rgba(102,126,234,0.4);">開始使用Seedance 2.0</a>
 </div>

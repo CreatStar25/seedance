@@ -16,7 +16,7 @@ lang: "zh-tw"
 下面按模組說明。想先動手生成，可以點按鈕進入站點。
 
 <div style="text-align:center; margin: 2rem 0;">
-  <a href="https://app.seedance22.com/zh-tw/generate/video-tools/seedance/" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2.5rem; background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 20px rgba(99,102,241,0.4);">開始使用Seedance 2.0</a>
+  <a href="https://app.seedance22.com/zh-tw/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=zh-tw_blog_detail&utm_content=article_body" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2.5rem; background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 20px rgba(99,102,241,0.4);">開始使用Seedance 2.0</a>
 </div>
 
 ## Seedance 2.0 文字渲染的核心優勢
@@ -80,7 +80,7 @@ A：常規檔位對耗時影響不大；若追求極致銳度並批量匯出，�
 想直接體驗？打開下方按鈕進入生成頁。
 
 <div style="text-align:center; margin: 2rem 0;">
-  <a href="https://app.seedance22.com/zh-tw/generate/video-tools/seedance/" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2.5rem; background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 20px rgba(99,102,241,0.4);">開始使用Seedance 2.0</a>
+  <a href="https://app.seedance22.com/zh-tw/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=zh-tw_blog_detail&utm_content=article_body" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2.5rem; background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 20px rgba(99,102,241,0.4);">開始使用Seedance 2.0</a>
 </div>
 
 **相關搜尋**：Seedance 2.0、Seedance 教程、Seedance 中文版、影片字幕清晰、文字渲染

@@ -89,7 +89,7 @@ Comprueba rostros, manos, producto, texto de fondo e intersecciones fotograma a 
 Con el tema, las referencias y el primer prompt preparados, genera un plano corto. Confirma sujeto, producto y estilo antes de ampliar la secuencia.
 
 <div style="text-align:center; margin:2.5rem 0;">
-  <a href="https://app.seedance22.com/es/generate/video-tools/seedance/" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding:1rem 2rem; background:linear-gradient(135deg,#7c3aed 0%,#ec4899 55%,#f59e0b 100%); color:#fff; font-weight:800; font-size:1.125rem; border-radius:9999px; text-decoration:none; box-shadow:0 10px 30px rgba(124,58,237,.35);">Empezar a usar Seedance</a>
+  <a href="https://app.seedance22.com/es/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=es_blog_detail&utm_content=article_body" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding:1rem 2rem; background:linear-gradient(135deg,#7c3aed 0%,#ec4899 55%,#f59e0b 100%); color:#fff; font-weight:800; font-size:1.125rem; border-radius:9999px; text-decoration:none; box-shadow:0 10px 30px rgba(124,58,237,.35);">Empezar a usar Seedance</a>
 </div>
 
 El rendimiento de Seedance 2.5 depende del prompt, las referencias y la revisión. Divide el trabajo, marca prioridades y aumenta la complejidad poco a poco para obtener resultados más fiables.

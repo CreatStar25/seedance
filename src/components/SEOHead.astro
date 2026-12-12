@@ -2,6 +2,7 @@
 // src/components/SEOHead.astro
 import { languages } from '../i18n/locales';
 import { stripTrailingLangSegments } from '../i18n/pathNormalize';
+import { buildAppUrl } from '../utils/appUrl';
 
 interface Props {
   title: string;
@@ -33,6 +34,14 @@ interface Props {
     name: string;
     url: string;
   }>;
+  /** 可选：真实演示视频列表，用于生成 VideoObject 结构化数据 */
+  videos?: Array<{
+    name: string;
+    description: string;
+    thumbnailUrl: string;
+    contentUrl: string;
+    uploadDate: string;
+  }>;
 }
 
 const { 
@@ -47,6 +56,7 @@ const {
   schemaType = 'website',
   hreflangLocales,
   breadcrumbs,
+  videos,
 } = Astro.props;
 
 const ogType = schemaType === 'article' ? 'article' : 'website';
@@ -213,7 +223,7 @@ const alternateLinks = isNoindex
 
 /** Schema.org 要求的 @type 书写（PascalCase），避免富结果校验失败 */
 function schemaJsonLdType(
-  type: 'website' | 'organization' | 'product' | 'article' | 'faq' | 'softwareapplication' | 'breadcrumb'
+  type: 'website' | 'organization' | 'product' | 'article' | 'faq' | 'softwareapplication' | 'breadcrumb' | 'videoobject'
 ): string {
   const map: Record<string, string> = {
     website: 'WebSite',
@@ -223,12 +233,13 @@ function schemaJsonLdType(
     faq: 'FAQPage',
     softwareapplication: 'SoftwareApplication',
     breadcrumb: 'BreadcrumbList',
+    videoobject: 'VideoObject',
   };
   return map[type] ?? type;
 }
 
 // JSON-LD 结构化数据生成函数
-function generateStructuredData(type: 'website' | 'organization' | 'product' | 'article' | 'faq' | 'softwareapplication' | 'breadcrumb', data?: any) {
+function generateStructuredData(type: 'website' | 'organization' | 'product' | 'article' | 'faq' | 'softwareapplication' | 'breadcrumb' | 'videoobject', data?: any) {
   const baseData = {
     "@context": "https://schema.org",
     "@type": schemaJsonLdType(type),
@@ -312,20 +323,43 @@ function generateStructuredData(type: 'website' | 'organization' | 'product' | '
     case 'softwareapplication':
       return {
         ...baseData,
-        "name": "Seedance 2.5",
+        "name": "Seedance 2.5 AI Video Generator",
+        "softwareVersion": "2.5",
         "description": description,
         "image": ogImage,
         "url": canonicalURL.toString(),
-        "author": {
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "Web",
+        "creator": {
+          "@type": "Organization",
+          "name": "ByteDance"
+        },
+        "publisher": {
           "@id": organizationId
         },
-        "applicationCategory": "MultimediaApplication",
-        "operatingSystem": "Any",
-        "featureList": "Text to video, image to video, multimodal AI video generation, cinematic quality, director-level control, native audio sync",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock",
+          "url": buildAppUrl(lang, { pageType: 'home', placement: 'schema_offer' })
+        },
+        "featureList": "30-second single-shot AI video, up to 50 multimodal references (images, video, audio), in-place clip edit and extend, native 1080p output, 10+ language native audio lip-sync, Seedance 2.5 / Pro / Flash / Lite model tiers",
         "brand": {
           "@type": "Brand",
           "name": "Seedance"
         }
+      };
+
+    case 'videoobject':
+      return {
+        ...baseData,
+        "name": data.name,
+        "description": data.description,
+        "thumbnailUrl": data.thumbnailUrl.startsWith('http') ? data.thumbnailUrl : new URL(data.thumbnailUrl, siteBaseNormalized).toString(),
+        "contentUrl": data.contentUrl,
+        "uploadDate": data.uploadDate,
+        "publisher": { "@id": organizationId }
       };
     
     case 'breadcrumb':
@@ -369,6 +403,13 @@ if (schemaType === 'faq') {
 // 如果提供了面包屑，添加 BreadcrumbList 结构化数据
 if (breadcrumbs && breadcrumbs.length > 0) {
   structuredDataList.push(generateStructuredData('breadcrumb', { breadcrumbs }));
+}
+
+// 如果提供了演示视频元数据，添加 VideoObject 结构化数据
+if (videos && videos.length > 0) {
+  for (const video of videos) {
+    structuredDataList.push(generateStructuredData('videoobject', video));
+  }
 }
 
 // x-default：优先英文对应 URL；无英文译文时退回当前 canonical

@@ -9,6 +9,7 @@ import { loadTranslations } from '../../i18n/loadTranslations';
 import { localesForContentSlug } from '../../i18n/hreflangLocales';
 import { contentRobots } from '../../utils/contentQuality';
 import { getRelatedContent } from '../../utils/internalLinks';
+import { buildAppUrl } from '../../utils/appUrl';
 
 export async function getStaticPaths() {
   const posts = await getCollection('blog');
@@ -41,6 +42,7 @@ const formattedDate = new Date(rawDate).toLocaleDateString(lang, {
   month: 'long',
   day: 'numeric',
 });
+const blogAppUrl = buildAppUrl(lang, { pageType: 'blog_detail', placement: 'blog_top' });
 const seoTitle =
   post.data.appendBrandToTitle === false ||
   post.data.title.toLowerCase().includes('seedance') ||
@@ -87,6 +89,17 @@ const seoTitle =
             <span class="text-black font-bold">{articleAuthor}</span>
             <span>•</span>
             <time>{formattedDate}</time>
+          </div>
+          <div class="mt-6">
+            <a
+              href={blogAppUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              data-cta-placement="blog_top"
+              class="inline-flex items-center gap-2 rounded-full bg-gray-900 px-5 py-2.5 text-sm font-bold text-white hover:bg-amber-600 transition-colors"
+            >
+              {t.nav?.cta || 'Try Seedance 2.5'} →
+            </a>
           </div>
         </header>
 

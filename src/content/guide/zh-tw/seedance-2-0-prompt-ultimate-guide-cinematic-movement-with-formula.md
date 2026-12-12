@@ -125,5 +125,5 @@ Seedance 2.0可以理解時間順序，嘗試用敘事的方式描述鏡頭變�
 掌握了這些技巧，你就能熟練駕馭Seedance 2.0了，快去生成你的第一個「電影級」鏡頭吧！
 
 <div style="text-align:center; margin: 2rem 0;">
-  <a href="https://app.seedance22.com/zh-tw/generate/video-tools/seedance/" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2rem; background: linear-gradient(135deg, #ec4899 0%, #8b5cf6 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 14px rgba(236,72,153,0.4);">開始使用Seedance 2.0</a>
+  <a href="https://app.seedance22.com/zh-tw/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=zh-tw_guide_detail&utm_content=article_body" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2rem; background: linear-gradient(135deg, #ec4899 0%, #8b5cf6 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 14px rgba(236,72,153,0.4);">開始使用Seedance 2.0</a>
 </div>

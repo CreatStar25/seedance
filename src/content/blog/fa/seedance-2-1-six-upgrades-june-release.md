@@ -79,7 +79,7 @@ lang: "fa"
 ---
 
 <div style="text-align:center; margin: 2rem 0;">
-  <a href="https://app.seedance22.com/fa/generate/video-tools/seedance/" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2rem; background: linear-gradient(135deg, #eab308 0%, #f59e0b 100%); color: #000; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 14px rgba(234,179,8,0.4);">شروع به استفاده از Seedance</a>
+  <a href="https://app.seedance22.com/fa/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=fa_blog_detail&utm_content=article_body" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2rem; background: linear-gradient(135deg, #eab308 0%, #f59e0b 100%); color: #000; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 14px rgba(234,179,8,0.4);">شروع به استفاده از Seedance</a>
 </div>
 
 **جستجوهای مرتبط**: Seedance 2.1، وب‌سایت رسمی seedance، seedance 2.0 api، راهنمای رسمی Seedance، Seedance 2.0، ابزار تولید ویدیو با هوش مصنوعی。

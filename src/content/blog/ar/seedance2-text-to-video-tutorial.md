@@ -11,7 +11,7 @@ lang: "ar"
 
 **Seedance 2.0** ينقل فيديو الذكاء الاصطناعي من مرحلة "الصدفة" إلى مرحلة الإبداع القابل للتحكم "على مستوى المخرج"، مع دعم مدخلات متعددة الوسائط مثل النص والصورة والفيديو والصوت. هذا المقال هو **دليل عملي لإنشاء الفيديو من النص باستخدام Seedance 2.0**، لمساعدتك في إنشاء مقاطع قصيرة قابلة للتحكم باستخدام النصوص + المواد المرجعية.
 
-**[👉 استخدم Seedance الآن](https://app.seedance22.com/generate/video-tools/seedance2.0)**
+**[👉 استخدم Seedance الآن](https://app.seedance22.com/ar/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=ar_blog_detail&utm_content=article_body)**
 
 ![Seedance 2.0 文本生成视频](https://img.seedance22.com/aiweb/seedance2-text-to-video-cover.png)
 
@@ -46,4 +46,4 @@ lang: "ar"
 
 باتباع الخطوات المذكورة أعلاه، يمكنك إكمال العملية الكاملة من النص إلى الفيديو. إذا كنت ترغب في تجربتها على الفور، يمكنك النقر على الزر أدناه.
 
-**[👉 استخدم Seedance الآن](https://app.seedance22.com/generate/video-tools/seedance2.0)**
+**[👉 استخدم Seedance الآن](https://app.seedance22.com/ar/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=ar_blog_detail&utm_content=article_body)**

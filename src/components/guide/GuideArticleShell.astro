@@ -2,6 +2,8 @@
 /**
  * 教程单篇布局：三栏手册风（参考 Suno 类文档站），左侧全站教程列表，中间正文卡片，右侧本页标题锚点 + 快速链接。
  */
+import { buildAppUrl } from '../../utils/appUrl';
+
 interface NavSib {
   slug: string;
   title: string;
@@ -40,6 +42,7 @@ const {
 const g = t.guide as Record<string, string>;
 const nav = t.nav as Record<string, string>;
 const homeHref = lang === 'en' ? '/' : `/${lang}/`;
+const sidebarAppUrl = buildAppUrl(lang, { pageType: 'guide_detail', placement: 'guide_sidebar' });
 ---
 
 <div class="guide-handbook-bg flex-grow">
@@ -128,7 +131,7 @@ const homeHref = lang === 'en' ? '/' : `/${lang}/`;
           <h2 class="text-sm font-bold text-slate-900 mb-3 pb-2 border-b border-slate-200">{g.quick_links}</h2>
           <ul class="space-y-2">
             <li>
-              <a href={appUrl} target="_blank" rel="noopener noreferrer" data-cta-placement="guide_sidebar" class="text-slate-600 hover:text-amber-600 transition-colors">
+              <a href={sidebarAppUrl} target="_blank" rel="noopener noreferrer" data-cta-placement="guide_sidebar" class="text-slate-600 hover:text-amber-600 transition-colors">
                 {g.official_platform}
               </a>
             </li>

@@ -32,5 +32,5 @@ Vad betyder det? Om du skriver "En kvinna ler på ett kafé och säger 'Idag är
 När du bemästrar dessa tekniker kan du undvika 80% av de vanligaste felen, och kvaliteten på de videor du genererar kommer att förbättras avsevärt. Om du tidigare har använt andra verktyg för AI-videogenerering kommer du att märka en betydande ökning av arbetseffektiviteten när du använder Seedance 2.0.
 
 <div style="text-align:center; margin: 2rem 0;">
-  <a href="https://app.seedance22.com/sv/generate/video-tools/seedance/" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2rem; background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 14px rgba(245,87,108,0.4);">Börja använda Seedance 2.0</a>
+  <a href="https://app.seedance22.com/sv/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=sv_guide_detail&utm_content=article_body" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2rem; background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 14px rgba(245,87,108,0.4);">Börja använda Seedance 2.0</a>
 </div>

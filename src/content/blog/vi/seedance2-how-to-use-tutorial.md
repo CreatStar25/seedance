@@ -9,13 +9,13 @@ lang: "vi"
 
 **Seedance 2.0 dùng như thế nào**? Đây là mô hình tạo video đa phương thức của ByteDance, có trên JIMENG để tạo video từ ảnh, từ văn bản và kiểm soát chuyển động camera cùng âm thanh-hình ảnh. Bài viết này là **hướng dẫn đầy đủ cho người mới bắt đầu với Seedance 2.0**.
 
-**[👉 Dùng Seedance ngay](https://app.seedance22.com/generate/video-tools/seedance2.0)**
+**[👉 Dùng Seedance ngay](https://app.seedance22.com/vi/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=vi_blog_detail&utm_content=article_body)**
 
 ![Seedance 2.0 dùng như thế nào](https://img.seedance22.com/aiweb/seedance2-how-to-use-cover.png)
 
 ## 1. Cổng vào
 
-JIMENG là nền tảng đầy đủ cho **Seedance 2.0**. Cổng vào một cú nhấp chuột: https://app.seedance22.com/generate/video-tools/seedance2.0
+JIMENG là nền tảng đầy đủ cho **Seedance 2.0**. Cổng vào một cú nhấp chuột: https://app.seedance22.com/vi/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=vi_blog_detail&utm_content=article_body
 
 ## 2. Hai chế độ
 
@@ -32,4 +32,4 @@ JIMENG là nền tảng đầy đủ cho **Seedance 2.0**. Cổng vào một cú
 
 Làm theo **hướng dẫn sử dụng Seedance 2.0** này để đi từ con số 0 đến khi có sản phẩm video. Muốn trải nghiệm ngay, hãy nhấp vào nút bên dưới.
 
-**[👉 Dùng Seedance ngay](https://app.seedance22.com/generate/video-tools/seedance2.0)**
+**[👉 Dùng Seedance ngay](https://app.seedance22.com/vi/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=vi_blog_detail&utm_content=article_body)**

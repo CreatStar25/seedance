@@ -27,5 +27,5 @@ heroImage: "https://img.seedance22.com/aiweb/seedance22-260427-3.png"
 Оволодійте цими техніками роботи з камерою на рівні режисера, і ви зможете генерувати відео з професійною кінематографічною якістю в Seedance 2.0. Спробуйте ці техніки зараз та підніміть створення відео за допомогою ШІ на новий рівень!
 
 <div style="text-align:center; margin: 2rem 0;">
-  <a href="https://app.seedance22.com/uk/generate/video-tools/seedance/" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2rem; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 14px rgba(102,126,234,0.4);">Почніть використовувати Seedance 2.0</a>
+  <a href="https://app.seedance22.com/uk/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=uk_guide_detail&utm_content=article_body" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2rem; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 14px rgba(102,126,234,0.4);">Почніть використовувати Seedance 2.0</a>
 </div>

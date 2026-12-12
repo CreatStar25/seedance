@@ -32,5 +32,5 @@ Artinya apa? Kalo Anda nulis "Wanita tersenyum di kafe sambil bilang 'Hari ini c
 Dengan menguasai teknik-teknik ini, Anda bisa menghindari 80% kesalahan umum, dan kualitas video yang Anda buat akan meningkat secara signifikan. Kalo Anda sebelumnya pernah pakai tools generasi video AI lain, Anda bakal merasakan peningkatan efisiensi yang jauh lebih besar pakai Seedance 2.0.
 
 <div style="text-align:center; margin: 2rem 0;">
-  <a href="https://app.seedance22.com/id/generate/video-tools/seedance/" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2rem; background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 14px rgba(245,87,108,0.4);">Mulai Gunakan Seedance 2.0</a>
+  <a href="https://app.seedance22.com/id/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=id_guide_detail&utm_content=article_body" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2rem; background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 14px rgba(245,87,108,0.4);">Mulai Gunakan Seedance 2.0</a>
 </div>

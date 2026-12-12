@@ -32,5 +32,5 @@ Co to znaczy? Jeśli napiszesz "Kobieta uśmiecha się w kawiarni, mówi 'Dzisia
 Po opanowaniu tych technik możesz uniknąć 80% typowych błędów, a jakość generowanych przez Ciebie filmów znacznie się poprawi. Jeśli wcześniej używałeś innych narzędzi do generowania filmów przez SI, zauważysz znaczący wzrost wydajności pracy podczas korzystania z Seedance 2.0.
 
 <div style="text-align:center; margin: 2rem 0;">
-  <a href="https://app.seedance22.com/pl/generate/video-tools/seedance/" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2rem; background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 14px rgba(245,87,108,0.4);">Zacznij używać Seedance 2.0</a>
+  <a href="https://app.seedance22.com/pl/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=pl_guide_detail&utm_content=article_body" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2rem; background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 14px rgba(245,87,108,0.4);">Zacznij używać Seedance 2.0</a>
 </div>

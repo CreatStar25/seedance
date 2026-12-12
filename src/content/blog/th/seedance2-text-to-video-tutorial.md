@@ -10,7 +10,7 @@ lang: "th"
 
 **Seedance 2.0** พา AI วิดีโอจากยุค "สุ่มสร้าง" สู่ยุค "ควบคุมได้ระดับผู้กำกับ" โดยรองรับการป้อนข้อมูลหลายรูปแบบ ทั้งข้อความ รูปภาพ วิดีโอ และเสียง บทความนี้คือ **คู่มือปฏิบัติจริงสำหรับการสร้างวิดีโอจากข้อความด้วย Seedance 2.0** ที่จะช่วยให้คุณสร้างคลิปวิดีโอควบคุมได้ด้วยตัวอักษร + วัสดุอ้างอิง
 
-**[👉 ใช้ Seedance ทันที](https://app.seedance22.com/generate/video-tools/seedance2.0)**
+**[👉 ใช้ Seedance ทันที](https://app.seedance22.com/th/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=th_blog_detail&utm_content=article_body)**
 
 ![Seedance 2.0 文本生成视频](https://img.seedance22.com/aiweb/seedance2-text-to-video-cover.png)
 
@@ -45,4 +45,4 @@ lang: "th"
 
 ทำตามขั้นตอนข้างต้นเพื่อดำเนินกระบวนการจากข้อความสู่วิดีโอให้ครบถ้วน หากต้องการทดลองใช้ทันที สามารถคลิกปุ่มด้านล่าง
 
-**[👉 ใช้ Seedance ทันที](https://app.seedance22.com/generate/video-tools/seedance2.0)**
+**[👉 ใช้ Seedance ทันที](https://app.seedance22.com/th/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=th_blog_detail&utm_content=article_body)**

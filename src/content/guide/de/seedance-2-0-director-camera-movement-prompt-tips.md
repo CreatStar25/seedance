@@ -27,5 +27,5 @@ Grundlegende Kamerabewegung ist das Fundament dynamischer Bilder, und ihre richt
 Beherrsche diese Kameratechniken auf Regisseur-Niveau und du kannst professionelle kinematografische Videos in Seedance 2.0 generieren. Probiere diese Techniken jetzt aus und bring deine KI-Videoproduktion auf das nächste Level!
 
 <div style="text-align:center; margin: 2rem 0;">
-  <a href="https://app.seedance22.com/de/generate/video-tools/seedance/" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2rem; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 14px rgba(102,126,234,0.4);">Seedance 2.0 jetzt nutzen</a>
+  <a href="https://app.seedance22.com/de/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=de_guide_detail&utm_content=article_body" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2rem; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 14px rgba(102,126,234,0.4);">Seedance 2.0 jetzt nutzen</a>
 </div>

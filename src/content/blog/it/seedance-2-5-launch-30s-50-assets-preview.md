@@ -16,7 +16,7 @@ Il 23 giugno al FORCE 2026 di Volcano Engine, debutta **Seedance 2.5**: **30 s n
 Questo **tutorial Seedance** copre i tre upgrade con demo ufficiali.
 
 <div style="text-align:center; margin: 2rem 0;">
-  <a href="https://app.seedance22.com/it/generate/video-tools/seedance/" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2.5rem; background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 20px rgba(99,102,241,0.4);">Inizia con Seedance</a>
+  <a href="https://app.seedance22.com/it/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=it_blog_detail&utm_content=article_body" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2.5rem; background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 20px rgba(99,102,241,0.4);">Inizia con Seedance</a>
 </div>
 
 ## Tre upgrade chiave
@@ -78,7 +78,7 @@ Generatore **versione cinese Seedance** per test.
 Provare Seedance? Pulsante sotto.
 
 <div style="text-align:center; margin: 2rem 0;">
-  <a href="https://app.seedance22.com/it/generate/video-tools/seedance/" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2.5rem; background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 20px rgba(99,102,241,0.4);">Inizia con Seedance</a>
+  <a href="https://app.seedance22.com/it/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=it_blog_detail&utm_content=article_body" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2.5rem; background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 20px rgba(99,102,241,0.4);">Inizia con Seedance</a>
 </div>
 
 **Ricerca**: Seedance 2.5, tutorial Seedance, versione cinese Seedance

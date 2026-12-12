@@ -10,7 +10,7 @@ lang: "zh-tw"
 
 **Seedance 2.0** 將 AI 影片從「抽卡」帶入「導演級」可控創作，支援文字、圖像、影片、音訊多模態輸入。本文是 **Seedance 2.0 文字生影片** 的實操教學，幫你用文字 + 參考素材做出可控短片。
 
-**[👉 立刻使用Seedance](https://app.seedance22.com/generate/video-tools/seedance2.0)**
+**[👉 立刻使用Seedance](https://app.seedance22.com/zh-tw/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=zh-tw_blog_detail&utm_content=article_body)**
 
 ![Seedance 2.0 文本生成影片](https://img.seedance22.com/aiweb/seedance2-text-to-video-cover.png)
 
@@ -45,4 +45,4 @@ lang: "zh-tw"
 
 按上述步驟即可完成從文字到影片的全流程。想馬上體驗，可點下方按鈕。
 
-**[👉 立刻使用Seedance](https://app.seedance22.com/generate/video-tools/seedance2.0)**
+**[👉 立刻使用Seedance](https://app.seedance22.com/zh-tw/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=zh-tw_blog_detail&utm_content=article_body)**

@@ -89,7 +89,7 @@ Verifica volti, mani, prodotto, testi e intersezioni fotogramma per fotogramma. 
 Quando tema, riferimenti e primo prompt sono pronti, crea una breve ripresa di prova. Verifica soggetto, prodotto e stile prima di estendere la sequenza.
 
 <div style="text-align:center; margin:2.5rem 0;">
-  <a href="https://app.seedance22.com/it/generate/video-tools/seedance/" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding:1rem 2rem; background:linear-gradient(135deg,#7c3aed 0%,#ec4899 55%,#f59e0b 100%); color:#fff; font-weight:800; font-size:1.125rem; border-radius:9999px; text-decoration:none; box-shadow:0 10px 30px rgba(124,58,237,.35);">Inizia a usare Seedance</a>
+  <a href="https://app.seedance22.com/it/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=it_blog_detail&utm_content=article_body" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding:1rem 2rem; background:linear-gradient(135deg,#7c3aed 0%,#ec4899 55%,#f59e0b 100%); color:#fff; font-weight:800; font-size:1.125rem; border-radius:9999px; text-decoration:none; box-shadow:0 10px 30px rgba(124,58,237,.35);">Inizia a usare Seedance</a>
 </div>
 
 Seedance 2.5 fa risparmiare tempo quando prompt, riferimenti e controllo sono curati. Dividi il lavoro, chiarisci le priorità e aumenta la complessità gradualmente.

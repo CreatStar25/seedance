@@ -10,7 +10,7 @@ lang: "uk"
 
 **Seedance 2.0** переводить створення AI-відео з режиму «випадкового створення» на рівень «режисерського контролю», підтримуючи мультимодальне введення: текст, зображення, відео та аудіо. Ця стаття є **практичним посібником з генерації відео з тексту в Seedance 2.0**, який допоможе вам створювати контрольовані відеоролики за допомогою тексту та референсних матеріалів.
 
-**[👉 Спробувати Seedance зараз](https://app.seedance22.com/generate/video-tools/seedance2.0)**
+**[👉 Спробувати Seedance зараз](https://app.seedance22.com/uk/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=uk_blog_detail&utm_content=article_body)**
 
 ![Генерація відео з тексту в Seedance 2.0](https://img.seedance22.com/aiweb/seedance2-text-to-video-cover.png)
 
@@ -45,4 +45,4 @@ lang: "uk"
 
 Дотримуючись вищезазначених кроків, ви можете завершити повний цикл від тексту до відео. Щоб негайно спробувати, натисніть кнопку нижче.
 
-**[👉 Спробувати Seedance зараз](https://app.seedance22.com/generate/video-tools/seedance2.0)**
+**[👉 Спробувати Seedance зараз](https://app.seedance22.com/uk/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=uk_blog_detail&utm_content=article_body)**

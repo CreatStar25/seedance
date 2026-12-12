@@ -9,7 +9,7 @@ lang: "tr"
 
 **Seedance 2.0**, AI video oluşturmayı "rastgele deneme" aşamasından "yönetmen düzeyinde" kontrollü yaratıma taşıyor ve metin, görüntü, video, ses gibi çok modlu girdileri destekliyor. Bu makale, **Seedance 2.0 Metinden Videoya** özelliğinin pratik bir kullanım kılavuzudur; metin + referans materyaller kullanarak kontrollü kısa videolar yapmanıza yardımcı olur.
 
-**[👉 Hemen Seedance'ı Kullanın](https://app.seedance22.com/generate/video-tools/seedance2.0)**
+**[👉 Hemen Seedance'ı Kullanın](https://app.seedance22.com/tr/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=tr_blog_detail&utm_content=article_body)**
 
 ![Seedance 2.0 Metinden Videoya](https://img.seedance22.com/aiweb/seedance2-text-to-video-cover.png)
 
@@ -44,4 +44,4 @@ Sadece **Seedance 2.0 Metinden Videoya** da kullanılabilir: Sadece metin açık
 
 Yukarıdaki adımları izleyerek metinden videoya tam iş akışını tamamlayabilirsiniz. Hemen deneyimlemek isterseniz, aşağıdaki butona tıklayın.
 
-**[👉 Hemen Seedance'ı Kullanın](https://app.seedance22.com/generate/video-tools/seedance2.0)**
+**[👉 Hemen Seedance'ı Kullanın](https://app.seedance22.com/tr/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=tr_blog_detail&utm_content=article_body)**

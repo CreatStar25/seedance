@@ -26,8 +26,8 @@ for (const locale of locales) {
   if((body.match(/^\|/gm)||[]).length!==14) errors.push(`${locale}: expected complete tables`);
   if(!source.includes('pubDate: "2026-08-12"')) errors.push(`${locale}: wrong date`);
   if(!source.includes('appendBrandToTitle: false')) errors.push(`${locale}: SEO title branding flag missing`);
-  const expectedHref=`https://app.seedance22.com/${locale}/generate/video-tools/seedance/`;
-  if(!body.includes(`href="${expectedHref}"`)) errors.push(`${locale}: CTA URL mismatch`);
+  const expectedHref=`https://app.seedance22.com/${locale}/generate/video-tools/seedance/?model=seedance-2.5`;
+  if(!body.includes(`href="${expectedHref}`)) errors.push(`${locale}: CTA URL mismatch`);
   if(!body.includes(`>${ctas[locale]}</a>`)) errors.push(`${locale}: CTA text mismatch`);
   if(scriptChecks[locale] && !scriptChecks[locale].test(body)) errors.push(`${locale}: expected native script not found`);
   const htmlPath=path.join(root,'dist',...(locale==='en'?['blog',slug,'index.html']:[locale,'blog',slug,'index.html']));

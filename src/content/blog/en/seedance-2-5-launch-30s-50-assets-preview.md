@@ -16,7 +16,7 @@ On June 23, at Volcano Engine's 2026 Summer FORCE conference, **Seedance 2.5** m
 This **Seedance tutorial** walks through the three core upgrades with official demo clips, plus what they mean if you ship ads, comic shorts, or multi-reference projects on **Seedance 2.5** today via the localized generator.
 
 <div style="text-align:center; margin: 2rem 0;">
-  <a href="https://app.seedance22.com/en/generate/video-tools/seedance/" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2.5rem; background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 20px rgba(99,102,241,0.4);">Get Started with Seedance</a>
+  <a href="https://app.seedance22.com/en/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=en_blog_detail&utm_content=article_body" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2.5rem; background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 20px rgba(99,102,241,0.4);">Get Started with Seedance</a>
 </div>
 
 ## Three core upgrades at a glance
@@ -78,7 +78,7 @@ Enterprise teams are already using Seedance for embodied-AI data, industrial sim
 Want to try Seedance now? Open the generator below.
 
 <div style="text-align:center; margin: 2rem 0;">
-  <a href="https://app.seedance22.com/en/generate/video-tools/seedance/" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2.5rem; background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 20px rgba(99,102,241,0.4);">Get Started with Seedance</a>
+  <a href="https://app.seedance22.com/en/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=en_blog_detail&utm_content=article_body" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2.5rem; background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 20px rgba(99,102,241,0.4);">Get Started with Seedance</a>
 </div>
 
 **Related searches**: Seedance 2.5, Seedance tutorial, Seedance Chinese version, 30-second AI video, multimodal video generation.

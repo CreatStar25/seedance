@@ -9,13 +9,13 @@ lang: "hi"
 
 **Seedance 2.0 कैसे इस्तेमाल करें**? यह बाइटडांस का एक मल्टीमॉडल वीडियो जनरेटिव मॉडल है, जो जीमेंग पर इमेज-टू-वीडियो, टेक्स्ट-टू-वीडियो बना सकता है और कैमरा मूवमेंट तथा ऑडियो-विजुअल नियंत्रण कर सकता है। यह लेख **Seedance 2.0** के लिए नए उपयोगकर्ताओं की पूरी गाइड है।
 
-**[👉 अभी Seedance इस्तेमाल करें](https://app.seedance22.com/generate/video-tools/seedance2.0)**
+**[👉 अभी Seedance इस्तेमाल करें](https://app.seedance22.com/hi/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=hi_blog_detail&utm_content=article_body)**
 
 ![Seedance 2.0 कैसे इस्तेमाल करें](https://img.seedance22.com/aiweb/seedance2-how-to-use-cover.png)
 
 ## 1. प्रवेश
 
-जीमेंग **Seedance 2.0** का पूरा प्लेटफॉर्म है। एक-क्लिक प्रवेश: https://app.seedance22.com/generate/video-tools/seedance2.0
+जीमेंग **Seedance 2.0** का पूरा प्लेटफॉर्म है। एक-क्लिक प्रवेश: https://app.seedance22.com/hi/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=hi_blog_detail&utm_content=article_body
 
 ## 2. दो मोड
 
@@ -32,4 +32,4 @@ lang: "hi"
 
 इस **Seedance 2.0 कैसे इस्तेमाल करें** गाइड का पालन करके शुरुआत से वीडियो निर्माण तक पहुंच सकते हैं। तुरंत अनुभव करने के लिए, नीचे दिए गए बटन पर क्लिक करें।
 
-**[👉 अभी Seedance इस्तेमाल करें](https://app.seedance22.com/generate/video-tools/seedance2.0)**
+**[👉 अभी Seedance इस्तेमाल करें](https://app.seedance22.com/hi/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=hi_blog_detail&utm_content=article_body)**

@@ -107,85 +107,6 @@
       "intro": "统一多模态 AI 视频生成平台。为创作者提供导演级控制与电影级画质。",
       "email": "starwk@gmx.com"
     },
-    "ai_tools": {
-      "title": "AI 工具",
-      "links": [
-        {
-          "label": "LimaxAI",
-          "href": "https://www.limaxai.com/"
-        },
-        {
-          "label": "Suno",
-          "href": "https://suno.hk/"
-        },
-        {
-          "label": "deepseek 4",
-          "href": "https://deepseek4.hk/"
-        },
-        {
-          "label": "Notebooklm",
-          "href": "https://notebooklm.vip/"
-        },
-        {
-          "label": "Openclaw",
-          "href": "https://openclawd.hk/"
-        },
-        {
-          "label": "Gemini 3.0",
-          "href": "https://gemini3.hk/"
-        }
-      ]
-    },
-    "ai_video": {
-      "title": "AI 视频",
-      "links": [
-        {
-          "label": "Seedance 2.0",
-          "href": "https://seedance22.com/"
-        },
-        {
-          "label": "Seedance 1.5",
-          "href": "https://seedance2.hk/"
-        },
-        {
-          "label": "Veo 3.1",
-          "href": "https://veo3.hk/"
-        },
-        {
-          "label": "Veo 3",
-          "href": "https://veo3.hk/"
-        },
-        {
-          "label": "Sora",
-          "href": "https://www.limaxai.com/generate/video-tools/so"
-        },
-        {
-          "label": "Sora 2",
-          "href": "https://www.limaxai.com/generate/video-tools/so"
-        }
-      ]
-    },
-    "ai_image": {
-      "title": "AI 图像",
-      "links": [
-        {
-          "label": "Midjourney",
-          "href": "https://www.limaxai.com/generate/image-tools/mjpro"
-        },
-        {
-          "label": "Nano Banana 2",
-          "href": "https://nanobananapro.hk/"
-        },
-        {
-          "label": "Nano Banana Pro",
-          "href": "https://nanobanana-pro.vip/"
-        },
-        {
-          "label": "Nano Banana 3",
-          "href": "https://nanobanana3.top/"
-        }
-      ]
-    },
     "company": {
       "title": "公司",
       "links": [
@@ -207,24 +128,7 @@
         }
       ]
     },
-    "copyright": "© 2026 Seedance AI. 保留所有权利。",
-    "ai_music": {
-      "title": "AI 音樂",
-      "links": [
-        {
-          "label": "Suno",
-          "href": "https://sunoai.me/"
-        },
-        {
-          "label": "SunoHK",
-          "href": "https://suno.hk/"
-        },
-        {
-          "label": "Udio",
-          "href": "https://udio.hk/"
-        }
-      ]
-    }
+    "copyright": "© 2026 Seedance AI. 保留所有权利。"
   },
   "features": {
     "title": "为什么选择 Seedance 2.0？",

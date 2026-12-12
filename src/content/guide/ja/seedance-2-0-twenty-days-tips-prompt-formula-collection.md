@@ -67,5 +67,5 @@ heroImage: "https://img.seedance22.com/aiweb/seedance22-260427-2.png"
 これらのテクニックをマスターすれば、基本的に80%の失敗を回避でき、生成される動画の品質も大幅に向上します。以前に他のAI動画ツールを使用したことがあれば、Seedance 2.0を使用すると効率が明らかに向上することを実感できるでしょう。
 
 <div style="text-align:center; margin: 2rem 0;">
-  <a href="https://app.seedance22.com/ja/generate/video-tools/seedance/" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2rem; background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 14px rgba(245,87,108,0.4);">Seedance 2.0を使い始める</a>
+  <a href="https://app.seedance22.com/ja/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=ja_guide_detail&utm_content=article_body" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2rem; background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 14px rgba(245,87,108,0.4);">Seedance 2.0を使い始める</a>
 </div>

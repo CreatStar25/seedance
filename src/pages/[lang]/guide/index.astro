@@ -7,6 +7,7 @@ import SEOHead from '../../../components/SEOHead.astro';
 import PersistLang from '../../../components/PersistLang.astro';
 import { loadTranslations } from '../../../i18n/loadTranslations';
 import GuideIndexLayout from '../../../components/guide/GuideIndexLayout.astro';
+import { buildAppUrl } from '../../../utils/appUrl';
 
 export async function getStaticPaths() {
   return Object.keys(languages)
@@ -47,7 +48,7 @@ const guidePageDescription = t.guide?.description ?? t.seo?.description;
 const guidePageKeywords = t.guide?.keywords ?? t.seo?.keywords;
 
 const guideBase = lang === 'en' ? '/guide/' : `/${lang}/guide/`;
-const appUrl = 'https://app.seedance22.com/generate/video-tools/seedance2.0';
+const appUrl = buildAppUrl(lang, { pageType: 'guide_index', placement: 'guide_index_hero' });
 ---
 
 <html lang={toBcp47Lang(lang)} dir={['ar', 'fa'].includes(lang) ? 'rtl' : 'ltr'} data-lang={lang}>

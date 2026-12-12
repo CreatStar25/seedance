@@ -89,7 +89,7 @@ Semak muka, tangan, bentuk produk, teks dan persilangan bingkai demi bingkai. Fa
 Selepas topik, rujukan dan prompt pertama siap, hasilkan satu syot ujian pendek. Sahkan subjek, produk dan gaya sebelum mengembangkan video.
 
 <div style="text-align:center; margin:2.5rem 0;">
-  <a href="https://app.seedance22.com/ms/generate/video-tools/seedance/" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding:1rem 2rem; background:linear-gradient(135deg,#7c3aed 0%,#ec4899 55%,#f59e0b 100%); color:#fff; font-weight:800; font-size:1.125rem; border-radius:9999px; text-decoration:none; box-shadow:0 10px 30px rgba(124,58,237,.35);">Mula gunakan Seedance</a>
+  <a href="https://app.seedance22.com/ms/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=ms_blog_detail&utm_content=article_body" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding:1rem 2rem; background:linear-gradient(135deg,#7c3aed 0%,#ec4899 55%,#f59e0b 100%); color:#fff; font-weight:800; font-size:1.125rem; border-radius:9999px; text-decoration:none; box-shadow:0 10px 30px rgba(124,58,237,.35);">Mula gunakan Seedance</a>
 </div>
 
 Seedance 2.5 menjimatkan masa apabila prompt, rujukan dan semakan dibuat dengan baik. Pecahkan tugas, nyatakan keutamaan dan tambah kerumitan secara berperingkat.

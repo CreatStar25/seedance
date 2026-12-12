@@ -89,7 +89,7 @@ lang: "ko"
 주제, 참고 자료, 첫 프롬프트를 준비했다면 짧은 테스트 숏부터 생성하세요. 인물, 제품, 영상 스타일을 확인한 뒤 전체 영상으로 확장하는 것이 좋습니다.
 
 <div style="text-align:center; margin:2.5rem 0;">
-  <a href="https://app.seedance22.com/ko/generate/video-tools/seedance/" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding:1rem 2rem; background:linear-gradient(135deg,#7c3aed 0%,#ec4899 55%,#f59e0b 100%); color:#fff; font-weight:800; font-size:1.125rem; border-radius:9999px; text-decoration:none; box-shadow:0 10px 30px rgba(124,58,237,.35);">Seedance 시작하기</a>
+  <a href="https://app.seedance22.com/ko/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=ko_blog_detail&utm_content=article_body" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding:1rem 2rem; background:linear-gradient(135deg,#7c3aed 0%,#ec4899 55%,#f59e0b 100%); color:#fff; font-weight:800; font-size:1.125rem; border-radius:9999px; text-decoration:none; box-shadow:0 10px 30px rgba(124,58,237,.35);">Seedance 시작하기</a>
 </div>
 
 Seedance 2.5의 효율은 프롬프트 구조, 참고 자료, 검수 과정에서 결정됩니다. 작업을 작은 숏으로 나누고 우선순위를 명확히 한 뒤 복잡도를 조금씩 높이면 결과가 더 안정적입니다.

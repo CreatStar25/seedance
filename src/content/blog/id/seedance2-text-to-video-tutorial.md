@@ -10,7 +10,7 @@ lang: "id"
 
 **Seedance 2.0** membawa pembuatan video AI dari tahap "mencoba-coba" ke tahap kreasi terkontrol "tingkat sutradara", dengan dukungan input multimodal berupa teks, gambar, video, dan audio. Artikel ini adalah **tutorial praktis pembuatan video dari teks dengan Seedance 2.0**, membantu Anda membuat film pendek terkontrol menggunakan teks + materi referensi.
 
-**[👉 Gunakan Seedance Sekarang](https://app.seedance22.com/generate/video-tools/seedance2.0)**
+**[👉 Gunakan Seedance Sekarang](https://app.seedance22.com/id/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=id_blog_detail&utm_content=article_body)**
 
 ![Pembuatan Video dari Teks Seedance 2.0](https://img.seedance22.com/aiweb/seedance2-text-to-video-cover.png)
 
@@ -45,4 +45,4 @@ Dengan cara ini, **pembuatan video dari teks Seedance 2.0** akan dieksekusi sesu
 
 Ikuti langkah-langkah di atas untuk menyelesaikan alur kerja lengkap dari teks ke video. Ingin segera mencoba? Klik tombol di bawah.
 
-**[👉 Gunakan Seedance Sekarang](https://app.seedance22.com/generate/video-tools/seedance2.0)**
+**[👉 Gunakan Seedance Sekarang](https://app.seedance22.com/id/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=id_blog_detail&utm_content=article_body)**

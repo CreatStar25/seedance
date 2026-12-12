@@ -29,5 +29,5 @@ Ta formuła gwarantuje, że SI otrzyma wszystkie niezbędne wymiary informacji, 
 Po opanowaniu tych technik będziesz mógł używać Seedance 2.0 swobodnie. Spróbuj wygenerować swoje pierwsze ujęcie o "jakości kinowej" już teraz!
 
 <div style="text-align:center; margin: 2rem 0;">
-  <a href="https://app.seedance22.com/pl/generate/video-tools/seedance/" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2rem; background: linear-gradient(135deg, #ec4899 0%, #8b5cf6 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 14px rgba(236,72,153,0.4);">Zacznij używać Seedance 2.0</a>
+  <a href="https://app.seedance22.com/pl/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=pl_guide_detail&utm_content=article_body" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2rem; background: linear-gradient(135deg, #ec4899 0%, #8b5cf6 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 14px rgba(236,72,153,0.4);">Zacznij używać Seedance 2.0</a>
 </div>

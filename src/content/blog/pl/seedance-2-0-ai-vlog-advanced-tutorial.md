@@ -16,7 +16,7 @@ Animowany vlog bez nagrywania i bez planu filmowego? **Seedance 2.0** czyta zrzu
 Wykonaj kroki poniżej. Przycisk prowadzi od razu do generatora.
 
 <div style="text-align:center; margin: 2rem 0;">
-  <a href="https://app.seedance22.com/pl/generate/video-tools/seedance/" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2.5rem; background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 20px rgba(99,102,241,0.4);">Rozpocznij z Seedance 2.0</a>
+  <a href="https://app.seedance22.com/pl/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=pl_blog_detail&utm_content=article_body" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2.5rem; background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 20px rgba(99,102,241,0.4);">Rozpocznij z Seedance 2.0</a>
 </div>
 
 ## 1. Storyboard w tabeli
@@ -94,7 +94,7 @@ Pętla **Seedance 2.0**: **storyboard → postać → Pełne odniesienie → pro
 Wgraj storyboard i postać na stronie, aby przetestować.
 
 <div style="text-align:center; margin: 2rem 0;">
-  <a href="https://app.seedance22.com/pl/generate/video-tools/seedance/" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2.5rem; background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 20px rgba(99,102,241,0.4);">Rozpocznij z Seedance 2.0</a>
+  <a href="https://app.seedance22.com/pl/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=pl_blog_detail&utm_content=article_body" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2.5rem; background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%); color: #fff; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 20px rgba(99,102,241,0.4);">Rozpocznij z Seedance 2.0</a>
 </div>
 
 ****Wyszukiwania**: Seedance 2.0, samouczek Seedance, vlog AI, krótka animacja, Pełne odniesienie.**

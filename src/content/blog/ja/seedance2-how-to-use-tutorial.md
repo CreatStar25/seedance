@@ -9,13 +9,13 @@ lang: "ja"
 
 **Seedance 2.0 の使い方は？** これはByteDanceのマルチモーダル動画生成モデルで、即夢プラットフォーム上で画像から動画、テキストから動画を生成し、カメラワークや音声・映像の制御が可能です。本記事は **Seedance 2.0** 初心者向けの完全チュートリアルです。
 
-**[👉 Seedanceを今すぐ使う](https://app.seedance22.com/generate/video-tools/seedance2.0)**
+**[👉 Seedanceを今すぐ使う](https://app.seedance22.com/ja/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=ja_blog_detail&utm_content=article_body)**
 
 ![Seedance 2.0 の使い方](https://img.seedance22.com/aiweb/seedance2-how-to-use-cover.png)
 
 ## 一、アクセス方法
 
-即夢は **Seedance 2.0** の完全なプラットフォームです。ワンクリックアクセス：https://app.seedance22.com/generate/video-tools/seedance2.0
+即夢は **Seedance 2.0** の完全なプラットフォームです。ワンクリックアクセス：https://app.seedance22.com/ja/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=ja_blog_detail&utm_content=article_body
 
 ## 二、2つのモード
 
@@ -32,4 +32,4 @@ lang: "ja"
 
 この **Seedance 2.0 の使い方** チュートリアルに従えば、ゼロから動画制作まで進められます。すぐに体験したい方は、下のボタンをクリックしてください。
 
-**[👉 Seedanceを今すぐ使う](https://app.seedance22.com/generate/video-tools/seedance2.0)**
+**[👉 Seedanceを今すぐ使う](https://app.seedance22.com/ja/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=ja_blog_detail&utm_content=article_body)**

@@ -89,7 +89,7 @@ Vérifiez visages, mains, produit, textes et collisions image par image. Faits, 
 Une fois le sujet, les références et le premier prompt prêts, générez un plan court. Validez sujet, produit et style avant d’étendre la séquence.
 
 <div style="text-align:center; margin:2.5rem 0;">
-  <a href="https://app.seedance22.com/fr/generate/video-tools/seedance/" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding:1rem 2rem; background:linear-gradient(135deg,#7c3aed 0%,#ec4899 55%,#f59e0b 100%); color:#fff; font-weight:800; font-size:1.125rem; border-radius:9999px; text-decoration:none; box-shadow:0 10px 30px rgba(124,58,237,.35);">Commencer à utiliser Seedance</a>
+  <a href="https://app.seedance22.com/fr/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=fr_blog_detail&utm_content=article_body" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding:1rem 2rem; background:linear-gradient(135deg,#7c3aed 0%,#ec4899 55%,#f59e0b 100%); color:#fff; font-weight:800; font-size:1.125rem; border-radius:9999px; text-decoration:none; box-shadow:0 10px 30px rgba(124,58,237,.35);">Commencer à utiliser Seedance</a>
 </div>
 
 Seedance 2.5 devient efficace avec de bons prompts, des références cohérentes et une vérification attentive. Découpez le travail, hiérarchisez les demandes et ajoutez progressivement la complexité.

@@ -9,13 +9,13 @@ lang: "tr"
 
 **Seedance 2.0 nasıl kullanılır**? ByteDance'ın multimodal video üretim modeli olan Seedance 2.0, JIMENG platformunda resimden videoya, metinden videoya dönüşüm yapabilir ve kamera hareketleri ile ses-görüntü kontrolü sağlar. Bu yazı, **Seedance 2.0** için yeni başlayanların eksiksiz kılavuzudur.
 
-**[👉 Hemen Seedance'ı Kullan](https://app.seedance22.com/generate/video-tools/seedance2.0)**
+**[👉 Hemen Seedance'ı Kullan](https://app.seedance22.com/tr/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=tr_blog_detail&utm_content=article_body)**
 
 ![Seedance 2.0 Nasıl Kullanılır](https://img.seedance22.com/aiweb/seedance2-how-to-use-cover.png)
 
 ## 1. Giriş
 
-JIMENG, **Seedance 2.0**'ın tam platformudur. Tek tıkla giriş: https://app.seedance22.com/generate/video-tools/seedance2.0
+JIMENG, **Seedance 2.0**'ın tam platformudur. Tek tıkla giriş: https://app.seedance22.com/tr/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=tr_blog_detail&utm_content=article_body
 
 ## 2. İki Mod
 
@@ -32,4 +32,4 @@ JIMENG, **Seedance 2.0**'ın tam platformudur. Tek tıkla giriş: https://app.se
 
 Bu **Seedance 2.0 nasıl kullanılır** kılavuzunu takip ederek sıfırdan videonuzu oluşturabilirsiniz. Hemen denemek isterseniz, aşağıdaki butona tıklayın.
 
-**[👉 Hemen Seedance'ı Kullan](https://app.seedance22.com/generate/video-tools/seedance2.0)**
+**[👉 Hemen Seedance'ı Kullan](https://app.seedance22.com/tr/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=tr_blog_detail&utm_content=article_body)**
