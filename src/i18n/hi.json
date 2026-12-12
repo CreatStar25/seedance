@@ -1,7 +1,7 @@
 {
   "seo": {
-    "title": "Seedance 2.0 - बुद्धिमान एआई वीडियो निर्माण मंच | Seedance हिंदी संस्करण",
-    "description": "Seedance 2.0 एक अत्याधुनिक AI वीडियो जनरेशन मॉडल है जो सिनेमाई गुणवत्ता वाली सामग्री निर्माण के लिए टेक्स्ट, छवि, ऑडियो और वीडियो इनपुट का समर्थन करता है।",
+    "title": "Seedance 2.5 AI वीडियो जनरेटर | फ्री ट्रायल और गाइड",
+    "description": "Seedance 2.5 और 2.0 के साथ टेक्स्ट, इमेज और ऑडियो से सिनेमैटिक AI वीडियो बनाएं। फ्री ट्रायल, मल्टीमॉडल प्रॉम्प्ट गाइड, कैमरा कंट्रोल और हिंदी ट्यूटोरियल।",
     "keywords": "Seedance, Seedance 2.0, AI video, AI video generator, text to video, image to video, multimodal AI"
   },
   "nav": {
@@ -456,23 +456,25 @@
     "tips": "उपयोग टिप्स",
     "feedback": "फ़ीडबैक",
     "cta_entry": "अभी Seedance उपयोग करें",
-    "read_full": "पूरा लेख पढ़ें →"
+    "read_full": "पूरा लेख पढ़ें →",
+    "page_title": "Seedance 2.5 & 2.0 गाइड: प्रॉम्प्ट, कैमरा और ट्यूटोरियल",
+    "description": "Seedance 2.5 और 2.0 के चरण-दर-चरण हिंदी ट्यूटोरियल: उपयोग मैनुअल, मल्टीमॉडल रेफरेंस, कैमरा मूवमेंट प्रॉम्प्ट फॉर्मूला और वॉइस कंसिस्टेंसी टिप्स।"
   },
   "about": {
-    "title": "About",
-    "description": "About Seedance 2.0 - AI video generation platform.",
+    "title": "हमारे बारे में — Seedance AI वीडियो गाइड और प्लेटफ़ॉर्म",
+    "description": "Seedance22 के बारे में जानें: हमारा बहुभाषी गाइड हब जो क्रिएटर्स को Seedance 2.5 और 2.0 के साथ प्रोफेशनल AI वीडियो बनाने में मदद करता है।",
     "heading": "About Seedance 2.0",
     "content": "Seedance 2.0 is a unified multimodal AI video generation platform, empowering creators with director-level control and cinematic quality. We support text, image, audio, and video inputs for professional content creation."
   },
   "privacy": {
-    "title": "गोपनीयता नीति",
-    "description": "Privacy Policy for Seedance 2.0.",
+    "title": "गोपनीयता नीति — Seedance AI वीडियो गाइड",
+    "description": "Seedance22 की गोपनीयता नीति पढ़ें और जानें कि हमारी AI वीडियो गाइड वेबसाइट पर कुकीज़, एनालिटिक्स और उपयोगकर्ता डेटा की सुरक्षा कैसे की जाती है।",
     "heading": "गोपनीयता नीति",
     "content": "हम आपकी गोपनीयता का सम्मान करते हैं। यह नीति बताती है कि जब आप हमारी सेवाओं का उपयोग करते हैं तो हम आपकी जानकारी कैसे एकत्र, उपयोग और सुरक्षित करते हैं। हम अपने AI वीडियो प्लेटफ़ॉर्म को बेहतर बनाने और आपको बेहतर अनुभव प्रदान करने के लिए डेटा का उपयोग करते हैं। हम आपकी व्यक्तिगत जानकारी को तृतीय पक्षों को नहीं बेचते हैं।"
   },
   "terms": {
-    "title": "सेवा की शर्तें",
-    "description": "Terms of Service for Seedance 2.0.",
+    "title": "सेवा की शर्तें — Seedance AI वीडियो गाइड",
+    "description": "Seedance22 की सेवा की शर्तें देखें जिनमें ट्यूटोरियल उपयोग के नियम, बौद्धिक संपदा अधिकार और थर्ड-पार्टी प्लेटफ़ॉर्म लिंक की जानकारी शामिल है।",
     "heading": "सेवा की शर्तें",
     "content": "Seedance 2.0 का उपयोग करके आप इन शर्तों से सहमत होते हैं। हमारी सेवा केवल वैध उपयोग के लिए प्रदान की जाती है। आप अपने बनाए गए कंटेंट के अधिकार रखते हैं; हम मॉडलों को बेहतर बनाने के लिए अनाम डेटा का उपयोग कर सकते हैं। हम इन शर्तों को अपडेट करने का अधिकार सुरक्षित रखते हैं; सेवा का निरंतर उपयोग स्वीकार्यता माना जाएगा।"
   }

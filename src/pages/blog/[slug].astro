@@ -41,12 +41,18 @@ const formattedDate = new Date(rawDate).toLocaleDateString(lang, {
   month: 'long',
   day: 'numeric',
 });
+const seoTitle =
+  post.data.appendBrandToTitle === false ||
+  post.data.title.toLowerCase().includes('seedance') ||
+  post.data.title.length > 50
+    ? post.data.title
+    : `${post.data.title} - Seedance`;
 ---
 
 <html lang={lang} data-lang={lang}>
   <head>
     <SEOHead
-      title={post.data.appendBrandToTitle === false ? post.data.title : `${post.data.title} - Seedance`}
+      title={seoTitle}
       description={post.data.description}
       keywords={t.seo?.keywords}
       lang={lang}
@@ -54,6 +60,11 @@ const formattedDate = new Date(rawDate).toLocaleDateString(lang, {
       image={coverImage}
       schemaType="article"
       hreflangLocales={hreflangLocales}
+      breadcrumbs={[
+        { name: t.nav?.home || 'Home', url: '/' },
+        { name: t.nav?.blog || 'Blog', url: '/blog/' },
+        { name: post.data.title, url: `/blog/${blogSlug}/` },
+      ]}
       article={{
         datePublished: new Date(rawDate).toISOString().split('T')[0],
         dateModified: post.data.lastModified ? new Date(post.data.lastModified).toISOString().split('T')[0] : new Date(rawDate).toISOString().split('T')[0],

@@ -1,6 +1,6 @@
 ---
 import { getCollection } from 'astro:content';
-import { languages } from '../../../i18n/locales';
+import { languages, toBcp47Lang } from '../../../i18n/locales';
 import Header from '../../../components/Header.astro';
 import Footer from '../../../components/Footer.astro';
 import SEOHead from '../../../components/SEOHead.astro';
@@ -48,12 +48,18 @@ const articleAuthor = post.data.author ?? 'Seedance Team';
 const formattedDate = new Date(rawDate).toLocaleDateString(lang, {
   year: 'numeric', month: 'long', day: 'numeric'
 });
+const seoTitle =
+  post.data.appendBrandToTitle === false ||
+  post.data.title.toLowerCase().includes('seedance') ||
+  post.data.title.length > 50
+    ? post.data.title
+    : `${post.data.title} - Seedance`;
 ---
 
-<html lang={lang} dir={['ar','fa'].includes(lang) ? 'rtl' : 'ltr'} data-lang={lang}>
+<html lang={toBcp47Lang(lang!)} dir={['ar','fa'].includes(lang!) ? 'rtl' : 'ltr'} data-lang={lang}>
   <head>
     <SEOHead 
-      title={post.data.appendBrandToTitle === false ? post.data.title : `${post.data.title} - Seedance`}
+      title={seoTitle}
       description={post.data.description} 
       keywords={t.seo?.keywords}
       lang={lang}
@@ -61,6 +67,11 @@ const formattedDate = new Date(rawDate).toLocaleDateString(lang, {
       image={coverImage}
       schemaType="article"
       hreflangLocales={hreflangLocales}
+      breadcrumbs={[
+        { name: t.nav?.home || 'Home', url: `/${lang}/` },
+        { name: t.nav?.blog || 'Blog', url: `/${lang}/blog/` },
+        { name: post.data.title, url: `/${lang}/blog/${blogSlugParam}/` },
+      ]}
       article={{
         datePublished: new Date(rawDate).toISOString().split('T')[0],
         dateModified: post.data.lastModified ? new Date(post.data.lastModified).toISOString().split('T')[0] : new Date(rawDate).toISOString().split('T')[0],

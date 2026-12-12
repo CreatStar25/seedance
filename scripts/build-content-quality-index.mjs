@@ -61,6 +61,8 @@ function normalizedFingerprint(text) {
   return createHash('sha256').update(normalized).digest('hex');
 }
 
+const cjkLocales = new Set(['zh-cn', 'zh-tw', 'ja', 'ko']);
+
 const records = [];
 for (const file of await walk(contentRoot)) {
   const parts = relative(contentRoot, file).split(sep);
@@ -73,7 +75,8 @@ for (const file of await walk(contentRoot)) {
   const words = countWords(text, lang);
   const characters = text.replace(/\s/g, '').length;
   const headings = (body.match(/^#{2,4}\s+\S/gm) ?? []).length;
-  const paragraphs = body.split(/\n\s*\n/).filter((block) => visibleText(block).length >= 80).length;
+  const minParagraphChars = cjkLocales.has(lang) ? 30 : 60;
+  const paragraphs = body.split(/\n\s*\n/).filter((block) => visibleText(block).length >= minParagraphChars).length;
   records.push({
     key: `${collection}/${lang}/${slug}`,
     collection,
@@ -100,7 +103,14 @@ for (const record of records) {
   const reasons = [];
   const exactCopies = fingerprints.get(record.fingerprint) ?? [];
   const explicitNoindex = record.seoIndex === 'noindex';
-  const severeThin = record.characters < 500 || record.words < 100 || record.headings < 2 || record.paragraphs < 3;
+  const isCjk = cjkLocales.has(record.lang);
+  const minChars = isCjk ? 280 : 500;
+  const minWords = 120;
+  const hasAdequateStructure =
+    (record.headings >= 2 && record.paragraphs >= 2) ||
+    (record.headings >= 1 && record.paragraphs >= 3) ||
+    record.paragraphs >= 5;
+  const severeThin = record.characters < minChars || record.words < minWords || !hasAdequateStructure;
   const crossLocaleExactCopy = exactCopies.some((other) => other.lang !== record.lang);
 
   if (explicitNoindex) reasons.push('frontmatter-noindex');
@@ -122,7 +132,7 @@ for (const record of records) {
 const noindexCount = Object.values(entries).filter((entry) => !entry.indexable).length;
 const report = {
   generatedAt: new Date().toISOString(),
-  policyVersion: 1,
+  policyVersion: 2,
   summary: { total: records.length, indexable: records.length - noindexCount, noindex: noindexCount },
   entries,
 };

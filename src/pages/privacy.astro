@@ -10,7 +10,15 @@ const t = (await import('../i18n/en.json')).default;
 
 <html lang="en" class="scroll-smooth" data-lang={lang}>
   <head>
-    <SEOHead title={t.privacy?.title ?? 'Privacy Policy'} description={t.privacy?.description || t.seo?.description || ''} lang={lang} />
+    <SEOHead
+      title={t.privacy?.title ?? 'Privacy Policy'}
+      description={t.privacy?.description || t.seo?.description || ''}
+      lang={lang}
+      breadcrumbs={[
+        { name: t.nav?.home || 'Home', url: '/' },
+        { name: t.privacy?.heading ?? 'Privacy Policy', url: '/privacy/' },
+      ]}
+    />
   </head>
   <body class="bg-white text-gray-900 font-sans antialiased">
     <PersistLang lang={lang} />

@@ -1,7 +1,7 @@
 {
   "seo": {
-    "title": "Seedance 2.0 - Nền tảng tạo video AI thông minh | Seedance Phiên bản tiếng Việt",
-    "description": "Seedance 2.0 là mô hình tạo video AI hiện đại hỗ trợ đầu vào văn bản, hình ảnh, âm thanh và video để tạo nội dung chất lượng điện ảnh.",
+    "title": "Seedance 2.5 Tạo Video AI | Dùng Thử Miễn Phí & Hướng Dẫn",
+    "description": "Tạo video AI chuẩn điện ảnh từ văn bản, hình ảnh và âm thanh với Seedance 2.5 & 2.0. Dùng thử miễn phí, hướng dẫn viết prompt, điều khiển camera tiếng Việt.",
     "keywords": "Seedance, Seedance 2.0, AI video, AI video generator, text to video, image to video, multimodal AI"
   },
   "nav": {
@@ -26,7 +26,9 @@
     "tips": "Mẹo sử dụng",
     "feedback": "Phản hồi",
     "cta_entry": "Sử dụng Seedance ngay",
-    "read_full": "Đọc bài viết đầy đủ →"
+    "read_full": "Đọc bài viết đầy đủ →",
+    "page_title": "Hướng Dẫn Seedance 2.5 & 2.0: Prompt, Camera & Quy Trình",
+    "description": "Tổng hợp hướng dẫn chi tiết Seedance 2.5 và 2.0 bằng tiếng Việt: cách dùng cơ bản, cú pháp tham chiếu đa phương thức, công thức prompt và giữ giọng nói ổn định."
   },
   "product_features": {
     "text_to_video": {
@@ -459,20 +461,20 @@
     "description": "Tìm hiểu cách tạo video AI ấn tượng với Seedance 2.0. Hướng dẫn, mẹo và thực tiễn tốt nhất cho text-to-video, image-to-video và sáng tạo nội dung đa phương thức."
   },
   "about": {
-    "title": "Giới thiệu",
-    "description": "Giới thiệu về Seedance 2.0 - Nền tảng tạo video AI.",
+    "title": "Giới Thiệu Seedance — Hướng Dẫn & Nền Tảng Video AI",
+    "description": "Tìm hiểu về Seedance22: trung tâm tài liệu, hướng dẫn prompt và mẹo thực chiến đa ngôn ngữ giúp nhà sáng tạo làm chủ Seedance 2.5 và 2.0.",
     "heading": "Giới thiệu về Seedance 2.0",
     "content": "Seedance 2.0 là nền tảng tạo video AI đa phương thức thống nhất, trao quyền cho nhà sáng tạo với kiểm soát cấp đạo diễn và chất lượng điện ảnh. Chúng tôi hỗ trợ đầu vào văn bản, hình ảnh, âm thanh và video cho việc tạo nội dung chuyên nghiệp."
   },
   "privacy": {
-    "title": "Chính sách Quyền riêng tư",
-    "description": "Chính sách Quyền riêng tư cho Seedance 2.0.",
+    "title": "Chính Sách Bảo Mật — Seedance Video AI",
+    "description": "Đọc Chính sách bảo mật của Seedance22 để hiểu cách chúng tôi thu thập, sử dụng cookie, phân tích truy cập và bảo vệ thông tin người dùng trên website.",
     "heading": "Chính sách Quyền riêng tư",
     "content": "Chúng tôi tôn trọng quyền riêng tư của bạn. Chính sách này mô tả cách chúng tôi thu thập, sử dụng và bảo vệ thông tin của bạn khi bạn sử dụng dịch vụ của chúng tôi. Chúng tôi sử dụng dữ liệu để cải thiện nền tảng video AI và mang lại trải nghiệm tốt hơn cho bạn. Chúng tôi không bán thông tin cá nhân của bạn cho bên thứ ba."
   },
   "terms": {
-    "title": "Điều khoản Dịch vụ",
-    "description": "Điều khoản Dịch vụ cho Seedance 2.0.",
+    "title": "Điều Khoản Dịch Vụ — Seedance Video AI",
+    "description": "Xem Điều khoản dịch vụ của Seedance22 quy định về quyền sử dụng tài liệu hướng dẫn, sở hữu trí tuệ và miễn trừ trách nhiệm đối với nền tảng bên thứ ba.",
     "heading": "Điều khoản Dịch vụ",
     "content": "Bằng cách sử dụng Seedance 2.0, bạn đồng ý với các điều khoản này. Dịch vụ của chúng tôi được cung cấp cho việc sử dụng hợp pháp. Bạn giữ quyền đối với nội dung bạn tạo ra; chúng tôi có thể sử dụng dữ liệu ẩn danh để cải thiện mô hình của chúng tôi. Chúng tôi bảo lưu quyền cập nhật các điều khoản này; việc tiếp tục sử dụng cấu thành sự chấp nhận."
   }

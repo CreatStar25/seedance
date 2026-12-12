@@ -1,7 +1,7 @@
 {
   "seo": {
-    "title": "Seedance 2.0 - Intelligente KI-Videogenerierungsplattform | Seedance Deutsche Version",
-    "description": "Seedance 2.0 ist ein hochmodernes KI-Videogenerierungsmodell, das Text-, Bild-, Audio- und Videoeingaben für die Erstellung von Inhalten in Kinoqualität unterstützt.",
+    "title": "Seedance 2.5 KI-Videogenerator | Gratis & Anleitungen",
+    "description": "Erstelle filmreife KI-Videos aus Text, Bildern und Audio mit Seedance 2.5 & 2.0. Kostenlos testen, Prompt-Handbuch, Kamerasteuerung und Tutorials auf Deutsch.",
     "keywords": "Seedance, Seedance 2.0, AI video, AI video generator, text to video, image to video, multimodal AI"
   },
   "nav": {
@@ -26,7 +26,9 @@
     "tips": "Nutzungstipps",
     "feedback": "Ruckmeldung",
     "cta_entry": "Seedance Jetzt Nutzen",
-    "read_full": "Ganzen Artikel lesen →"
+    "read_full": "Ganzen Artikel lesen →",
+    "page_title": "Seedance 2.5 & 2.0 Guides: Prompts, Kamera & Tutorials",
+    "description": "Schritt-für-Schritt-Anleitungen für Seedance 2.5 und 2.0 auf Deutsch: multimodale Referenzen, Prompt-Formeln, Kamerabewegungen und konsistente Charakterstimmen."
   },
   "product_features": {
     "text_to_video": {
@@ -459,20 +461,20 @@
     "description": "Lernen Sie, mit Seedance 2.0 beeindruckende KI‑Videos zu erstellen. Tutorials, Tipps und Best Practices für Text-zu-Video, Bild-zu-Video und multimodale Content-Erstellung."
   },
   "about": {
-    "title": "Über Uns",
-    "description": "Über Seedance 2.0 - KI-Video-Generierungsplattform.",
+    "title": "Über Seedance — KI-Video-Guides & Plattform",
+    "description": "Erfahre mehr über Seedance22: unsere mehrsprachigen Tutorials, Prompt-Handbücher und Praxisleitfäden für hochwertige KI-Videos mit Seedance 2.5 und 2.0.",
     "heading": "Über Seedance 2.0",
     "content": "Seedance 2.0 ist eine vereinheitlichte multimodale KI-Video-Generierungsplattform, die Kreativen regieartige Kontrolle und filmische Qualität bietet. Wir unterstützen Text-, Bild-, Audio- und Videoeingaben für professionelle Inhaltserstellung."
   },
   "privacy": {
-    "title": "Datenschutzrichtlinie",
-    "description": "Datenschutzrichtlinie für Seedance 2.0.",
+    "title": "Datenschutzerklärung — Seedance KI-Video-Guide",
+    "description": "Lies die Datenschutzerklärung von Seedance22 und erfahre, wie wir Cookies, Webanalyse und Besucherdaten beim Nutzen unserer KI-Video-Anleitungen schützen.",
     "heading": "Datenschutzrichtlinie",
     "content": "Wir respektieren Ihre Privatsphäre. Diese Richtlinie beschreibt, wie wir Ihre Informationen sammeln, verwenden und schützen, wenn Sie unsere Dienste nutzen. Wir verwenden Daten zur Verbesserung unserer KI-Videoplattform und um Ihnen eine bessere Erfahrung zu bieten. Wir verkaufen Ihre persönlichen Daten nicht an Dritte."
   },
   "terms": {
-    "title": "Nutzungsbedingungen",
-    "description": "Nutzungsbedingungen für Seedance 2.0.",
+    "title": "Nutzungsbedingungen — Seedance KI-Video-Guide",
+    "description": "Lies die Nutzungsbedingungen von Seedance22 zu Inhaltsrechten, Haftungsausschlüssen für externe Plattformen und Regeln für unsere Seedance-Tutorials.",
     "heading": "Nutzungsbedingungen",
     "content": "Durch die Nutzung von Seedance 2.0 stimmen Sie diesen Bedingungen zu. Unser Dienst wird für rechtmäßige Zwecke bereitgestellt. Sie behalten die Rechte an Inhalten, die Sie erstellen; wir können anonymisierte Daten zur Verbesserung unserer Modelle verwenden. Wir behalten uns das Recht vor, diese Bedingungen zu aktualisieren; die fortgesetzte Nutzung gilt als Zustimmung."
   }

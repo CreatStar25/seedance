@@ -28,6 +28,11 @@ interface Props {
   schemaType?: 'website' | 'article' | 'product' | 'faq';
   /** 若提供，仅对这些语种输出 hreflang（文章/教程等避免指向未构建 URL） */
   hreflangLocales?: string[];
+  /** 可选：面包屑导航，用于生成 BreadcrumbList 结构化数据 */
+  breadcrumbs?: Array<{
+    name: string;
+    url: string;
+  }>;
 }
 
 const { 
@@ -41,6 +46,7 @@ const {
   faqs,
   schemaType = 'website',
   hreflangLocales,
+  breadcrumbs,
 } = Astro.props;
 
 const ogType = schemaType === 'article' ? 'article' : 'website';
@@ -196,15 +202,18 @@ if (hreflangLocales && hreflangLocales.length > 0) {
   if (filtered.length > 0) langsForHreflang = filtered;
 }
 
-const alternateLinks = langsForHreflang.map((l) => {
-  const fullPath = buildLangPath(nakedPath, l);
-  const hreflang = localeMap[l] || l;
-  return { lang: hreflang, href: new URL(fullPath, siteBase).toString() };
-});
+const isNoindex = (robots || '').toLowerCase().includes('noindex');
+const alternateLinks = isNoindex
+  ? []
+  : langsForHreflang.map((l) => {
+      const fullPath = buildLangPath(nakedPath, l);
+      const hreflang = localeMap[l] || l;
+      return { lang: hreflang, href: new URL(fullPath, siteBase).toString() };
+    });
 
 /** Schema.org 要求的 @type 书写（PascalCase），避免富结果校验失败 */
 function schemaJsonLdType(
-  type: 'website' | 'organization' | 'product' | 'article' | 'faq' | 'softwareapplication'
+  type: 'website' | 'organization' | 'product' | 'article' | 'faq' | 'softwareapplication' | 'breadcrumb'
 ): string {
   const map: Record<string, string> = {
     website: 'WebSite',
@@ -213,12 +222,13 @@ function schemaJsonLdType(
     article: 'Article',
     faq: 'FAQPage',
     softwareapplication: 'SoftwareApplication',
+    breadcrumb: 'BreadcrumbList',
   };
   return map[type] ?? type;
 }
 
 // JSON-LD 结构化数据生成函数
-function generateStructuredData(type: 'website' | 'organization' | 'product' | 'article' | 'faq' | 'softwareapplication', data?: any) {
+function generateStructuredData(type: 'website' | 'organization' | 'product' | 'article' | 'faq' | 'softwareapplication' | 'breadcrumb', data?: any) {
   const baseData = {
     "@context": "https://schema.org",
     "@type": schemaJsonLdType(type),
@@ -318,6 +328,17 @@ function generateStructuredData(type: 'website' | 'organization' | 'product' | '
         }
       };
     
+    case 'breadcrumb':
+      return {
+        ...baseData,
+        "itemListElement": (data?.breadcrumbs || []).map((crumb: { name: string; url: string }, idx: number) => ({
+          "@type": "ListItem",
+          "position": idx + 1,
+          "name": crumb.name,
+          "item": crumb.url.startsWith('http') ? crumb.url : new URL(normalizePath(crumb.url), siteBase).toString()
+        }))
+      };
+
     default:
       return baseData;
   }
@@ -345,14 +366,22 @@ if (schemaType === 'faq') {
   structuredDataList.push(generateStructuredData('softwareapplication'));
 }
 
+// 如果提供了面包屑，添加 BreadcrumbList 结构化数据
+if (breadcrumbs && breadcrumbs.length > 0) {
+  structuredDataList.push(generateStructuredData('breadcrumb', { breadcrumbs }));
+}
+
 // x-default：优先英文对应 URL；无英文译文时退回当前 canonical
 const defaultLocaleCode = localeMap['en'] || 'en';
 const xDefaultHref =
   alternateLinks.find((l) => l.lang === defaultLocaleCode)?.href ?? canonicalURL.toString();
 
-// content-language meta（百度/360 依赖此 meta 识别语言）
-const contentLanguage = localeMap[lang] || (lang === 'en' ? 'en-US' : lang);
-const ogLocale = localeMap[lang] || (lang === 'en' ? 'en-US' : lang);
+const ogLocale = (localeMap[lang] || (lang === 'en' ? 'en_US' : lang)).replace('-', '_');
+const ogLocaleAlternates = isNoindex
+  ? []
+  : langsForHreflang
+      .filter((l) => l !== lang)
+      .map((l) => (localeMap[l] || l).replace('-', '_'));
 
 // 百度统计：仅在中文页面加载
 const loadBaiduAnalytics = lang === 'zh-cn' || lang === 'zh-tw';
@@ -366,6 +395,42 @@ const loadBaiduAnalytics = lang === 'zh-cn' || lang === 'zh-tw';
   gtag('js', new Date());
 
   gtag('config', 'G-BL7ZG5E9YR');
+
+  (function () {
+    if (typeof document === 'undefined' || window.__seedanceCtaBound) return;
+    window.__seedanceCtaBound = true;
+    document.addEventListener('click', function (ev) {
+      var target = ev.target && ev.target.closest ? ev.target.closest('a[href]') : null;
+      if (!target) return;
+      var rawHref = target.getAttribute('href') || '';
+      if (rawHref.indexOf('app.seedance22.com') === -1) return;
+      try {
+        var lang = document.documentElement.getAttribute('data-lang') || 'en';
+        var p = location.pathname || '/';
+        var pageType = 'home';
+        if (p.indexOf('/guide/') !== -1) pageType = /\/guide\/$/.test(p) ? 'guide_index' : 'guide_detail';
+        else if (p.indexOf('/blog/') !== -1) pageType = /\/blog\/$/.test(p) ? 'blog_index' : 'blog_detail';
+        else if (/\/(about|privacy|terms)\/$/.test(p)) pageType = 'legal';
+        var placement = target.getAttribute('data-cta-placement') ||
+          (target.closest('header') ? 'header' : target.closest('footer') ? 'footer' : target.closest('aside') ? 'sidebar' : 'body');
+        var url = new URL(target.href);
+        if (!url.searchParams.has('utm_source')) {
+          url.searchParams.set('utm_source', 'seedance22');
+          url.searchParams.set('utm_medium', 'seo');
+          url.searchParams.set('utm_campaign', lang + '_' + pageType);
+          url.searchParams.set('utm_content', placement);
+          target.href = url.toString();
+        }
+        gtag('event', 'cta_app_click', {
+          lang: lang,
+          page_type: pageType,
+          placement: placement,
+          page_path: p,
+          link_url: url.toString()
+        });
+      } catch (e) {}
+    }, true);
+  })();
 </script>
 
 {loadBaiduAnalytics && (
@@ -420,6 +485,9 @@ const loadBaiduAnalytics = lang === 'zh-cn' || lang === 'zh-tw';
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content={title} />
 <meta property="og:locale" content={ogLocale} />
+{ogLocaleAlternates.map((altLocale) => (
+  <meta property="og:locale:alternate" content={altLocale} />
+))}
 <meta property="og:site_name" content="Seedance 2.5" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content={title} />
@@ -427,10 +495,10 @@ const loadBaiduAnalytics = lang === 'zh-cn' || lang === 'zh-tw';
 <meta name="twitter:image" content={ogImage} />
 <meta name="twitter:image:alt" content={title} />
 
-{alternateLinks.map((link) => (
+{!isNoindex && alternateLinks.map((link) => (
   <link rel="alternate" hreflang={link.lang} href={link.href} />
 ))}
-<link rel="alternate" hreflang="x-default" href={xDefaultHref} />
+{!isNoindex && <link rel="alternate" hreflang="x-default" href={xDefaultHref} />}
 
 {/* JSON-LD：勿用 is:inline，否则子表达式不会被编译，页面会出现字面量 "{JSON.stringify...}" */}
 {structuredDataList.map((data) => (

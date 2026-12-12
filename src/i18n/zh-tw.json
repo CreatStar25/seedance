@@ -1,7 +1,7 @@
 {
   "seo": {
-    "title": "Seedance 2.0 - 智能AI視頻生成平台｜Seedance繁體中文版",
-    "description": "Seedance 2.0 是最先進的AI視頻生成模型，支持文本、圖像、音頻和視頻輸入，創造電影級內容。",
+    "title": "Seedance 2.5/2.0 繁體中文｜即夢 AI 影片生成與提示詞手冊",
+    "description": "即夢 Seedance 2.5/2.0 繁體中文入口與指南：提供文生影片、圖生影片、多模態 @參考語法、運鏡提示詞公式、免費試用入口與電腦版實戰教學。",
     "keywords": "Seedance, Seedance 2.0, AI video, AI video generator, text to video, image to video, multimodal AI"
   },
   "nav": {
@@ -441,7 +441,7 @@
     "page_title": "Seedance 部落格：AI 影片教學與指南",
     "read": "閱讀文章 →",
     "no_posts": "該語言暫無文章。",
-    "description": "學習如何使用 Seedance 2.0 建立驚豔的 AI 影片。這裡提供文生影片、圖生影片與多模態創作的教學、技巧與最佳實務。"
+    "description": "掌握即夢 Seedance 2.5 與 2.0 AI 影片創作技巧：匯整最新入口、版本升級解析、文生影片與圖生影片提示詞教學、以及商業短片工作流最佳實踐。"
   },
   "guide": {
     "title": "Seedance Guide",
@@ -456,23 +456,25 @@
     "tips": "使用技巧",
     "feedback": "回饋",
     "cta_entry": "立即使用 Seedance",
-    "read_full": "閱讀完整文章 →"
+    "read_full": "閱讀完整文章 →",
+    "page_title": "即夢 Seedance 2.5/2.0 使用手冊與提示詞教學大全",
+    "description": "完整收錄即夢 Seedance 2.5/2.0 實戰手冊：新手入門步驟、多模態參考語法、電影級運鏡提示詞公式、角色音色一致性技巧與常見問題排解。"
   },
   "about": {
-    "title": "About",
-    "description": "About Seedance 2.0 - AI video generation platform.",
+    "title": "關於我們｜Seedance 2.5/2.0 繁體中文指南站",
+    "description": "認識 Seedance22 繁體中文指南站：致力提供即夢 Seedance 2.5 與 2.0 完整提示詞手冊、運鏡教學、版本評測與跨語系 AI 影片創作資源。",
     "heading": "About Seedance 2.0",
     "content": "Seedance 2.0 is a unified multimodal AI video generation platform, empowering creators with director-level control and cinematic quality. We support text, image, audio, and video inputs for professional content creation."
   },
   "privacy": {
-    "title": "隱私權政策",
-    "description": "Privacy Policy for Seedance 2.0.",
+    "title": "隱私權政策｜Seedance 2.5/2.0 繁體中文指南站",
+    "description": "閱讀 Seedance22 隱私權政策，了解本站在您瀏覽 AI 影片教學與使用指南時如何處理網站分析、Cookie 與個人資料保護機制。",
     "heading": "隱私權政策",
     "content": "我們尊重您的隱私權。本政策說明我們如何在使用我們服務時收集、使用與保護您的資訊。我們使用數據以改進 AI 視頻平台並為您提供更好的體驗。我們不會向第三方出售您的個人資訊。"
   },
   "terms": {
-    "title": "服務條款",
-    "description": "Terms of Service for Seedance 2.0.",
+    "title": "服務條款｜Seedance 2.5/2.0 繁體中文指南站",
+    "description": "查閱 Seedance22 服務條款，了解本網站教學資源的使用規範、內容著作權、第三方工具入口免責聲明與使用者權利義務。",
     "heading": "服務條款",
     "content": "使用 Seedance 2.0 即表示您同意本條款。我們的服務僅供合法用途。您保留對所創作內容的權利；我們可能使用匿名化資料改進模型。我們保留更新條款的權利；繼續使用即視為接受。"
   }

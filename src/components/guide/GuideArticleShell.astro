@@ -89,10 +89,22 @@ const homeHref = lang === 'en' ? '/' : `/${lang}/`;
             <p class="text-xs font-bold uppercase tracking-widest text-amber-700/90 mb-3">{nav.guide}</p>
             <h1 class="text-3xl sm:text-4xl font-black text-slate-900 tracking-tight leading-tight mb-4">{title}</h1>
             <p class="text-slate-600 text-base leading-relaxed max-w-2xl">{description}</p>
-            <div class="mt-5 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-slate-500">
-              {author && <span class="font-semibold text-slate-800">{author}</span>}
-              {author && <span class="text-slate-300">·</span>}
-              <time datetime={formattedDate}>{formattedDate}</time>
+            <div class="mt-5 flex flex-wrap items-center justify-between gap-4 text-sm text-slate-500">
+              <div class="flex flex-wrap items-center gap-x-3 gap-y-1">
+                {author && <span class="font-semibold text-slate-800">{author}</span>}
+                {author && <span class="text-slate-300">·</span>}
+                <time datetime={formattedDate}>{formattedDate}</time>
+              </div>
+              <a
+                href={appUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                data-cta-placement="guide_top"
+                class="inline-flex items-center gap-1.5 rounded-full bg-slate-900 px-4 py-2 text-xs font-bold text-white hover:bg-amber-600 transition-colors"
+              >
+                {g.cta_entry || g.official_platform || 'Try Seedance'}
+                <span aria-hidden="true">→</span>
+              </a>
             </div>
           </header>
 
@@ -116,7 +128,7 @@ const homeHref = lang === 'en' ? '/' : `/${lang}/`;
           <h2 class="text-sm font-bold text-slate-900 mb-3 pb-2 border-b border-slate-200">{g.quick_links}</h2>
           <ul class="space-y-2">
             <li>
-              <a href={appUrl} target="_blank" rel="noopener noreferrer" class="text-slate-600 hover:text-amber-600 transition-colors">
+              <a href={appUrl} target="_blank" rel="noopener noreferrer" data-cta-placement="guide_sidebar" class="text-slate-600 hover:text-amber-600 transition-colors">
                 {g.official_platform}
               </a>
             </li>

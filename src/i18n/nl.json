@@ -1,7 +1,7 @@
 {
   "seo": {
-    "title": "Seedance 2.0 - Intelligent AI Video Generation Platform | Seedance Nederlandse Versie",
-    "description": "Seedance 2.0 is een state-of-the-art AI-videogeneratiemodel dat tekst-, beeld-, audio- en video-invoer ondersteunt voor het creëren van inhoud van bioscoopkwaliteit.",
+    "title": "Seedance 2.5 AI-Videogenerator | Gratis & Gidsen",
+    "description": "Maak filmische AI-video’s van tekst, beeld en audio met Seedance 2.5 & 2.0. Gratis proberen, prompt-handleiding, camerabesturing en tutorials in het Nederlands.",
     "keywords": "Seedance, Seedance 2.0, AI video, AI video generator, text to video, image to video, multimodal AI"
   },
   "nav": {
@@ -456,23 +456,25 @@
     "tips": "Gebruikstips",
     "feedback": "Terugkoppeling",
     "cta_entry": "Gebruik Seedance nu",
-    "read_full": "Lees volledig artikel →"
+    "read_full": "Lees volledig artikel →",
+    "page_title": "Seedance 2.5 & 2.0 Gidsen: Prompts, Camera & Tutorials",
+    "description": "Stapsgewijze Seedance 2.5 & 2.0 handleidingen in het Nederlands: multimodale referenties, promptformules, camerabewegingen en consistente stemmen."
   },
   "about": {
-    "title": "About",
-    "description": "About Seedance 2.0 - AI video generation platform.",
+    "title": "Over Seedance — AI-Videogidsen & Platform",
+    "description": "Lees meer over Seedance22: onze meertalige handleidingen, promptgidsen en praktische tutorials om professionele AI-video’s te maken met Seedance 2.5 en 2.0.",
     "heading": "About Seedance 2.0",
     "content": "Seedance 2.0 is a unified multimodal AI video generation platform, empowering creators with director-level control and cinematic quality. We support text, image, audio, and video inputs for professional content creation."
   },
   "privacy": {
-    "title": "Privacybeleid",
-    "description": "Privacy Policy for Seedance 2.0.",
+    "title": "Privacybeleid — Seedance AI-Videogids",
+    "description": "Lees het privacybeleid van Seedance22 over hoe wij omgaan met cookies, websitestatistieken en gegevensbescherming bij het gebruik van onze AI-videogidsen.",
     "heading": "Privacybeleid",
     "content": "Wij respecteren uw privacy. Dit beleid beschrijft hoe wij uw informatie verzamelen, gebruiken en beschermen wanneer u onze diensten gebruikt. Wij gebruiken gegevens om ons AI-videoplatform te verbeteren en u een betere ervaring te bieden. Wij verkopen uw persoonlijke informatie niet aan derden."
   },
   "terms": {
-    "title": "Servicevoorwaarden",
-    "description": "Terms of Service for Seedance 2.0.",
+    "title": "Gebruiksvoorwaarden — Seedance AI-Videogids",
+    "description": "Bekijk de gebruiksvoorwaarden van Seedance22 over websitegebruik, auteursrechten, externe platformlinks en richtlijnen voor onze Seedance-tutorials.",
     "heading": "Servicevoorwaarden",
     "content": "Door Seedance 2.0 te gebruiken, ga je akkoord met deze voorwaarden. Onze service is bedoeld voor rechtmatig gebruik. Jij behoudt rechten op de inhoud die je maakt; wij kunnen geanonimiseerde gegevens gebruiken om onze modellen te verbeteren. We behouden ons het recht voor deze voorwaarden bij te werken; voortgezet gebruik betekent acceptatie."
   }

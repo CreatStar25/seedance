@@ -5,6 +5,7 @@ import Footer from '../../../components/Footer.astro';
 import SEOHead from '../../../components/SEOHead.astro';
 import PersistLang from '../../../components/PersistLang.astro';
 import { loadTranslations } from '../../../i18n/loadTranslations';
+import { toBcp47Lang } from '../../../i18n/locales';
 import { localesForContentSlug } from '../../../i18n/hreflangLocales';
 import GuideArticleShell from '../../../components/guide/GuideArticleShell.astro';
 import RelatedContent from '../../../components/RelatedContent.astro';
@@ -61,12 +62,18 @@ const siblings = allGuides
 const guideIndexHref = lang === 'en' ? '/guide/' : `/${lang}/guide/`;
 const guideArticleBase = guideIndexHref;
 const appUrl = 'https://app.seedance22.com/generate/video-tools/seedance2.0';
+const seoTitle =
+  entry.data.appendBrandToTitle === false ||
+  entry.data.title.toLowerCase().includes('seedance') ||
+  entry.data.title.length > 50
+    ? entry.data.title
+    : `${entry.data.title} - Seedance`;
 ---
 
-<html lang={lang} dir={['ar', 'fa'].includes(lang!) ? 'rtl' : 'ltr'} data-lang={lang}>
+<html lang={toBcp47Lang(lang!)} dir={['ar', 'fa'].includes(lang!) ? 'rtl' : 'ltr'} data-lang={lang}>
   <head>
     <SEOHead
-      title={`${entry.data.title} - Seedance`}
+      title={seoTitle}
       description={entry.data.description}
       keywords={t.seo?.keywords}
       lang={lang}
@@ -74,6 +81,11 @@ const appUrl = 'https://app.seedance22.com/generate/video-tools/seedance2.0';
       image={coverImage}
       schemaType="article"
       hreflangLocales={hreflangLocales}
+      breadcrumbs={[
+        { name: t.nav?.home || 'Home', url: `/${lang}/` },
+        { name: t.nav?.guide || 'Guide', url: `/${lang}/guide/` },
+        { name: entry.data.title, url: `/${lang}/guide/${currentSlug}/` },
+      ]}
       article={{
         datePublished: new Date(rawDate).toISOString().split('T')[0],
         dateModified: entry.data.lastModified

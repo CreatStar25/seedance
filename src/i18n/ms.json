@@ -1,7 +1,7 @@
 {
   "seo": {
-    "title": "Seedance 2.0 - Platform Penjanaan Video AI Pintar | Seedance Versi Bahasa Melayu",
-    "description": "Seedance 2.0 ialah model penjanaan video AI canggih yang menyokong input teks, imej, audio dan video untuk penciptaan kandungan kualiti sinematik.",
+    "title": "Seedance 2.5 Penjana Video AI | Percuma & Panduan",
+    "description": "Hasilkan video AI sinematik daripada teks, imej dan audio dengan Seedance 2.5 & 2.0. Percubaan percuma, panduan prompt, kawalan kamera dan tutorial Melayu.",
     "keywords": "Seedance, Seedance 2.0, AI video, AI video generator, text to video, image to video, multimodal AI"
   },
   "nav": {
@@ -456,23 +456,25 @@
     "tips": "Tips Penggunaan",
     "feedback": "Maklum balas",
     "cta_entry": "Guna Seedance sekarang",
-    "read_full": "Baca artikel penuh →"
+    "read_full": "Baca artikel penuh →",
+    "page_title": "Panduan Seedance 2.5 & 2.0: Prompt, Kamera & Tutorial",
+    "description": "Tutorial lengkap Seedance 2.5 dan 2.0 dalam Bahasa Melayu: manual penggunaan, rujukan multimodal, formula prompt kamera dan tip konsistensi suara."
   },
   "about": {
-    "title": "About",
-    "description": "About Seedance 2.0 - AI video generation platform.",
+    "title": "Tentang Seedance — Panduan & Platform Video AI",
+    "description": "Ketahui lebih lanjut tentang Seedance22, pusat panduan berbilang bahasa, manual prompt dan tutorial praktikal untuk pencipta video AI Seedance 2.5 dan 2.0.",
     "heading": "About Seedance 2.0",
     "content": "Seedance 2.0 is a unified multimodal AI video generation platform, empowering creators with director-level control and cinematic quality. We support text, image, audio, and video inputs for professional content creation."
   },
   "privacy": {
-    "title": "Dasar Privasi",
-    "description": "Privacy Policy for Seedance 2.0.",
+    "title": "Dasar Privasi — Seedance Video AI",
+    "description": "Baca Dasar Privasi Seedance22 untuk mengetahui cara kami mengendalikan kuki, analitik laman dan perlindungan data pengguna semasa melayari panduan kami.",
     "heading": "Dasar Privasi",
     "content": "Kami menghormati privasi anda. Dasar ini menerangkan bagaimana kami mengumpul, menggunakan dan melindungi maklumat anda apabila anda menggunakan perkhidmatan kami. Kami menggunakan data untuk meningkatkan platform video AI kami dan memberikan anda pengalaman yang lebih baik. Kami tidak menjual maklumat peribadi anda kepada pihak ketiga."
   },
   "terms": {
-    "title": "Terma Perkhidmatan",
-    "description": "Terms of Service for Seedance 2.0.",
+    "title": "Terma Perkhidmatan — Seedance Video AI",
+    "description": "Semak Terma Perkhidmatan Seedance22 yang merangkumi garis panduan penggunaan laman, hak harta intelek dan penafian bagi pautan platform pihak ketiga.",
     "heading": "Terma Perkhidmatan",
     "content": "Dengan menggunakan Seedance 2.0, anda bersetuju dengan terma ini. Perkhidmatan kami disediakan untuk penggunaan yang sah. Anda mengekalkan hak ke atas kandungan yang anda hasilkan; kami mungkin menggunakan data tanpa nama untuk menambah baik model kami. Kami berhak mengemas kini terma ini; penggunaan berterusan dianggap sebagai penerimaan."
   }

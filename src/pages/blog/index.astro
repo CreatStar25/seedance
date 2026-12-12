@@ -39,7 +39,11 @@ function formatDate(date: Date) {
       description={blogPageDescription}
       keywords={blogPageKeywords}
       lang={lang}
-      image="https://img.seedance22.com/seedance/seedance-2-cover.webp"
+      image="https://img.seedance22.com/aiweb/seedance2-260812-1.png"
+      breadcrumbs={[
+        { name: t.nav?.home || 'Home', url: '/' },
+        { name: t.nav?.blog || 'Blog', url: '/blog/' },
+      ]}
     />
   </head>
   <body class="bg-white text-gray-900 font-sans antialiased flex flex-col min-h-screen">

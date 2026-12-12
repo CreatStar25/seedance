@@ -1,7 +1,7 @@
 {
   "seo": {
-    "title": "Seedance 2.0 - Plateforme de Génération Vidéo IA Intelligente | Seedance Version Française",
-    "description": "Seedance 2.0 est un modèle de génération vidéo IA de pointe prenant en charge les entrées texte, image, audio et vidéo pour la création de contenu de qualité cinématographique.",
+    "title": "Seedance 2.5 Générateur Vidéo IA | Gratuit & Guides",
+    "description": "Créez des vidéos IA cinématographiques depuis texte, images et audio avec Seedance 2.5 & 2.0. Essai gratuit, guides de prompts et tutoriels en français.",
     "keywords": "Seedance, Seedance 2.0, AI video, AI video generator, text to video, image to video, multimodal AI"
   },
   "nav": {
@@ -26,7 +26,9 @@
     "tips": "Conseils d'Utilisation",
     "feedback": "Retours",
     "cta_entry": "Utiliser Seedance Maintenant",
-    "read_full": "Lire l'article complet →"
+    "read_full": "Lire l'article complet →",
+    "page_title": "Guides Seedance 2.5 & 2.0 : Prompts, Caméra & Tutos",
+    "description": "Tutoriels complets Seedance 2.5 & 2.0 en français : manuel d’utilisation, références multimodales, mouvements de caméra, cohérence vocale et astuces IA."
   },
   "hero": {
     "title": "Contrôle de Niveau Réalisateur avec",
@@ -459,20 +461,20 @@
     "copyright": "© 2026 Seedance AI. Tous droits réservés."
   },
   "about": {
-    "title": "À Propos",
-    "description": "À propos de Seedance 2.0 - Plateforme de génération vidéo IA.",
+    "title": "À Propos de Seedance — Guides & Vidéo IA Multimodale",
+    "description": "Découvrez Seedance22, notre hub multilingue dédié aux guides, prompts et tutoriels pratiques pour créer des vidéos pro avec Seedance 2.5 et 2.0.",
     "heading": "À Propos de Seedance 2.0",
     "content": "Seedance 2.0 est une plateforme unifiée de génération vidéo IA multimodale, offrant aux créateurs un contrôle de niveau réalisateur et une qualité cinématographique. Nous prenons en charge les entrées texte, image, audio et vidéo pour la création de contenu professionnel."
   },
   "privacy": {
-    "title": "Politique de Confidentialité",
-    "description": "Politique de confidentialité de Seedance 2.0.",
+    "title": "Politique de Confidentialité — Seedance Vidéo IA",
+    "description": "Consultez la politique de confidentialité de Seedance22 pour savoir comment nous gérons les cookies, les statistiques de visite et la protection de vos données.",
     "heading": "Politique de Confidentialité",
     "content": "Nous respectons votre vie privée. Cette politique décrit comment nous collectons, utilisons et protégeons vos informations lorsque vous utilisez nos services. Nous utilisons les données pour améliorer notre plateforme vidéo IA et vous offrir une meilleure expérience. Nous ne vendons pas vos informations personnelles à des tiers."
   },
   "terms": {
-    "title": "Conditions d'Utilisation",
-    "description": "Conditions d'utilisation de Seedance 2.0.",
+    "title": "Conditions d'Utilisation — Seedance Vidéo IA",
+    "description": "Lisez les conditions d'utilisation de Seedance22 concernant l'accès aux guides, la propriété intellectuelle et les règles d'utilisation de nos ressources IA.",
     "heading": "Conditions d'Utilisation",
     "content": "En utilisant Seedance 2.0, vous acceptez ces conditions. Notre service est fourni pour un usage licite. Vous conservez les droits sur le contenu que vous créez ; nous pouvons utiliser des données anonymisées pour améliorer nos modèles. Nous nous réservons le droit de mettre à jour ces conditions ; l'utilisation continue constitue une acceptation."
   }

@@ -41,10 +41,10 @@ cleanPath = cleanPath.replace(/\/\/+/g, '/');
       <a href={lang === 'en' ? '/' : `/${lang}/`} class="text-lg font-bold text-gray-700 hover:text-yellow-600 transition-colors">
         {t.nav.home}
       </a>
-      <a href="#text-to-video" class="text-lg font-bold text-gray-700 hover:text-yellow-600 transition-colors">
+      <a href={`${lang === 'en' ? '/' : `/${lang}/`}#text-to-video`} class="text-lg font-bold text-gray-700 hover:text-yellow-600 transition-colors">
         {t.nav.text_to_video}
       </a>
-      <a href="#image-to-video" class="text-lg font-bold text-gray-700 hover:text-yellow-600 transition-colors">
+      <a href={`${lang === 'en' ? '/' : `/${lang}/`}#image-to-video`} class="text-lg font-bold text-gray-700 hover:text-yellow-600 transition-colors">
         {t.nav.image_to_video}
       </a>
       <a href={lang === 'en' ? '/guide/' : `/${lang}/guide/`} class="text-lg font-bold text-gray-700 hover:text-yellow-600 transition-colors">
@@ -117,7 +117,7 @@ cleanPath = cleanPath.replace(/\/\/+/g, '/');
         </div>
       </div>
       
-      <a href="https://app.seedance22.com/generate/video-tools/seedance2.0" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex items-center justify-center px-6 py-2.5 border border-transparent text-base font-black rounded-full text-white bg-black hover:bg-gray-800 hover:shadow-lg hover:-translate-y-0.5 transition-all">
+      <a href="https://app.seedance22.com/generate/video-tools/seedance2.0" target="_blank" rel="noopener noreferrer" data-cta-placement="header" class="hidden sm:inline-flex items-center justify-center px-6 py-2.5 border border-transparent text-base font-black rounded-full text-white bg-black hover:bg-gray-800 hover:shadow-lg hover:-translate-y-0.5 transition-all">
         {t.nav.cta}
       </a>
     </div>

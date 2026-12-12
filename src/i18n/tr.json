@@ -1,7 +1,7 @@
 {
   "seo": {
-    "title": "Seedance 2.0 - Akıllı Yapay Zeka Video Oluşturma Platformu | Seedance Türkçe Sürümü",
-    "description": "Seedance 2.0, sinematik kalitede içerik oluşturma için metin, görüntü, ses ve video girişlerini destekleyen son teknoloji bir AI video üretim modelidir.",
+    "title": "Seedance 2.5 AI Video Oluşturucu | Ücretsiz & Rehber",
+    "description": "Seedance 2.5 ve 2.0 ile metin, görsel ve sesten sinematik AI videolar oluşturun. Ücretsiz deneme, prompt rehberi, kamera kontrolü ve Türkçe eğitimler.",
     "keywords": "Seedance, Seedance 2.0, AI video, AI video generator, text to video, image to video, multimodal AI"
   },
   "nav": {
@@ -456,23 +456,25 @@
     "tips": "Kullanım İpuçları",
     "feedback": "Geri Bildirim",
     "cta_entry": "Seedance'ı Şimdi Kullan",
-    "read_full": "Makalenin tamamını oku →"
+    "read_full": "Makalenin tamamını oku →",
+    "page_title": "Seedance 2.5 & 2.0 Rehberleri: Prompt, Kamera & Eğitim",
+    "description": "Adım adım Seedance 2.5 ve 2.0 Türkçe kılavuzları: çok modlu referanslar, prompt formülleri, yönetmen kamera hareketleri ve ses tutarlılığı ipuçları."
   },
   "about": {
-    "title": "Hakkımızda",
-    "description": "Seedance 2.0 Hakkında - AI video üretim platformu.",
+    "title": "Hakkımızda — Seedance AI Video Rehberi ve Platformu",
+    "description": "Seedance22 hakkında: içerik üreticilerinin Seedance 2.5 ve 2.0 ile sinematik AI videolar üretmesi için çok dilli kılavuzlar ve prompt kaynakları.",
     "heading": "Seedance 2.0 Hakkında",
     "content": "Seedance 2.0, yaratıcıları yönetmen seviyesinde kontrol ve sinematik kalite ile güçlendiren birleşik çok modlu AI video üretim platformudur. Profesyonel içerik oluşturma için metin, görüntü, ses ve video girişlerini destekliyoruz."
   },
   "privacy": {
-    "title": "Gizlilik Politikası",
-    "description": "Seedance 2.0 için Gizlilik Politikası.",
+    "title": "Gizlilik Politikası — Seedance AI Video Rehberi",
+    "description": "Seedance22 Gizlilik Politikasını inceleyerek çerezler, site analitiği ve kullanıcı verilerinin korunması hakkında uyguladığımız ilkeleri öğrenin.",
     "heading": "Gizlilik Politikası",
     "content": "Gizliliğinize saygı duyuyoruz. Bu politika, hizmetlerimizi kullanırken bilgilerinizi nasıl topladığımızı, kullandığımızı ve koruduğumuzu açıklar. AI video platformumuzu iyileştirmek ve size daha iyi bir deneyim sunmak için verileri kullanıyoruz. Kişisel bilgilerinizi üçüncü taraflara satmıyoruz."
   },
   "terms": {
-    "title": "Hizmet Şartları",
-    "description": "Seedance 2.0 için Hizmet Şartları.",
+    "title": "Hizmet Şartları — Seedance AI Video Rehberi",
+    "description": "Seedance22 Hizmet Şartlarını okuyarak site kullanım kuralları, fikri mülkiyet hakları ve üçüncü taraf platform bağlantıları hakkında bilgi alın.",
     "heading": "Hizmet Şartları",
     "content": "Seedance 2.0'ı kullanarak bu şartları kabul edersiniz. Hizmetimiz yasal kullanım için sağlanmıştır. Oluşturduğunuz içerik üzerindeki haklarınızı korursunuz; modellerimizi iyileştirmek için anonimleştirilmiş verileri kullanabiliriz. Bu şartları güncelleme hakkını saklı tutarız; devam eden kullanım kabul anlamına gelir."
   }

@@ -59,12 +59,18 @@ const siblings = allGuides
 const guideIndexHref = '/guide/';
 const guideArticleBase = '/guide/';
 const appUrl = 'https://app.seedance22.com/generate/video-tools/seedance2.0';
+const seoTitle =
+  entry.data.appendBrandToTitle === false ||
+  entry.data.title.toLowerCase().includes('seedance') ||
+  entry.data.title.length > 50
+    ? entry.data.title
+    : `${entry.data.title} - Seedance`;
 ---
 
 <html lang={lang} data-lang={lang}>
   <head>
     <SEOHead
-      title={`${entry.data.title} - Seedance`}
+      title={seoTitle}
       description={entry.data.description}
       keywords={t.seo?.keywords}
       lang={lang}
@@ -72,6 +78,11 @@ const appUrl = 'https://app.seedance22.com/generate/video-tools/seedance2.0';
       image={coverImage}
       schemaType="article"
       hreflangLocales={hreflangLocales}
+      breadcrumbs={[
+        { name: t.nav?.home || 'Home', url: '/' },
+        { name: t.nav?.guide || 'Guide', url: '/guide/' },
+        { name: entry.data.title, url: `/guide/${currentSlug}/` },
+      ]}
       article={{
         datePublished: new Date(rawDate).toISOString().split('T')[0],
         dateModified: entry.data.lastModified

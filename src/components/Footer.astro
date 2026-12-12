@@ -97,13 +97,19 @@ const resolved = columnKeys.map((key) => {
               {col.links.map((link: { label: string; href?: string; path?: string }) => {
                 const href = link.href ?? (link.path ? companyPath(link.path) : '#');
                 const isExternal = href.startsWith('http');
+                const isOwnDomain =
+                  href.startsWith('https://seedance22.com') ||
+                  href.startsWith('https://app.seedance22.com');
+                const relAttr = isExternal
+                  ? (isOwnDomain ? 'noopener noreferrer' : 'noopener noreferrer nofollow')
+                  : undefined;
                 return (
                   <li>
                     <a
                       href={href}
                       class="text-sm text-gray-400 hover:text-white transition-colors"
-                      target={isExternal ? '_blank' : undefined}
-                      rel={isExternal ? 'noopener noreferrer' : undefined}
+                      target={isExternal && !isOwnDomain ? '_blank' : undefined}
+                      rel={relAttr}
                     >
                       {link.label}
                     </a>

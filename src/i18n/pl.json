@@ -1,7 +1,7 @@
 {
   "seo": {
-    "title": "Seedance 2.0 - Inteligentna Platforma Generowania Wideo AI | Seedance Wersja Polska",
-    "description": "Seedance 2.0 to najnowocześniejszy model generowania wideo AI obsługujący wprowadzanie tekstu, obrazu, dźwięku i wideo do tworzenia treści o jakości kinowej.",
+    "title": "Seedance 2.5 Generator Wideo AI | Za Darmo i Poradniki",
+    "description": "Twórz filmowe wideo AI z tekstu, obrazów i dźwięku dzięki Seedance 2.5 i 2.0. Darmowy test, poradnik promptów, ruch kamery i instrukcje po polsku.",
     "keywords": "Seedance, Seedance 2.0, AI video, AI video generator, text to video, image to video, multimodal AI"
   },
   "nav": {
@@ -456,23 +456,25 @@
     "tips": "Wskazówki Użytkowania",
     "feedback": "Opinie",
     "cta_entry": "Użyj Seedance Teraz",
-    "read_full": "Przeczytaj pełny artykuł →"
+    "read_full": "Przeczytaj pełny artykuł →",
+    "page_title": "Poradniki Seedance 2.5 i 2.0: Prompty, Kamera i Kursy",
+    "description": "Praktyczne poradniki Seedance 2.5 i 2.0 po polsku: instrukcja obsługi, referencje multimodalne, formuły promptów, praca kamery i spójność głosu."
   },
   "about": {
-    "title": "O Nas",
-    "description": "O Seedance 2.0 - platforma generowania wideo AI.",
+    "title": "O Nas — Seedance Poradniki i Wideo AI",
+    "description": "Poznaj Seedance22 — wielojęzyczną bazę poradników, podręczników promptów i instrukcji krok po kroku dla twórców pracujących z Seedance 2.5 i 2.0.",
     "heading": "O Seedance 2.0",
     "content": "Seedance 2.0 to zunifikowana multimodalna platforma generowania wideo AI, wspierająca twórców kontrolą na poziomie reżysera i jakością kinową. Obsługujemy dane tekstowe, obrazowe, audio i wideo do profesjonalnego tworzenia treści."
   },
   "privacy": {
-    "title": "Polityka Prywatności",
-    "description": "Polityka Prywatności dla Seedance 2.0.",
+    "title": "Polityka Prywatności — Seedance Wideo AI",
+    "description": "Przeczytaj Politykę prywatności Seedance22, aby dowiedzieć się, jak przetwarzamy pliki cookie, statystyki odwiedzin i chronimy dane użytkowników.",
     "heading": "Polityka Prywatności",
     "content": "Szanujemy Twoją prywatność. Ta polityka opisuje, jak zbieramy, wykorzystujemy i chronimy Twoje informacje podczas korzystania z naszych usług. Wykorzystujemy dane do ulepszania naszej platformy wideo AI i zapewnienia Ci lepszego doświadczenia. Nie sprzedajemy Twoich danych osobowych osobom trzecim."
   },
   "terms": {
-    "title": "Regulamin Usługi",
-    "description": "Regulamin Usługi dla Seedance 2.0.",
+    "title": "Warunki Korzystania — Seedance Wideo AI",
+    "description": "Zapoznaj się z Warunkami korzystania z serwisu Seedance22 dotyczącymi zasad użycia poradników, praw autorskich i linków do zewnętrznych platform.",
     "heading": "Regulamin Usługi",
     "content": "Korzystając z Seedance 2.0, zgadzasz się na niniejsze warunki. Nasza usługa jest świadczona do legalnego użytku. Zachowujesz prawa do treści, które tworzysz; możemy wykorzystywać anonimowe dane do ulepszania naszych modeli. Zastrzegamy sobie prawo do aktualizacji niniejszych warunków; dalsze korzystanie oznacza akceptację."
   }

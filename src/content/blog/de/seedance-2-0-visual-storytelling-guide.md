@@ -33,8 +33,8 @@ Die Qualität der Ergebnisse – insbesondere die Beleuchtung, Textur und Kamera
 Eines der herausragenden Merkmale ist, wie **Seedance 2.0** komplexe Umgebungen verarbeitet, ohne die Immersion zu stören. Sehen Sie sich das Video unten an, um zu beobachten, wie es gleichzeitig Textur und Bewegung handhabt:
 
 <div class="video-container" style="margin: 20px 0;">
-  <video width="100%" controls poster="https://img.seadance22.com/seedance/eedance-2-0-cover-3.png">
-    <source src="https://img.seadance22.com/seedance/seedance-camera-poster-3.mp4" type="video/mp4">
+  <video width="100%" controls poster="https://img.seedance22.com/seedance/eedance-2-0-cover-3.png">
+    <source src="https://img.seedance22.com/seedance/seedance-camera-poster-3.mp4" type="video/mp4">
     Ihr Browser unterstützt das Video-Tag nicht.
   </video>
   <p style="text-align: center; color: #666; font-size: 0.9rem;"><em>Generiert von Seedance 2.0: Beachten Sie die natürliche Interaktion zwischen Subjekt und Umgebung.</em></p>
@@ -55,8 +55,8 @@ Für die besten Ergebnisse verwenden Sie die von der Community getestete Formel:
 Seedance 2.0 unterstützt professionelle Kamerabefehle. Sie können nach "Zoom In", "Truck Left" oder "Orbit" fragen. Diese dynamische Bewegung unterscheidet ein langweiliges KI-Clip von einem professionell aussehenden Video.
 
 <div class="video-container" style="margin: 20px 0;">
-  <video width="100%" controls poster="https://img.seadance22.com/seedance/eedance-2-0-cover-3.png">
-    <source src="https://img.seadance22.com/seedance/seedance-camera-poster-4.mp4" type="video/mp4">
+  <video width="100%" controls poster="https://img.seedance22.com/seedance/eedance-2-0-cover-3.png">
+    <source src="https://img.seedance22.com/seedance/seedance-camera-poster-4.mp4" type="video/mp4">
     Ihr Browser unterstützt das Video-Tag nicht.
   </video>
   <p style="text-align: center; color: #666; font-size: 0.9rem;"><em>Filmische Kamerasteuerung: Sanftes Schwenken und Fokussieren, vollständig von KI generiert.</em></p>

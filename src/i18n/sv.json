@@ -1,7 +1,7 @@
 {
   "seo": {
-    "title": "Seedance 2.0 - Intelligent AI-videogenereringsplattform | Seedance Svensk Version",
-    "description": "Seedance 2.0 är en toppmodern AI-videogenereringsmodell som stöder text-, bild-, ljud- och videoinmatning för skapande av innehåll av biokvalitet.",
+    "title": "Seedance 2.5 AI-Videogenerator | Gratis & Guider",
+    "description": "Skapa filmiska AI-videor från text, bild och ljud med Seedance 2.5 & 2.0. Gratis provperiod, promptguide, kamerakontroll och steg-för-steg-guider på svenska.",
     "keywords": "Seedance, Seedance 2.0, AI video, AI video generator, text to video, image to video, multimodal AI"
   },
   "nav": {
@@ -456,23 +456,25 @@
     "tips": "Användningstips",
     "feedback": "Aterkoppling",
     "cta_entry": "Använd Seedance Nu",
-    "read_full": "Läs hela artikeln →"
+    "read_full": "Läs hela artikeln →",
+    "page_title": "Seedance 2.5 & 2.0 Guider: Prompts, Kamera & Handbok",
+    "description": "Praktiska guider för Seedance 2.5 och 2.0 på svenska: användarhandbok, multimodala referenser, promptformler, kamerarörelser och konsekventa röster."
   },
   "about": {
-    "title": "Om Oss",
-    "description": "Om Seedance 2.0 - AI-videogenereringsplattform.",
+    "title": "Om Seedance — AI-Videoguider & Plattform",
+    "description": "Läs mer om Seedance22, vår flerspråkiga kunskapsbank med handböcker, promptguider och praktiska tips för AI-videoskapande med Seedance 2.5 och 2.0.",
     "heading": "Om Seedance 2.0",
     "content": "Seedance 2.0 är en enhetlig multimodal AI-videogenereringsplattform som ger skapare regissörsnivå-kontroll och biografkvalitet. Vi stöder text-, bild-, ljud- och videoinmatning för professionellt innehållsskapande."
   },
   "privacy": {
-    "title": "Integritetspolicy",
-    "description": "Integritetspolicy för Seedance 2.0.",
+    "title": "Integritetspolicy — Seedance AI-Videoguide",
+    "description": "Läs Seedance22s integritetspolicy för att se hur vi hanterar cookies, besöksstatistik och dataskydd när du använder våra guider och resurser.",
     "heading": "Integritetspolicy",
     "content": "Vi respekterar din integritet. Denna policy beskriver hur vi samlar in, använder och skyddar din information när du använder våra tjänster. Vi använder data för att förbättra vår AI-videoplattform och för att ge dig en bättre upplevelse. Vi säljer inte din personliga information till tredje parter."
   },
   "terms": {
-    "title": "Användarvillkor",
-    "description": "Användarvillkor för Seedance 2.0.",
+    "title": "Användarvillkor — Seedance AI-Videoguide",
+    "description": "Ta del av Seedance22s användarvillkor kring webbplatsanvändning, upphovsrätt, externa plattformslänkar och riktlinjer för våra AI-guider.",
     "heading": "Användarvillkor",
     "content": "Genom att använda Seedance 2.0 godkänner du dessa villkor. Vår tjänst tillhandahålls för laglig användning. Du behåller rättigheter till innehåll du skapar; vi kan använda anonymiserad data för att förbättra våra modeller. Vi förbehåller oss rätten att uppdatera dessa villkor; fortsatt användning utgör acceptans."
   }

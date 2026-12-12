@@ -1,5 +1,5 @@
 ---
-import { languages } from '../../i18n/locales';
+import { languages, toBcp47Lang } from '../../i18n/locales';
 import SEOHead from '../../components/SEOHead.astro';
 import Header from '../../components/Header.astro';
 import Footer from '../../components/Footer.astro';
@@ -14,9 +14,17 @@ const { lang } = Astro.params;
 const t = await loadTranslations(lang);
 ---
 
-<html lang={lang} dir={['ar','fa'].includes(lang) ? 'rtl' : 'ltr'} class="scroll-smooth" data-lang={lang}>
+<html lang={toBcp47Lang(lang)} dir={['ar','fa'].includes(lang) ? 'rtl' : 'ltr'} class="scroll-smooth" data-lang={lang}>
   <head>
-    <SEOHead title={t.terms?.title ?? 'Terms'} description={t.terms?.description || t.seo?.description || ''} lang={lang} />
+    <SEOHead
+      title={t.terms?.title ?? 'Terms'}
+      description={t.terms?.description || t.seo?.description || ''}
+      lang={lang}
+      breadcrumbs={[
+        { name: t.nav?.home || 'Home', url: `/${lang}/` },
+        { name: t.terms?.heading ?? 'Terms of Service', url: `/${lang}/terms/` },
+      ]}
+    />
   </head>
   <body class="bg-white text-gray-900 font-sans antialiased">
     <PersistLang lang={lang} />

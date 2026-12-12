@@ -27,6 +27,13 @@ export const languages = {
 
 export const defaultLang = 'en';
 
+/** 返回符合 BCP-47 大小写规范的 <html lang> 属性值（如 zh-CN / zh-TW） */
+export function toBcp47Lang(lang: string): string {
+  if (lang === 'zh-cn') return 'zh-CN';
+  if (lang === 'zh-tw') return 'zh-TW';
+  return lang;
+}
+
 // 辅助函数：生成不带语言前缀的路径
 export function getLangFromUrl(url: URL) {
   const [, lang] = url.pathname.split('/');

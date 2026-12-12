@@ -6,4 +6,3 @@ Disallow: /api/
 
 Sitemap: https://seedance22.com/sitemap-index.xml
 Sitemap: https://seedance22.com/sitemap-zh.xml
-Sitemap: https://seedance22.com/sitemap-zh-cn.xml

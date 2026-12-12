@@ -1,7 +1,7 @@
 {
   "seo": {
-    "title": "Seedance 2.0 - AI Video Generator Platform | Create Cinematic Videos",
-    "description": "Generate professional AI videos from text, images, or audio with Seedance 2.0. The most advanced multimodal AI video generation model supporting 25+ languages. Free trial available.",
+    "title": "Seedance 2.5 AI Video Generator | Free Online & Guides",
+    "description": "Create cinematic AI videos from text, images, and audio with Seedance 2.5 & 2.0. Free trial, @reference prompt guides, camera controls, and tutorials.",
     "keywords": "Seedance, Seedance 2.0, AI video, AI video generator, text to video, image to video, multimodal AI, video AI model, AI video creation"
   },
   "nav": {
@@ -26,7 +26,9 @@
     "tips": "Usage Tips",
     "feedback": "Feedback",
     "cta_entry": "Use Seedance Now",
-    "read_full": "Read full article →"
+    "read_full": "Read full article →",
+    "page_title": "Seedance 2.5 & 2.0 Guides: Prompts, Camera & Tutorials",
+    "description": "Step-by-step Seedance 2.5 & 2.0 tutorials: @image/@video prompt syntax, director camera moves, multi-shot voice consistency, and practical AI video guides."
   },
   "product_features": {
     "text_to_video": {
@@ -459,20 +461,20 @@
     "no_posts": "No posts found for this language yet."
   },
   "about": {
-    "title": "About Seedance 2.0 - AI Video Generation Platform & Team",
-    "description": "Learn about Seedance 2.0, the unified multimodal AI video generation platform from ByteDance. Our mission, team, and technology empowering creators with director-level control.",
+    "title": "About Seedance — AI Video Guides & Multimodal Platform",
+    "description": "Learn about Seedance22, our multilingual AI video guides, prompt documentation, and mission helping creators master Seedance 2.5 and 2.0 workflows.",
     "heading": "About Seedance 2.0",
     "content": "Seedance 2.0 is a unified multimodal AI video generation platform, empowering creators with director-level control and cinematic quality. We support text, image, audio, and video inputs for professional content creation."
   },
   "privacy": {
-    "title": "Privacy Policy - Seedance 2.0 AI Video Platform",
-    "description": "Read our comprehensive Privacy Policy for Seedance 2.0. Learn how we collect, use, and protect your data when using our AI video generation services.",
+    "title": "Privacy Policy — Seedance AI Video Guide & Platform",
+    "description": "Read the Seedance22 Privacy Policy to learn how we handle analytics, cookies, user inquiries, and data protection across our multilingual AI video guides.",
     "heading": "Privacy Policy",
     "content": "We respect your privacy. This policy describes how we collect, use, and protect your information when you use our services. We use data to improve our AI video platform and to provide you with a better experience. We do not sell your personal information to third parties."
   },
   "terms": {
-    "title": "Terms of Service - Seedance 2.0 AI Video Platform",
-    "description": "Read the Terms of Service for Seedance 2.0. Understand user rights, content ownership, and platform usage guidelines for our AI video generation service.",
+    "title": "Terms of Service — Seedance AI Video Guide & Platform",
+    "description": "Review the Seedance22 Terms of Service covering website usage, intellectual property, tutorial disclaimers, and guidelines for Seedance AI video resources.",
     "heading": "Terms of Service",
     "content": "By using Seedance 2.0, you agree to these terms. Our service is provided for lawful use. You retain rights to content you create; we may use anonymized data to improve our models. We reserve the right to update these terms; continued use constitutes acceptance."
   }

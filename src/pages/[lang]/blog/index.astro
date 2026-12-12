@@ -1,6 +1,6 @@
 ---
 import { getCollection } from 'astro:content';
-import { languages } from '../../../i18n/locales'; // 注意路径层级
+import { languages, toBcp47Lang } from '../../../i18n/locales'; // 注意路径层级
 import Header from '../../../components/Header.astro';
 import Footer from '../../../components/Footer.astro';
 import SEOHead from '../../../components/SEOHead.astro';
@@ -49,14 +49,18 @@ function formatDate(date: Date) {
 }
 ---
 
-<html lang={lang} dir={['ar','fa'].includes(lang) ? 'rtl' : 'ltr'} data-lang={lang}>
+<html lang={toBcp47Lang(lang)} dir={['ar','fa'].includes(lang) ? 'rtl' : 'ltr'} data-lang={lang}>
   <head>
     <SEOHead 
       title={blogPageTitle}
       description={blogPageDescription}
       keywords={blogPageKeywords}
       lang={lang} 
-      image="https://img.seedance22.com/seedance/seedance-2-cover.webp"
+      image="https://img.seedance22.com/aiweb/seedance2-260812-1.png"
+      breadcrumbs={[
+        { name: t.nav?.home || 'Home', url: `/${lang}/` },
+        { name: t.nav?.blog || 'Blog', url: `/${lang}/blog/` },
+      ]}
     />
   </head>
   <body class="bg-white text-gray-900 font-sans antialiased flex flex-col min-h-screen">

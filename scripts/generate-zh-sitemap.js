@@ -1,9 +1,8 @@
 /**
- * 生成仅含简体/繁体中文路径的 sitemap（/zh-cn/ 与 /zh-tw/），供百度/360 等提交。
- * 在 npm run build 之后执行，从 dist 内 @astrojs/sitemap 产物中筛选 URL。
- *
- * 用法：node scripts/generate-zh-sitemap.js
- * 要求：先执行 astro build，且 dist 目录下已有 sitemap-*.xml
+ * 生成中文专项 sitemap，供百度/360/Bing 中文提交：
+ * - sitemap-zh.xml：包含全部简繁中文可索引页面（/zh-cn/ 与 /zh-tw/）
+ * - sitemap-zh-cn.xml：仅包含简体中文可索引页面（/zh-cn/），避免两份 sitemap 内容重复
+ * 仅在有真实 frontmatter lastModified/pubDate/date 时写入 <lastmod>，不再伪造构建日期。
  */
 
 import fs from 'fs';
@@ -13,7 +12,7 @@ import { fileURLToPath } from 'url';
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(__dirname, '..');
 const distDir = process.env.OUT_DIR || path.join(root, 'dist');
-const siteBase = 'https://seedance22.com';
+const contentRoot = path.join(root, 'src', 'content');
 const qualityReportPath = path.join(root, 'src', 'generated', 'content-quality.json');
 const qualityReport = fs.existsSync(qualityReportPath)
   ? JSON.parse(fs.readFileSync(qualityReportPath, 'utf8'))
@@ -34,6 +33,46 @@ function extractLocUrls(xml) {
   let m;
   while ((m = re.exec(xml)) !== null) urls.push(m[1].trim());
   return urls;
+}
+
+function loadRealLastmodMap() {
+  const map = new Map();
+  for (const collection of ['blog', 'guide']) {
+    for (const lang of ['zh-cn', 'zh-tw']) {
+      const dir = path.join(contentRoot, collection, lang);
+      if (!fs.existsSync(dir)) continue;
+      for (const file of fs.readdirSync(dir)) {
+        if (!/\.mdx?$/.test(file)) continue;
+        const src = fs.readFileSync(path.join(dir, file), 'utf8');
+        const fm = src.match(/^---\s*\n([\s\S]*?)\n---/)?.[1] ?? '';
+        const pickDate = (field) => {
+          const m = fm.match(new RegExp(`^${field}:\\s*["']?(\\d{4}-\\d{2}-\\d{2})`, 'm'));
+          return m?.[1] ?? null;
+        };
+        const realDate = pickDate('lastModified') || pickDate('pubDate') || pickDate('date');
+        if (realDate) {
+          const slug = file.replace(/\.mdx?$/, '');
+          map.set(`/${lang}/${collection}/${slug}/`, realDate);
+        }
+      }
+    }
+  }
+  return map;
+}
+
+function buildUrlset(urls, lastmodMap) {
+  return [
+    '<?xml version="1.0" encoding="UTF-8"?>',
+    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+    ...urls.map((u) => {
+      const pathname = new URL(u).pathname;
+      const lastmod = lastmodMap.get(pathname);
+      return lastmod
+        ? `  <url><loc>${u}</loc><lastmod>${lastmod}</lastmod></url>`
+        : `  <url><loc>${u}</loc></url>`;
+    }),
+    '</urlset>',
+  ].join('\n');
 }
 
 function main() {
@@ -61,40 +100,34 @@ function main() {
     if (fs.existsSync(fallback)) sitemapFiles = [fallback];
   }
 
-  const allUrls = new Set();
+  const allZhUrls = new Set();
+  const zhCnUrls = new Set();
   for (const f of sitemapFiles) {
     if (!fs.existsSync(f)) continue;
     const xml = fs.readFileSync(f, 'utf8');
     const urls = extractLocUrls(xml);
-    urls
-      .filter((u) => u.includes('/zh-cn/') || u.includes('/zh-tw/'))
-      .filter((u) => !noindexPaths.has(new URL(u).pathname))
-      .forEach((u) => allUrls.add(u));
+    for (const u of urls) {
+      const pathname = new URL(u).pathname;
+      if (noindexPaths.has(pathname)) continue;
+      if (pathname.startsWith('/zh-cn/')) {
+        allZhUrls.add(u);
+        zhCnUrls.add(u);
+      } else if (pathname.startsWith('/zh-tw/')) {
+        allZhUrls.add(u);
+      }
+    }
   }
 
-  const zhUrls = Array.from(allUrls).sort();
-  const urlset = [
-    '<?xml version="1.0" encoding="UTF-8"?>',
-    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
-    ...zhUrls.map(
-      (u) =>
-        `  <url><loc>${u}</loc><lastmod>${new Date().toISOString().slice(0, 10)}</lastmod><changefreq>weekly</changefreq><priority>0.95</priority></url>`
-    ),
-    '</urlset>',
-  ].join('\n');
+  const lastmodMap = loadRealLastmodMap();
+  const sortedAll = Array.from(allZhUrls).sort();
+  const sortedCn = Array.from(zhCnUrls).sort();
 
   const outZh = path.join(distDir, 'sitemap-zh.xml');
-  const outZhCnLegacy = path.join(distDir, 'sitemap-zh-cn.xml');
-  fs.writeFileSync(outZh, urlset, 'utf8');
-  fs.writeFileSync(outZhCnLegacy, urlset, 'utf8');
+  const outZhCn = path.join(distDir, 'sitemap-zh-cn.xml');
+  fs.writeFileSync(outZh, `${buildUrlset(sortedAll, lastmodMap)}\n`, 'utf8');
+  fs.writeFileSync(outZhCn, `${buildUrlset(sortedCn, lastmodMap)}\n`, 'utf8');
   console.log(
-    '[generate-zh-sitemap] 已生成',
-    outZh,
-    '与',
-    outZhCnLegacy,
-    '（内容相同，共',
-    zhUrls.length,
-    '个 zh-cn/zh-tw URL）'
+    `[generate-zh-sitemap] 已生成 sitemap-zh.xml (${sortedAll.length} zh-cn/zh-tw URL) 与 sitemap-zh-cn.xml (${sortedCn.length} zh-cn URL)`
   );
 }
 

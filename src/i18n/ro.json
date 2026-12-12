@@ -1,7 +1,7 @@
 {
   "seo": {
-    "title": "Seedance 2.0 - Platformă Inteligentă de Generare Video AI | Seedance Versiunea Română",
-    "description": "Seedance 2.0 este un model de generare video AI de ultimă generație care acceptă intrări text, imagine, audio și video pentru crearea de conținut de calitate cinematografică.",
+    "title": "Seedance 2.5 Generator Video AI | Gratuit & Ghiduri",
+    "description": "Creează videoclipuri AI cinematice din text, imagini și audio cu Seedance 2.5 și 2.0. Test gratuit, ghiduri de prompturi, control cameră și tutoriale în română.",
     "keywords": "Seedance, Seedance 2.0, AI video, AI video generator, text to video, image to video, multimodal AI"
   },
   "nav": {
@@ -456,23 +456,25 @@
     "tips": "Sfaturi de Utilizare",
     "feedback": "Pareri utilizatori",
     "cta_entry": "Folosește Seedance acum",
-    "read_full": "Citește articolul complet →"
+    "read_full": "Citește articolul complet →",
+    "page_title": "Ghiduri Seedance 2.5 și 2.0: Prompturi, Cameră & Tutoriale",
+    "description": "Tutoriale pas cu pas pentru Seedance 2.5 și 2.0 în română: manual de utilizare, referințe multimodale, formule de prompt, mișcări de cameră și voce consecventă."
   },
   "about": {
-    "title": "About",
-    "description": "About Seedance 2.0 - AI video generation platform.",
+    "title": "Despre Seedance — Ghiduri și Platformă Video AI",
+    "description": "Află mai multe despre Seedance22, hub-ul nostru multilingv cu ghiduri practice, manuale de prompturi și tutoriale video AI pentru Seedance 2.5 și 2.0.",
     "heading": "About Seedance 2.0",
     "content": "Seedance 2.0 is a unified multimodal AI video generation platform, empowering creators with director-level control and cinematic quality. We support text, image, audio, and video inputs for professional content creation."
   },
   "privacy": {
-    "title": "Politica de Confidențialitate",
-    "description": "Privacy Policy for Seedance 2.0.",
+    "title": "Politica de Confidențialitate — Seedance Video AI",
+    "description": "Citește Politica de Confidențialitate Seedance22 pentru a afla cum gestionăm cookie-urile, analizele de trafic și protecția datelor vizitatorilor.",
     "heading": "Politica de Confidențialitate",
     "content": "Vă respectăm confidențialitatea. Această politică descrie modul în care colectăm, utilizăm și protejăm informațiile dvs. atunci când utilizați serviciile noastre. Utilizăm date pentru a îmbunătăți platforma noastră de video AI și pentru a vă oferi o experiență mai bună. Nu vindem informațiile dvs. personale către terți."
   },
   "terms": {
-    "title": "Termeni de Utilizare",
-    "description": "Terms of Service for Seedance 2.0.",
+    "title": "Termeni și Condiții — Seedance Video AI",
+    "description": "Consultă Termenii și Condițiile Seedance22 privind utilizarea ghidurilor, drepturile de proprietate intelectuală și linkurile către platforme externe.",
     "heading": "Termeni de Utilizare",
     "content": "Prin utilizarea Seedance 2.0, accepți acești termeni. Serviciul nostru este oferit pentru utilizare legală. Păstrezi drepturile asupra conținutului creat; putem folosi date anonimizate pentru a îmbunătăți modelele. Ne rezervăm dreptul de a actualiza acești termeni; utilizarea continuă constituie acceptare."
   }
