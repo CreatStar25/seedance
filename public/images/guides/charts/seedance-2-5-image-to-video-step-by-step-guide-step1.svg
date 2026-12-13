@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+  <rect width="960" height="400" rx="20" fill="#f8fafc" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="44" y="50" fill="#0f172a" font-size="22" font-weight="800">图生视频 @Image1–@Image30 素材绑定示意</text>
+  <text x="44" y="76" fill="#64748b" font-size="14">清晰的职责划分可显著降低多图混编时的换脸与串色概率</text>
+
+  <!-- Step Card 1 -->
+  <rect x="44" y="108" width="210" height="220" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <circle cx="72" cy="136" r="14" fill="#f59e0b"/>
+  <text x="72" y="141" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="800">1</text>
+  <text x="96" y="141" fill="#0f172a" font-size="15" font-weight="700">人物锚点图</text>
+  <rect x="64" y="162" width="170" height="90" rx="10" fill="#fef3c7"/>
+  <text x="149" y="202" text-anchor="middle" fill="#92400e" font-size="16" font-weight="800">@Image1</text>
+  <text x="149" y="226" text-anchor="middle" fill="#b45309" font-size="12">正面高清无遮挡脸部</text>
+  <text x="64" y="280" fill="#475569" font-size="12">• 锁定五官与发色</text>
+  <text x="64" y="302" fill="#475569" font-size="12">• 可补 @Image2 侧脸</text>
+
+  <!-- Arrow -->
+  <path d="M262 218 L296 218" stroke="#f59e0b" stroke-width="3" stroke-linecap="round"/>
+  <polygon points="294,210 310,218 294,226" fill="#f59e0b"/>
+
+  <!-- Step Card 2 -->
+  <rect x="318" y="108" width="210" height="220" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <circle cx="346" cy="136" r="14" fill="#0ea5e9"/>
+  <text x="346" y="141" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="800">2</text>
+  <text x="370" y="141" fill="#0f172a" font-size="15" font-weight="700">服装 / 商品图</text>
+  <rect x="338" y="162" width="170" height="90" rx="10" fill="#e0f2fe"/>
+  <text x="423" y="202" text-anchor="middle" fill="#075985" font-size="16" font-weight="800">@Image3</text>
+  <text x="423" y="226" text-anchor="middle" fill="#0369a1" font-size="12">服饰细节或包装白底图</text>
+  <text x="338" y="280" fill="#475569" font-size="12">• 保持 Logo 与文字清晰</text>
+  <text x="338" y="302" fill="#475569" font-size="12">• 避免反光与畸变</text>
+
+  <!-- Arrow -->
+  <path d="M536 218 L570 218" stroke="#0ea5e9" stroke-width="3" stroke-linecap="round"/>
+  <polygon points="568,210 584,218 568,226" fill="#0ea5e9"/>
+
+  <!-- Step Card 3 -->
+  <rect x="592" y="108" width="324" height="220" rx="16" fill="#0f172a"/>
+  <circle cx="622" cy="136" r="14" fill="#10b981"/>
+  <text x="622" y="141" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="800">3</text>
+  <text x="646" y="141" fill="#f8fafc" font-size="15" font-weight="700">提示词分工绑定 → 1080p 成片</text>
+  <rect x="614" y="162" width="280" height="104" rx="10" fill="#1e293b" stroke="#334155"/>
+  <text x="628" y="188" fill="#fbbf24" font-size="12" font-family="ui-monospace, monospace">主角脸部锁定 @Image1，</text>
+  <text x="628" y="210" fill="#38bdf8" font-size="12" font-family="ui-monospace, monospace">服装采用 @Image3，</text>
+  <text x="628" y="232" fill="#34d399" font-size="12" font-family="ui-monospace, monospace">环境参考 @Image4，30° 缓绕推近</text>
+  <text x="628" y="254" fill="#94a3b8" font-size="12" font-family="ui-monospace, monospace">保持包装文字清晰不变形。</text>
+  <text x="614" y="298" fill="#cbd5e1" font-size="12">推荐流程：5–8s 2.5 Flash 测构图 → 2.5 Pro 1080p 出终稿</text>
+
+  <text x="44" y="368" fill="#64748b" font-size="12">Seedance 2.5 Pro 最多支持 30 张 @Image（单张 ≤30MB），在 50 个全模态参考上限内可再叠加 @Video 与 @Audio。</text>
+</svg>

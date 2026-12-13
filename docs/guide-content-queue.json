@@ -1,0 +1,187 @@
+{
+  "site": "https://seedance22.com",
+  "cadence": "1 Seedance usage guide per weekday (Mon-Fri)",
+  "timezone": "Asia/Hong_Kong",
+  "topics": [
+    {
+      "slug": "seedance-2-5-image-to-video-step-by-step-guide",
+      "primaryKeyword": "seedance 2.5 图生视频 教程",
+      "secondaryKeywords": ["seedance image to video tutorial", "30张参考图怎么用", "@Image1 锁脸教程"],
+      "angle": "手把手图文拆解 Seedance 2.5 图生视频全流程：单图复活、30 张 @Image 分工绑定、首尾帧控镜与避坑检查清单。",
+      "isPillar": true,
+      "status": "done",
+      "completedAt": "2026-12-13"
+    },
+    {
+      "slug": "seedance-2-5-video-edit-and-extend-tutorial",
+      "primaryKeyword": "seedance 2.5 视频编辑 续写 教程",
+      "secondaryKeywords": ["seedance video edit tutorial", "seedance extend 30s guide", "@Video1 局部换装"],
+      "angle": "实操演示如何使用 @Video1 执行原位局部编辑（换装/换背景/换道具/重配音效）以及尾帧无缝续写至 30 秒。",
+      "isPillar": true,
+      "status": "pending",
+      "completedAt": null
+    },
+    {
+      "slug": "seedance-2-5-native-audio-lip-sync-tutorial",
+      "primaryKeyword": "seedance 2.5 对口型 教程",
+      "secondaryKeywords": ["seedance lip sync guide", "@Audio1 音色锁定", "ai 配音台词字数公式"],
+      "angle": "分步讲解纯人声干声采样上传、台词引号与每秒字数配比、双人反打不串声及 10+ 语种口型同步调优。",
+      "isPillar": true,
+      "status": "pending",
+      "completedAt": null
+    },
+    {
+      "slug": "seedance-2-5-30s-timestamp-prompt-formula",
+      "primaryKeyword": "seedance 2.5 提示词公式",
+      "secondaryKeywords": ["seedance 30s prompt template", "时间轴分段提示词", "0-10s 10-20s prompt"],
+      "angle": "可复制的 Seedance 2.5 时间轴分段提示词手册（0–10s / 10–20s / 20–30s），附带节奏、景别与转场衔接模板。",
+      "isPillar": false,
+      "status": "pending",
+      "completedAt": null
+    },
+    {
+      "slug": "seedance-2-5-first-last-frame-transition-guide",
+      "primaryKeyword": "seedance 2.5 首尾帧 教程",
+      "secondaryKeywords": ["first and last frame ai video", "seedance keyframe transition", "无缝转场运镜"],
+      "angle": "详解日夜转场、空间穿梭、产品形态演变等 4 大首尾帧场景的构图对齐技巧与提示词写法。",
+      "isPillar": false,
+      "status": "pending",
+      "completedAt": null
+    },
+    {
+      "slug": "seedance-2-5-product-label-anti-distortion-guide",
+      "primaryKeyword": "seedance 商品文字变形 解决",
+      "secondaryKeywords": ["keep product text clear ai video", "电商主图转视频防糊字", "packshot ai video"],
+      "angle": "针对瓶身小字、Logo 与包装变形的 5 步修复指南：素材分辨率、机位角度、运镜限速与 Pro 1080p 参数设置。",
+      "isPillar": false,
+      "status": "pending",
+      "completedAt": null
+    },
+    {
+      "slug": "seedance-2-5-camera-angle-edit-workflow",
+      "primaryKeyword": "seedance 2.5 改运镜 教程",
+      "secondaryKeywords": ["edit camera angle ai video", "micro fpv camera prompt", "保持动作只改运镜"],
+      "angle": "结合官方早餐多视角重拍案例，教你用 @Video1 保持人物动作与画面风格不变、仅重排 FPV/俯拍/推拉运镜。",
+      "isPillar": false,
+      "status": "pending",
+      "completedAt": null
+    },
+    {
+      "slug": "seedance-2-5-clay-render-to-final-animation-guide",
+      "primaryKeyword": "seedance 2.5 白模转动画 教程",
+      "secondaryKeywords": ["blender clay render seedance", "white model r2v guide", "预演转成片"],
+      "angle": "从导出低模运镜白模视频到绑定 @Image 风格参考图，一步步跑通 Seedance 2.5 3D 预演转成片流程。",
+      "isPillar": false,
+      "status": "pending",
+      "completedAt": null
+    },
+    {
+      "slug": "seedance-2-5-green-screen-replacement-tutorial",
+      "primaryKeyword": "seedance 2.5 绿幕替换 教程",
+      "secondaryKeywords": ["green screen ai replacement", "seedance 抠像换背景", "动作视频换场景"],
+      "angle": "实拍绿幕素材上传规范、前景/障碍物/服装分项替换语法与自然光影边缘融合调优步骤。",
+      "isPillar": false,
+      "status": "pending",
+      "completedAt": null
+    },
+    {
+      "slug": "seedance-2-5-flash-to-pro-credit-saving-workflow",
+      "primaryKeyword": "seedance 2.5 省积分 技巧",
+      "secondaryKeywords": ["flash to pro workflow", "seedance 2.5 抽卡技巧", "低成本出片流程"],
+      "angle": "用流程图与实测消耗表演示「5–8s Flash 试构图 → 锁定提示词 → 2.5 Pro 1080p 出终稿」的两阶段省钱工作流。",
+      "isPillar": false,
+      "status": "pending",
+      "completedAt": null
+    },
+    {
+      "slug": "seedance-2-5-multi-character-dialogue-blocking",
+      "primaryKeyword": "seedance 2.5 双人对话 教程",
+      "secondaryKeywords": ["two character ai dialogue", "反打镜头一致性", "多角色不串脸不串音"],
+      "angle": "解决 AI 短剧双人对话站位混乱、眼神对不上与声音互换问题：左右锚定语法与 @Image/@Audio 双绑定手册。",
+      "isPillar": false,
+      "status": "pending",
+      "completedAt": null
+    },
+    {
+      "slug": "seedance-2-5-talking-head-podcast-avatar-guide",
+      "primaryKeyword": "seedance 2.5 数字人 口播 教程",
+      "secondaryKeywords": ["ai talking avatar seedance", "播客口播视频生成", "自然眨眼手势提示词"],
+      "angle": "教你用一张正脸照 + 一段干声打造自然眨眼、微表情与领夹麦音质的 15–30s 品牌口播/知识博主视频。",
+      "isPillar": false,
+      "status": "pending",
+      "completedAt": null
+    },
+    {
+      "slug": "seedance-2-5-wardrobe-and-prop-swap-tutorial",
+      "primaryKeyword": "seedance 2.5 换装 换道具 教程",
+      "secondaryKeywords": ["ai outfit swap video", "replace object in video ai", "保留原视频只换衣服"],
+      "angle": "详解如何按「保留清单 + 单一修改目标」写法在原视频中无痕更换服装、手持商品与桌面道具。",
+      "isPillar": false,
+      "status": "pending",
+      "completedAt": null
+    },
+    {
+      "slug": "seedance-2-5-vertical-9-16-short-video-guide",
+      "primaryKeyword": "seedance 2.5 9:16 竖屏 教程",
+      "secondaryKeywords": ["tiktok vertical ai video guide", "竖屏构图防裁切", "reels 黄金三秒"],
+      "angle": "专为移动端竖屏创作的构图安全区、字幕留白区、前 3 秒动态钩子与高完播镜头设计模板。",
+      "isPillar": false,
+      "status": "pending",
+      "completedAt": null
+    },
+    {
+      "slug": "seedance-2-5-lighting-and-color-grading-prompts",
+      "primaryKeyword": "seedance 2.5 光影 调色 提示词",
+      "secondaryKeywords": ["cinematic lighting prompts ai video", "电影级布光词汇", "体积光逆光提示词"],
+      "angle": "整理 8 大经典影视布光（伦勃朗光、黄金逆光、赛博霓虹、阴天漫射等）与胶片色调控制对照表。",
+      "isPillar": false,
+      "status": "pending",
+      "completedAt": null
+    },
+    {
+      "slug": "seedance-2-5-action-and-dance-motion-replication",
+      "primaryKeyword": "seedance 2.5 动作复刻 舞蹈 教程",
+      "secondaryKeywords": ["replicate dance choreography ai", "运镜动作参考视频", "防肢体僵硬穿模"],
+      "angle": "教你筛选高质量 @Video1 动作参考素材、规避模糊与遮挡，精准复刻复杂舞蹈编排与打斗走位。",
+      "isPillar": false,
+      "status": "pending",
+      "completedAt": null
+    },
+    {
+      "slug": "seedance-2-5-asmr-and-foley-sfx-prompt-guide",
+      "primaryKeyword": "seedance 2.5 音效 asmr 提示词",
+      "secondaryKeywords": ["foley sound effects ai video", "无配乐纯环境音", "声音分层写法"],
+      "angle": "系统拆解对白层、物理拟音（Foley）层与环境底噪层的分层提示词技巧，打造沉浸式 ASMR 与商业大片音效。",
+      "isPillar": false,
+      "status": "pending",
+      "completedAt": null
+    },
+    {
+      "slug": "seedance-2-5-storyboard-grid-to-video-workflow",
+      "primaryKeyword": "seedance 2.5 分镜脚本 转视频",
+      "secondaryKeywords": ["storyboard to video workflow", "九宫格分镜生成视频", "AI 导演分镜手册"],
+      "angle": "教你把文字剧本拆成标准 4–6 镜分镜表，再批量喂给 Seedance 2.5 保持色调、角色与声场连贯。",
+      "isPillar": false,
+      "status": "pending",
+      "completedAt": null
+    },
+    {
+      "slug": "seedance-2-5-slow-motion-and-time-lapse-guide",
+      "primaryKeyword": "seedance 2.5 慢动作 延时摄影",
+      "secondaryKeywords": ["slow motion ai video prompt", "hyperlapse seedance", "流体水滴慢镜头"],
+      "angle": "涵盖美食蜂蜜淋面、水花飞溅、城市昼夜延时与微距升格慢镜头的帧率感与物理约束写法。",
+      "isPillar": false,
+      "status": "pending",
+      "completedAt": null
+    },
+    {
+      "slug": "seedance-2-5-troubleshooting-checklist-all-errors",
+      "primaryKeyword": "seedance 2.5 翻车 报错 解决",
+      "secondaryKeywords": ["seedance face drift fix", "生成模糊闪烁怎么办", "常见失败原因排查表"],
+      "angle": "一张表查清 10 大高频翻车现象（换脸、糊字、乱张嘴、续写跳色、镜头乱晃、排队慢）的根因与一键修复口诀。",
+      "isPillar": false,
+      "status": "pending",
+      "completedAt": null
+    }
+  ]
+}

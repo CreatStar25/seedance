@@ -36,7 +36,7 @@ export interface ToolNavLabels {
 
 export const TOOL_UI_LABELS: Record<string, ToolNavLabels> = {
   en: {
-    menuLabel: '2.5 Tools',
+    menuLabel: 'Seedance 2.5 Tools',
     breadcrumbRoot: 'Tools',
     otherToolsTitle: 'Explore More Seedance 2.5 Tools',
     relatedGuidesTitle: 'Recommended Guides & Tutorials',
@@ -52,7 +52,7 @@ export const TOOL_UI_LABELS: Record<string, ToolNavLabels> = {
     builderBtn: 'Launch in Seedance 2.5',
   },
   'zh-cn': {
-    menuLabel: '2.5 功能',
+    menuLabel: 'Seedance 2.5 功能',
     breadcrumbRoot: '功能工具',
     otherToolsTitle: '探索更多 Seedance 2.5 核心功能',
     relatedGuidesTitle: '配套实战手册与深度教程',
@@ -68,7 +68,7 @@ export const TOOL_UI_LABELS: Record<string, ToolNavLabels> = {
     builderBtn: '用 Seedance 2.5 立即生成',
   },
   'zh-tw': {
-    menuLabel: '2.5 功能',
+    menuLabel: 'Seedance 2.5 功能',
     breadcrumbRoot: '功能工具',
     otherToolsTitle: '探索更多 Seedance 2.5 核心功能',
     relatedGuidesTitle: '配套實戰手冊與教學',
@@ -84,7 +84,7 @@ export const TOOL_UI_LABELS: Record<string, ToolNavLabels> = {
     builderBtn: '用 Seedance 2.5 立即生成',
   },
   es: {
-    menuLabel: 'Herramientas 2.5',
+    menuLabel: 'Herramientas Seedance 2.5',
     breadcrumbRoot: 'Herramientas',
     otherToolsTitle: 'Más Herramientas de Seedance 2.5',
     relatedGuidesTitle: 'Guías y Tutoriales Relacionados',
@@ -100,7 +100,7 @@ export const TOOL_UI_LABELS: Record<string, ToolNavLabels> = {
     builderBtn: 'Abrir en Seedance 2.5',
   },
   fr: {
-    menuLabel: 'Outils 2.5',
+    menuLabel: 'Outils Seedance 2.5',
     breadcrumbRoot: 'Outils',
     otherToolsTitle: 'Explorer les Autres Outils Seedance 2.5',
     relatedGuidesTitle: 'Guides et Tutoriels Associés',
@@ -116,7 +116,7 @@ export const TOOL_UI_LABELS: Record<string, ToolNavLabels> = {
     builderBtn: 'Lancer dans Seedance 2.5',
   },
   ru: {
-    menuLabel: 'Инструменты 2.5',
+    menuLabel: 'Инструменты Seedance 2.5',
     breadcrumbRoot: 'Инструменты',
     otherToolsTitle: 'Другие инструменты Seedance 2.5',
     relatedGuidesTitle: 'Связанные руководства и гайды',
@@ -132,7 +132,7 @@ export const TOOL_UI_LABELS: Record<string, ToolNavLabels> = {
     builderBtn: 'Открыть в Seedance 2.5',
   },
   th: {
-    menuLabel: 'เครื่องมือ 2.5',
+    menuLabel: 'เครื่องมือ Seedance 2.5',
     breadcrumbRoot: 'เครื่องมือ',
     otherToolsTitle: 'สำรวจเครื่องมือ Seedance 2.5 เพิ่มเติม',
     relatedGuidesTitle: 'คู่มือและบทเรียนที่เกี่ยวข้อง',
@@ -148,7 +148,7 @@ export const TOOL_UI_LABELS: Record<string, ToolNavLabels> = {
     builderBtn: 'สร้างด้วย Seedance 2.5',
   },
   vi: {
-    menuLabel: 'Công Cụ 2.5',
+    menuLabel: 'Công Cụ Seedance 2.5',
     breadcrumbRoot: 'Công cụ',
     otherToolsTitle: 'Khám Phá Thêm Công Cụ Seedance 2.5',
     relatedGuidesTitle: 'Hướng Dẫn & Tài Liệu Liên Quan',
@@ -164,7 +164,7 @@ export const TOOL_UI_LABELS: Record<string, ToolNavLabels> = {
     builderBtn: 'Mở Trong Seedance 2.5',
   },
   ko: {
-    menuLabel: '2.5 도구',
+    menuLabel: 'Seedance 2.5 도구',
     breadcrumbRoot: '도구',
     otherToolsTitle: 'Seedance 2.5 핵심 도구 더 보기',
     relatedGuidesTitle: '추천 가이드 및 튜토리얼',
@@ -180,7 +180,7 @@ export const TOOL_UI_LABELS: Record<string, ToolNavLabels> = {
     builderBtn: 'Seedance 2.5에서 시작',
   },
   ja: {
-    menuLabel: '2.5 機能',
+    menuLabel: 'Seedance 2.5 機能',
     breadcrumbRoot: 'ツール',
     otherToolsTitle: 'その他の Seedance 2.5 機能を見る',
     relatedGuidesTitle: '関連ガイド・チュートリアル',
@@ -196,7 +196,7 @@ export const TOOL_UI_LABELS: Record<string, ToolNavLabels> = {
     builderBtn: 'Seedance 2.5で生成',
   },
   de: {
-    menuLabel: '2.5 Tools',
+    menuLabel: 'Seedance 2.5 Tools',
     breadcrumbRoot: 'Tools',
     otherToolsTitle: 'Weitere Seedance 2.5 Tools entdecken',
     relatedGuidesTitle: 'Passende Guides & Tutorials',
@@ -212,7 +212,7 @@ export const TOOL_UI_LABELS: Record<string, ToolNavLabels> = {
     builderBtn: 'In Seedance 2.5 öffnen',
   },
   pt: {
-    menuLabel: 'Ferramentas 2.5',
+    menuLabel: 'Ferramentas Seedance 2.5',
     breadcrumbRoot: 'Ferramentas',
     otherToolsTitle: 'Explore Mais Ferramentas Seedance 2.5',
     relatedGuidesTitle: 'Guias e Tutoriais Recomendados',
@@ -228,7 +228,7 @@ export const TOOL_UI_LABELS: Record<string, ToolNavLabels> = {
     builderBtn: 'Abrir no Seedance 2.5',
   },
   it: {
-    menuLabel: 'Strumenti 2.5',
+    menuLabel: 'Strumenti Seedance 2.5',
     breadcrumbRoot: 'Strumenti',
     otherToolsTitle: 'Scopri Altri Strumenti Seedance 2.5',
     relatedGuidesTitle: 'Guide e Tutorial Correlati',
@@ -244,7 +244,7 @@ export const TOOL_UI_LABELS: Record<string, ToolNavLabels> = {
     builderBtn: 'Apri in Seedance 2.5',
   },
   ar: {
-    menuLabel: 'أدوات 2.5',
+    menuLabel: 'أدوات Seedance 2.5',
     breadcrumbRoot: 'الأدوات',
     otherToolsTitle: 'اكتشف المزيد من أدوات Seedance 2.5',
     relatedGuidesTitle: 'الأدلة والشروحات الموصى بها',
@@ -260,7 +260,7 @@ export const TOOL_UI_LABELS: Record<string, ToolNavLabels> = {
     builderBtn: 'تشغيل في Seedance 2.5',
   },
   fa: {
-    menuLabel: 'ابزارهای 2.5',
+    menuLabel: 'ابزارهای Seedance 2.5',
     breadcrumbRoot: 'ابزارها',
     otherToolsTitle: 'سایر ابزارهای Seedance 2.5',
     relatedGuidesTitle: 'راهنماها و آموزش‌های پیشنهادی',
@@ -276,7 +276,7 @@ export const TOOL_UI_LABELS: Record<string, ToolNavLabels> = {
     builderBtn: 'اجرا در Seedance 2.5',
   },
   hi: {
-    menuLabel: '2.5 टूल्स',
+    menuLabel: 'Seedance 2.5 टूल्स',
     breadcrumbRoot: 'टूल्स',
     otherToolsTitle: 'अन्य Seedance 2.5 टूल्स देखें',
     relatedGuidesTitle: 'अनुशंसित गाइड और ट्यूटोरियल',
@@ -292,7 +292,7 @@ export const TOOL_UI_LABELS: Record<string, ToolNavLabels> = {
     builderBtn: 'Seedance 2.5 में खोलें',
   },
   id: {
-    menuLabel: 'Fitur 2.5',
+    menuLabel: 'Fitur Seedance 2.5',
     breadcrumbRoot: 'Fitur',
     otherToolsTitle: 'Jelajahi Fitur Seedance 2.5 Lainnya',
     relatedGuidesTitle: 'Panduan & Tutorial Terkait',
@@ -308,7 +308,7 @@ export const TOOL_UI_LABELS: Record<string, ToolNavLabels> = {
     builderBtn: 'Buka di Seedance 2.5',
   },
   ms: {
-    menuLabel: 'Alat 2.5',
+    menuLabel: 'Alat Seedance 2.5',
     breadcrumbRoot: 'Alat',
     otherToolsTitle: 'Terokai Lagi Alat Seedance 2.5',
     relatedGuidesTitle: 'Panduan & Tutorial Berkaitan',
@@ -324,7 +324,7 @@ export const TOOL_UI_LABELS: Record<string, ToolNavLabels> = {
     builderBtn: 'Lancarkan di Seedance 2.5',
   },
   nl: {
-    menuLabel: '2.5 Tools',
+    menuLabel: 'Seedance 2.5 Tools',
     breadcrumbRoot: 'Tools',
     otherToolsTitle: 'Ontdek Meer Seedance 2.5 Tools',
     relatedGuidesTitle: 'Aanbevolen Gidsen & Tutorials',
@@ -340,7 +340,7 @@ export const TOOL_UI_LABELS: Record<string, ToolNavLabels> = {
     builderBtn: 'Start in Seedance 2.5',
   },
   pl: {
-    menuLabel: 'Narzędzia 2.5',
+    menuLabel: 'Narzędzia Seedance 2.5',
     breadcrumbRoot: 'Narzędzia',
     otherToolsTitle: 'Poznaj Inne Narzędzia Seedance 2.5',
     relatedGuidesTitle: 'Polecane Poradniki i Instrukcje',
@@ -356,7 +356,7 @@ export const TOOL_UI_LABELS: Record<string, ToolNavLabels> = {
     builderBtn: 'Otwórz w Seedance 2.5',
   },
   tr: {
-    menuLabel: '2.5 Araçları',
+    menuLabel: 'Seedance 2.5 Araçları',
     breadcrumbRoot: 'Araçlar',
     otherToolsTitle: 'Diğer Seedance 2.5 Araçlarını Keşfet',
     relatedGuidesTitle: 'Önerilen Rehberler ve Eğitimler',
@@ -372,7 +372,7 @@ export const TOOL_UI_LABELS: Record<string, ToolNavLabels> = {
     builderBtn: 'Seedance 2.5’te Başlat',
   },
   sv: {
-    menuLabel: '2.5 Verktyg',
+    menuLabel: 'Seedance 2.5 Verktyg',
     breadcrumbRoot: 'Verktyg',
     otherToolsTitle: 'Utforska Fler Seedance 2.5-Verktyg',
     relatedGuidesTitle: 'Rekommenderade Guider',
@@ -388,7 +388,7 @@ export const TOOL_UI_LABELS: Record<string, ToolNavLabels> = {
     builderBtn: 'Starta i Seedance 2.5',
   },
   uk: {
-    menuLabel: 'Інструменти 2.5',
+    menuLabel: 'Інструменти Seedance 2.5',
     breadcrumbRoot: 'Інструменти',
     otherToolsTitle: 'Інші Інструменти Seedance 2.5',
     relatedGuidesTitle: 'Рекомендовані Гайди та Уроки',
@@ -404,7 +404,7 @@ export const TOOL_UI_LABELS: Record<string, ToolNavLabels> = {
     builderBtn: 'Відкрити в Seedance 2.5',
   },
   ro: {
-    menuLabel: 'Instrumente 2.5',
+    menuLabel: 'Instrumente Seedance 2.5',
     breadcrumbRoot: 'Instrumente',
     otherToolsTitle: 'Descoperă Alte Instrumente Seedance 2.5',
     relatedGuidesTitle: 'Ghiduri și Tutoriale Recomandate',

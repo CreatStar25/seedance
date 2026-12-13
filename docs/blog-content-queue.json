@@ -1,0 +1,187 @@
+{
+  "site": "https://seedance22.com",
+  "cadence": "1 blog post per weekday (Mon-Fri)",
+  "timezone": "Asia/Hong_Kong",
+  "topics": [
+    {
+      "slug": "seedance-2-5-vs-kling-ai-comparison",
+      "primaryKeyword": "seedance 2.5 vs kling",
+      "secondaryKeywords": ["seedance 2.5 对比 可灵", "kling ai alternative", "30s ai video model comparison"],
+      "angle": "实测维度对比 Seedance 2.5 与可灵 Kling（单镜头时长 30s、50 个全模态参考、原生音画同步、编辑与续写、积分性价比）及不同创作场景选型建议。",
+      "isPillar": true,
+      "status": "done",
+      "completedAt": "2026-12-13"
+    },
+    {
+      "slug": "seedance-2-5-vs-google-veo-3-comparison",
+      "primaryKeyword": "seedance 2.5 vs veo 3",
+      "secondaryKeywords": ["seedance 2.5 对比 veo 3", "best ai video generator with audio", "dreamina seedance vs veo"],
+      "angle": "深度对比字节 Seedance 2.5 与 Google Veo 3 在中文/多语种口型、@Image 多图锁脸、运镜可控性与全球访问成本上的核心差异。",
+      "isPillar": true,
+      "status": "pending",
+      "completedAt": null
+    },
+    {
+      "slug": "seedance-2-5-vs-sora-2-comparison",
+      "primaryKeyword": "seedance 2.5 vs sora 2",
+      "secondaryKeywords": ["seedance 2.5 对比 sora", "sora alternative free online", "ai filmmaking model 2026"],
+      "angle": "从物理一致性、商用工作流、局部编辑 Edit、白模/绿幕 R2V 及在线可及性角度横向测评 Seedance 2.5 与 Sora 2。",
+      "isPillar": false,
+      "status": "pending",
+      "completedAt": null
+    },
+    {
+      "slug": "seedance-2-5-official-free-online-access-guide",
+      "primaryKeyword": "seedance 2.5 官网 免费在线",
+      "secondaryKeywords": ["即梦 seedance 2.5 官网入口", "seedance 2.5 free online", "dreamina seedance 2.5 web"],
+      "angle": "汇总 Seedance 2.5 官方网页版入口辨别方法、防范假冒破解 EXE/APK、免费入门额度获取与 Pro/Flash/Lite 省钱用法。",
+      "isPillar": true,
+      "status": "pending",
+      "completedAt": null
+    },
+    {
+      "slug": "seedance-2-5-pro-flash-lite-benchmark-guide",
+      "primaryKeyword": "seedance 2.5 pro flash lite",
+      "secondaryKeywords": ["seedance 2.5 模型区别", "seedance 2.5 speed cost comparison", "which seedance model to use"],
+      "angle": "用清晰对比表和工作流图解讲透 Seedance 2.5 Pro、Flash、Lite 三档模型在速度、画质、参考上限与积分消耗上的实操配比。",
+      "isPillar": false,
+      "status": "pending",
+      "completedAt": null
+    },
+    {
+      "slug": "seedance-2-5-30-second-one-take-filmmaking",
+      "primaryKeyword": "seedance 2.5 30s one take",
+      "secondaryKeywords": ["seedance 2.5 一镜到底 30秒", "long form ai video generation", "continuous camera ai shot"],
+      "angle": "拆解官方 Seedance 2.5 后台→舞台演唱、京剧等 30 秒一镜到底案例的运镜结构、时间轴分段策略与提示词写法。",
+      "isPillar": false,
+      "status": "pending",
+      "completedAt": null
+    },
+    {
+      "slug": "seedance-2-5-ecommerce-product-video-ads",
+      "primaryKeyword": "seedance 2.5 电商带货视频",
+      "secondaryKeywords": ["ai product video generator", "seedance ecommerce ads", "防商品文字变形"],
+      "angle": "面向跨境与国内电商卖家的 Seedance 2.5 带货短片方案：如何锁定包装小字、批量生成 9:16 测款素材与 ROI 对比。",
+      "isPillar": false,
+      "status": "pending",
+      "completedAt": null
+    },
+    {
+      "slug": "seedance-2-5-ai-short-drama-production-pipeline",
+      "primaryKeyword": "seedance 2.5 ai 短剧 漫剧",
+      "secondaryKeywords": ["ai micro drama workflow", "seedance character consistency", "多镜头短剧制作"],
+      "angle": "从剧本分镜、30 图锁人设、@Audio 跨镜锁音到 30s 尾帧续写，完整梳理 AI 微短剧团队的降本增效流水线。",
+      "isPillar": false,
+      "status": "pending",
+      "completedAt": null
+    },
+    {
+      "slug": "seedance-2-5-green-screen-vfx-editing-review",
+      "primaryKeyword": "seedance 2.5 绿幕编辑",
+      "secondaryKeywords": ["seedance green screen editing", "ai video local edit", "seedance 2.5 vfx"],
+      "angle": "结合官方足球绿幕替换案例，深度剖析 Seedance 2.5 绿幕背景/障碍物/服装替换与光影自动匹配能力。",
+      "isPillar": false,
+      "status": "pending",
+      "completedAt": null
+    },
+    {
+      "slug": "seedance-2-5-clay-render-3d-animation-workflow",
+      "primaryKeyword": "seedance 2.5 白模渲染",
+      "secondaryKeywords": ["clay render to 3d animation ai", "blender white model seedance", "seedance 3d previs"],
+      "angle": "解析如何将 Blender/C4D 粗模白模视频作为参考驱动 Seedance 2.5 直出电影级 3D 奇幻动画短片。",
+      "isPillar": false,
+      "status": "pending",
+      "completedAt": null
+    },
+    {
+      "slug": "seedance-2-5-native-audio-multilingual-lip-sync",
+      "primaryKeyword": "seedance 2.5 对口型 配音",
+      "secondaryKeywords": ["seedance lip sync 10 languages", "ai video native audio", "出海多语种配音"],
+      "angle": "评测 Seedance 2.5 在中、英、日、韩、西等多语种对白、方言口音、Foley 拟音与音乐卡点上的真实表现。",
+      "isPillar": false,
+      "status": "pending",
+      "completedAt": null
+    },
+    {
+      "slug": "seedance-2-5-api-volcano-engine-enterprise-guide",
+      "primaryKeyword": "seedance 2.5 api",
+      "secondaryKeywords": ["火山引擎 seedance 2.5", "byteplus seedance api", "ai video api pricing"],
+      "angle": "面向开发者的 Seedance 2.5 API 接入与成本评估：火山方舟/BytePlus 计费方式、并发队列、视频容器与回调架构。",
+      "isPillar": false,
+      "status": "pending",
+      "completedAt": null
+    },
+    {
+      "slug": "seedance-2-5-music-video-beat-sync-guide",
+      "primaryKeyword": "seedance 2.5 音乐卡点 mv",
+      "secondaryKeywords": ["ai music video generator", "audio driven ai video", "seedance @audio beat sync"],
+      "angle": "拆解如何用 @Audio1 鼓点与人声驱动 Seedance 2.5 实现副歌爆点推镜、转场切镜与舞台光效同步。",
+      "isPillar": false,
+      "status": "pending",
+      "completedAt": null
+    },
+    {
+      "slug": "seedance-2-5-vs-runway-gen-4-comparison",
+      "primaryKeyword": "seedance 2.5 vs runway",
+      "secondaryKeywords": ["seedance 2.5 对比 runway gen 4", "runway alternative 2026", "ai video editor comparison"],
+      "angle": "对比 Seedance 2.5 与 Runway 在局部编辑、多素材引用、原生音频、时长上限与月度订阅性价比上的差异。",
+      "isPillar": false,
+      "status": "pending",
+      "completedAt": null
+    },
+    {
+      "slug": "seedance-2-5-commercial-copyright-watermark-compliance",
+      "primaryKeyword": "seedance 2.5 商用版权 水印",
+      "secondaryKeywords": ["is seedance 2.5 commercial safe", "ai video copyright policy", "即梦商用授权"],
+      "angle": "梳理 AI 视频商业投放前的肖像权、商标、参考素材授权、AI 生成标识与平台合规注意事项。",
+      "isPillar": false,
+      "status": "pending",
+      "completedAt": null
+    },
+    {
+      "slug": "seedance-2-5-brand-commercial-storyboarding-cases",
+      "primaryKeyword": "seedance 2.5 商业广告案例",
+      "secondaryKeywords": ["ai commercial video maker", "seedance 2.5 广告片", "storyboard to video ai"],
+      "angle": "拆解咖啡、美妆、数码 3C 与汽车 4 类高转化商业广告的分镜节奏、光影质感与多图资产组织方式。",
+      "isPillar": false,
+      "status": "pending",
+      "completedAt": null
+    },
+    {
+      "slug": "seedance-2-5-anime-2d-to-3d-style-guide",
+      "primaryKeyword": "seedance 2.5 动漫 二次元",
+      "secondaryKeywords": ["ai anime video generator", "seedance 2.5 漫画转视频", "consistent anime style ai"],
+      "angle": "从线稿/插画到动态番剧镜头：用 Seedance 2.5 保持二次元画风、瞳色与服设不崩坏的技巧与案例。",
+      "isPillar": false,
+      "status": "pending",
+      "completedAt": null
+    },
+    {
+      "slug": "seedance-2-5-tiktok-reels-shorts-vertical-growth",
+      "primaryKeyword": "seedance 2.5 竖屏 短视频",
+      "secondaryKeywords": ["9:16 ai video generator", "tiktok ai video workflow", "reels shorts seedance"],
+      "angle": "针对抖音、小红书、TikTok、Reels 与 YouTube Shorts 的 9:16 黄金前 3 秒钩子设计与批量生产策略。",
+      "isPillar": false,
+      "status": "pending",
+      "completedAt": null
+    },
+    {
+      "slug": "seedance-2-5-pricing-credit-roi-calculator-guide",
+      "primaryKeyword": "seedance 2.5 积分 价格",
+      "secondaryKeywords": ["seedance 2.5 pricing", "how to save credits seedance", "即梦会员积分划算吗"],
+      "angle": "拆解不同视频长度、分辨率与模型档位的积分消耗结构，总结 Flash→Pro 混合流省下 60–70% 成本的实算公式。",
+      "isPillar": false,
+      "status": "pending",
+      "completedAt": null
+    },
+    {
+      "slug": "seedance-2-5-vs-jimeng-dreamina-doubao-differences",
+      "primaryKeyword": "即梦 seedance 2.5 豆包 区别",
+      "secondaryKeywords": ["dreamina vs jimeng seedance", "volcano engine seedance", "seedance 官方入口对比"],
+      "angle": "一次理清即梦 AI、Dreamina、豆包与火山引擎 API 背后的同源关系、功能开放节奏与各自最适合的用户群。",
+      "isPillar": false,
+      "status": "pending",
+      "completedAt": null
+    }
+  ]
+}

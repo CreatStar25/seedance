@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 320" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+  <rect width="960" height="320" rx="20" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="44" y="48" fill="#0f172a" font-size="22" font-weight="800">图生视频首抽成功率优化：Flash → Pro 两阶段流程</text>
+  <text x="44" y="74" fill="#64748b" font-size="14">先低成本验证构图与运镜，再用旗舰档输出商业级 1080p 成片</text>
+
+  <!-- Node 1 -->
+  <rect x="44" y="114" width="248" height="132" rx="14" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
+  <text x="66" y="144" fill="#1d4ed8" font-size="13" font-weight="800">阶段 ① · 2.5 Flash 草稿</text>
+  <text x="66" y="172" fill="#0f172a" font-size="16" font-weight="800">5–8s · 480p / 720p</text>
+  <text x="66" y="198" fill="#475569" font-size="12">• 验证主体动作方向与节奏</text>
+  <text x="66" y="218" fill="#475569" font-size="12">• 检查首尾帧衔接是否自然</text>
+  <text x="66" y="236" fill="#2563eb" font-size="12" font-weight="700">成本降低约 40–60%</text>
+
+  <path d="M300 180 L344 180" stroke="#64748b" stroke-width="2.5" stroke-linecap="round"/>
+  <polygon points="342,172 358,180 342,188" fill="#64748b"/>
+
+  <!-- Node 2 -->
+  <rect x="366" y="114" width="236" height="132" rx="14" fill="#fefce8" stroke="#fde047" stroke-width="1.5"/>
+  <text x="388" y="144" fill="#a16207" font-size="13" font-weight="800">阶段 ② · 排查微调</text>
+  <text x="388" y="172" fill="#0f172a" font-size="16" font-weight="800">锁定单次主运镜</text>
+  <text x="388" y="198" fill="#475569" font-size="12">• 去除冲突风格图</text>
+  <text x="388" y="218" fill="#475569" font-size="12">• 显式写「保留 @Image1 文字」</text>
+  <text x="388" y="236" fill="#b45309" font-size="12" font-weight="700">只改 1 个变量再确认</text>
+
+  <path d="M610 180 L654 180" stroke="#64748b" stroke-width="2.5" stroke-linecap="round"/>
+  <polygon points="652,172 668,180 652,188" fill="#64748b"/>
+
+  <!-- Node 3 -->
+  <rect x="676" y="114" width="240" height="132" rx="14" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.5"/>
+  <text x="698" y="144" fill="#047857" font-size="13" font-weight="800">阶段 ③ · 2.5 Pro 成片</text>
+  <text x="698" y="172" fill="#0f172a" font-size="16" font-weight="800">15–30s · 原生 1080p</text>
+  <text x="698" y="198" fill="#475569" font-size="12">• 启用全部 @Image / @Audio</text>
+  <text x="698" y="218" fill="#475569" font-size="12">• 局部小瑕疵用 Edit 修复</text>
+  <text x="698" y="236" fill="#059669" font-size="12" font-weight="700">直出商业可投放成片</text>
+
+  <text x="44" y="288" fill="#64748b" font-size="12">提示：未验证的提示词切勿首抽直接跑满 30s Pro，使用两阶段流程通常可节省 60–70% 综合积分消耗。</text>
+</svg>

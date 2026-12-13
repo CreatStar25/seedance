@@ -26,17 +26,17 @@ const allBlogs = await getCollection('blog');
 const pillarArticles = getHomePillarArticles(lang, allGuides, allBlogs);
 
 const showcaseVideoUrls = [
-  'https://img.seedance22.com/aiweb/seedance2-0-demo-1.mp4',
-  'https://img.seedance22.com/aiweb/seedance2-0-demo-2.mp4',
-  'https://img.seedance22.com/aiweb/seedance2-0-demo-3.mp4',
-  'https://img.seedance22.com/aiweb/seedance2-0-demo-4.mp4',
+  'https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4xfa4ms8athfv.mp4',
+  'https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4xfa4ms8atnr8.mp4',
+  'https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4xfa4ms8au6q0.mp4',
+  'https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4xfa4ms8awtl3.mp4',
 ];
 const showcaseVideos = showcaseVideoUrls.map((contentUrl, idx) => ({
-  name: pack.showcaseVideos[idx]?.name ?? `Seedance 2.5 Demo ${idx + 1}`,
+  name: pack.showcaseVideos[idx]?.name ?? `Seedance 2.5 Official Demo ${idx + 1}`,
   description: pack.showcaseVideos[idx]?.description ?? t.seo.description,
-  thumbnailUrl: 'https://img.seedance22.com/aiweb/seedance2-260812-1.png',
+  thumbnailUrl: 'https://img.seedance22.com/aiweb/seedance2-5-260623-1.png',
   contentUrl,
-  uploadDate: '2026-08-12',
+  uploadDate: '2026-06-23',
 }));
 
 const heroAppUrl = buildAppUrl(lang, { pageType: 'home', placement: 'hero' });
@@ -121,7 +121,7 @@ const featureCardStyles = [
                   poster="/_responsive-images/67903266ea2c48bb-1200.webp"
                   class="absolute inset-0 w-full h-full object-cover"
                 >
-                  <source src="https://img.seedance22.com/seedance/seedance-2-cover.webp" type="video/mp4" />
+                  <source src="https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4xfa4ms8eqq9e.mp4" type="video/mp4" />
                   <ResponsiveImage src="https://img.seedance22.com/aiweb/seedance2-260812-1.png" priority alt={t.hero?.highlight} class="w-full h-full object-cover" />
                 </video>
              </div>
@@ -185,7 +185,7 @@ const featureCardStyles = [
                   poster="/_responsive-images/67903266ea2c48bb-1200.webp"
                   class="absolute inset-0 w-full h-full object-cover"
                 >
-                  <source src="https://img.seedance22.com/seedance/seedance-2-demo1.webp" type="video/mp4" />
+                  <source src="https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4xfa4ms8egv8p.mp4" type="video/mp4" />
                   <ResponsiveImage src="https://img.seedance22.com/aiweb/seedance2-260812-1.png" alt={t.product_features?.text_to_video?.title || t.hero?.highlight} class="w-full h-full object-cover" />
                 </video>
               </div>
@@ -241,7 +241,7 @@ const featureCardStyles = [
                          poster="/_responsive-images/67903266ea2c48bb-1200.webp"
                          class="absolute inset-0 w-full h-full object-cover object-[50%_30%]"
                        >
-                         <source src="https://img.seedance22.com/seedance/seedance-2-demo3.webp" type="video/mp4" />
+                         <source src="https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/user-upload/4xfa4ms8avi1f.mp4" type="video/mp4" />
                          <ResponsiveImage src="https://img.seedance22.com/aiweb/seedance2-260812-1.png" alt={t.product_features?.ai_tools?.title || t.hero?.highlight} class="absolute inset-0 w-full h-full object-cover object-[50%_30%]" />
                        </video>
                     </div>
@@ -336,9 +336,9 @@ const featureCardStyles = [
       <section class="py-28 bg-white">
         <div class="max-w-7xl mx-auto px-6">
           <h2 class="text-4xl font-black text-center mb-16">{t.showcase.title}</h2>
-          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
             {showcaseVideoUrls.map((videoSrc) => (
-              <div class="group relative rounded-2xl overflow-hidden aspect-[3/4] cursor-pointer bg-gray-900">
+              <div class="group relative rounded-2xl overflow-hidden aspect-video cursor-pointer bg-gray-900 shadow-lg">
                 <video
                   src={videoSrc}
                   autoplay

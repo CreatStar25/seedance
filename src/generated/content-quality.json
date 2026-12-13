@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-13T04:57:07.548Z",
+  "generatedAt": "2026-12-13T08:30:43.281Z",
   "policyVersion": 2,
   "summary": {
-    "total": 959,
-    "indexable": 931,
+    "total": 965,
+    "indexable": 937,
     "noindex": 28
   },
   "entries": {
@@ -765,6 +765,16 @@
         "characters": 4797,
         "headings": 10,
         "substantialParagraphs": 18
+      }
+    },
+    "blog/en/seedance-2-5-vs-kling-ai-comparison": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 520,
+        "characters": 2835,
+        "headings": 11,
+        "substantialParagraphs": 11
       }
     },
     "blog/en/seedance2-ai-video-generator-guide": {
@@ -6187,6 +6197,16 @@
         "substantialParagraphs": 20
       }
     },
+    "blog/zh-cn/seedance-2-5-vs-kling-ai-comparison": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 860,
+        "characters": 1658,
+        "headings": 11,
+        "substantialParagraphs": 13
+      }
+    },
     "blog/zh-cn/seedance2-ai-video-generator-guide": {
       "indexable": true,
       "reasons": [],
@@ -6455,6 +6475,16 @@
         "characters": 1876,
         "headings": 10,
         "substantialParagraphs": 19
+      }
+    },
+    "blog/zh-tw/seedance-2-5-vs-kling-ai-comparison": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 441,
+        "characters": 936,
+        "headings": 7,
+        "substantialParagraphs": 8
       }
     },
     "blog/zh-tw/seedance2-ai-video-generator-guide": {
@@ -6865,6 +6895,16 @@
         "characters": 1815,
         "headings": 5,
         "substantialParagraphs": 11
+      }
+    },
+    "guide/en/seedance-2-5-image-to-video-step-by-step-guide": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 388,
+        "characters": 1924,
+        "headings": 8,
+        "substantialParagraphs": 10
       }
     },
     "guide/en/seedance-2-5-multimodal-reference-voice-troubleshooting": {
@@ -9493,6 +9533,16 @@
         "substantialParagraphs": 9
       }
     },
+    "guide/zh-cn/seedance-2-5-image-to-video-step-by-step-guide": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 583,
+        "characters": 1147,
+        "headings": 8,
+        "substantialParagraphs": 11
+      }
+    },
     "guide/zh-cn/seedance-2-5-multimodal-reference-voice-troubleshooting": {
       "indexable": true,
       "reasons": [],
@@ -9620,6 +9670,16 @@
         "words": 186,
         "characters": 409,
         "headings": 5,
+        "substantialParagraphs": 5
+      }
+    },
+    "guide/zh-tw/seedance-2-5-image-to-video-step-by-step-guide": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 186,
+        "characters": 383,
+        "headings": 4,
         "substantialParagraphs": 5
       }
     },

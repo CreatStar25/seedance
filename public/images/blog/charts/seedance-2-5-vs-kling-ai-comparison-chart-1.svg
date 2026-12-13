@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="barSeedance" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#fbbf24"/>
+    </linearGradient>
+    <linearGradient id="barKling" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#0ea5e9"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="440" rx="20" fill="url(#bg)"/>
+  <text x="48" y="54" fill="#f8fafc" font-size="24" font-weight="800">Seedance 2.5 vs Kling AI 核心规格对照</text>
+  <text x="48" y="82" fill="#94a3b8" font-size="14">基于官方公开规格整理（时长 / 全模态素材上限 / 音频参考 / 编辑能力）</text>
+
+  <!-- Legend -->
+  <rect x="650" y="38" width="14" height="14" rx="4" fill="url(#barSeedance)"/>
+  <text x="672" y="50" fill="#e2e8f0" font-size="13" font-weight="600">Seedance 2.5 Pro</text>
+  <rect x="808" y="38" width="14" height="14" rx="4" fill="url(#barKling)"/>
+  <text x="830" y="50" fill="#e2e8f0" font-size="13" font-weight="600">Kling 主流档</text>
+
+  <!-- Row 1: Max Single Shot Duration -->
+  <text x="48" y="138" fill="#e2e8f0" font-size="14" font-weight="700">单次连续时长 (秒)</text>
+  <rect x="250" y="116" width="520" height="18" rx="9" fill="#334155"/>
+  <rect x="250" y="116" width="520" height="18" rx="9" fill="url(#barSeedance)"/>
+  <text x="786" y="130" fill="#fbbf24" font-size="14" font-weight="700">30s</text>
+  <rect x="250" y="140" width="520" height="18" rx="9" fill="#334155"/>
+  <rect x="250" y="140" width="173" height="18" rx="9" fill="url(#barKling)"/>
+  <text x="438" y="154" fill="#38bdf8" font-size="14" font-weight="700">10s (基础档)</text>
+
+  <!-- Row 2: Total Multimodal Assets -->
+  <text x="48" y="218" fill="#e2e8f0" font-size="14" font-weight="700">全模态参考总上限</text>
+  <rect x="250" y="196" width="520" height="18" rx="9" fill="#334155"/>
+  <rect x="250" y="196" width="520" height="18" rx="9" fill="url(#barSeedance)"/>
+  <text x="786" y="210" fill="#fbbf24" font-size="14" font-weight="700">50 个素材</text>
+  <rect x="250" y="220" width="520" height="18" rx="9" fill="#334155"/>
+  <rect x="250" y="220" width="104" height="18" rx="9" fill="url(#barKling)"/>
+  <text x="368" y="234" fill="#38bdf8" font-size="14" font-weight="700">多图/首尾帧为主</text>
+
+  <!-- Row 3: Max Image References -->
+  <text x="48" y="298" fill="#e2e8f0" font-size="14" font-weight="700">参考图片上限 (张)</text>
+  <rect x="250" y="276" width="520" height="18" rx="9" fill="#334155"/>
+  <rect x="250" y="276" width="520" height="18" rx="9" fill="url(#barSeedance)"/>
+  <text x="786" y="290" fill="#fbbf24" font-size="14" font-weight="700">30 张 @Image</text>
+  <rect x="250" y="300" width="520" height="18" rx="9" fill="#334155"/>
+  <rect x="250" y="300" width="139" height="18" rx="9" fill="url(#barKling)"/>
+  <text x="404" y="314" fill="#38bdf8" font-size="14" font-weight="700">常规 4–8 张</text>
+
+  <!-- Row 4: Native Audio Ref -->
+  <text x="48" y="378" fill="#e2e8f0" font-size="14" font-weight="700">音频参考输入 (段)</text>
+  <rect x="250" y="356" width="520" height="18" rx="9" fill="#334155"/>
+  <rect x="250" y="356" width="520" height="18" rx="9" fill="url(#barSeedance)"/>
+  <text x="786" y="370" fill="#fbbf24" font-size="14" font-weight="700">10 段 @Audio</text>
+  <rect x="250" y="380" width="520" height="18" rx="9" fill="#334155"/>
+  <rect x="250" y="380" width="104" height="18" rx="9" fill="url(#barKling)"/>
+  <text x="368" y="394" fill="#38bdf8" font-size="14" font-weight="700">基础口型/配音</text>
+
+  <text x="48" y="424" fill="#64748b" font-size="12">说明：具体可用时长、分辨率与参考数量以各平台当前版本档位为准。Source: seedance22.com 2026</text>
+</svg>
