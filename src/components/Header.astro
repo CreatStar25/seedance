@@ -2,13 +2,26 @@
 import { languages } from '../i18n/locales';
 import { stripTrailingLangSegments } from '../i18n/pathNormalize';
 import { buildAppUrl, type AppPageType } from '../utils/appUrl';
+import { WAVE1_TOOL_SLUGS, getLocalizedToolMeta, getToolUiLabels } from '../data/wave1Tools';
 
 const { lang, t } = Astro.props;
+const prefix = lang === 'en' ? '' : `/${lang}`;
+const toolUi = getToolUiLabels(lang);
+const toolLinks = WAVE1_TOOL_SLUGS.map((slug) => {
+  const meta = getLocalizedToolMeta(slug, lang);
+  return {
+    slug,
+    href: `${prefix}/tools/${slug}/`,
+    label: meta.navLabel,
+  };
+});
 
 // 获取当前路径，以便切换语言时保持在同一页面（先规范化尾部误入的语种段）
 const pathname = stripTrailingLangSegments(Astro.url.pathname);
 let headerPageType: AppPageType = 'home';
-if (pathname.includes('/guide/')) headerPageType = /\/guide\/$/.test(pathname) ? 'guide_index' : 'guide_detail';
+const toolMatch = pathname.match(/\/tools\/([^/]+)\/?$/);
+if (toolMatch) headerPageType = `tool_${toolMatch[1]}`;
+else if (pathname.includes('/guide/')) headerPageType = /\/guide\/$/.test(pathname) ? 'guide_index' : 'guide_detail';
 else if (pathname.includes('/blog/')) headerPageType = /\/blog\/$/.test(pathname) ? 'blog_index' : 'blog_detail';
 else if (/\/(about|privacy|terms)\/$/.test(pathname)) headerPageType = 'legal';
 const headerAppUrl = buildAppUrl(lang, { pageType: headerPageType, placement: 'header' });
@@ -43,20 +56,33 @@ cleanPath = cleanPath.replace(/\/\/+/g, '/');
       <span class="text-2xl font-black tracking-tighter text-gray-900">Seed<span class="text-yellow-500">ance</span></span>
     </a>
 
-    <nav class="hidden md:flex items-center gap-10">
-      <a href={lang === 'en' ? '/' : `/${lang}/`} class="text-lg font-bold text-gray-700 hover:text-yellow-600 transition-colors">
+    <nav class="hidden md:flex items-center gap-8">
+      <a href={lang === 'en' ? '/' : `/${lang}/`} class="text-base lg:text-lg font-bold text-gray-700 hover:text-yellow-600 transition-colors">
         {t.nav.home}
       </a>
-      <a href={`${lang === 'en' ? '/' : `/${lang}/`}#text-to-video`} class="text-lg font-bold text-gray-700 hover:text-yellow-600 transition-colors">
-        {t.nav.text_to_video}
-      </a>
-      <a href={`${lang === 'en' ? '/' : `/${lang}/`}#image-to-video`} class="text-lg font-bold text-gray-700 hover:text-yellow-600 transition-colors">
+      <a href={`${prefix}/tools/image-to-video/`} class="text-base lg:text-lg font-bold text-gray-700 hover:text-yellow-600 transition-colors">
         {t.nav.image_to_video}
       </a>
-      <a href={lang === 'en' ? '/guide/' : `/${lang}/guide/`} class="text-lg font-bold text-gray-700 hover:text-yellow-600 transition-colors">
+      <div class="relative group">
+        <button type="button" class="flex items-center gap-1.5 text-base lg:text-lg font-bold text-gray-700 hover:text-yellow-600 transition-colors py-2">
+          <span>{toolUi.menuLabel}</span>
+          <svg class="w-4 h-4 text-gray-400 group-hover:rotate-180 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+        </button>
+        <div class="absolute left-0 mt-1 w-64 bg-white border border-gray-100 rounded-2xl shadow-2xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 transform origin-top-left scale-95 group-hover:scale-100 z-50 p-2">
+          {toolLinks.map((item) => (
+            <a
+              href={item.href}
+              class="block px-4 py-2.5 rounded-xl text-sm font-bold text-gray-700 hover:bg-amber-50 hover:text-amber-800 transition-colors"
+            >
+              {item.label}
+            </a>
+          ))}
+        </div>
+      </div>
+      <a href={lang === 'en' ? '/guide/' : `/${lang}/guide/`} class="text-base lg:text-lg font-bold text-gray-700 hover:text-yellow-600 transition-colors">
         {t.nav.guide}
       </a>
-      <a href={lang === 'en' ? '/blog/' : `/${lang}/blog/`} class="text-lg font-bold text-gray-700 hover:text-yellow-600 transition-colors">
+      <a href={lang === 'en' ? '/blog/' : `/${lang}/blog/`} class="text-base lg:text-lg font-bold text-gray-700 hover:text-yellow-600 transition-colors">
         {t.nav.blog}
       </a>
     </nav>

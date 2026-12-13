@@ -449,7 +449,9 @@ const loadBaiduAnalytics = lang === 'zh-cn' || lang === 'zh-tw';
         var lang = document.documentElement.getAttribute('data-lang') || 'en';
         var p = location.pathname || '/';
         var pageType = 'home';
-        if (p.indexOf('/guide/') !== -1) pageType = /\/guide\/$/.test(p) ? 'guide_index' : 'guide_detail';
+        var toolMatch = p.match(/\/tools\/([^/]+)\/?$/);
+        if (toolMatch) pageType = 'tool_' + toolMatch[1];
+        else if (p.indexOf('/guide/') !== -1) pageType = /\/guide\/$/.test(p) ? 'guide_index' : 'guide_detail';
         else if (p.indexOf('/blog/') !== -1) pageType = /\/blog\/$/.test(p) ? 'blog_index' : 'blog_detail';
         else if (/\/(about|privacy|terms)\/$/.test(p)) pageType = 'legal';
         var placement = target.getAttribute('data-cta-placement') ||

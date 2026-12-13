@@ -1,0 +1,14 @@
+---
+import ToolLandingPage from '../../components/ToolLandingPage.astro';
+import { WAVE1_TOOL_SLUGS, type Wave1ToolSlug } from '../../data/wave1Tools';
+
+export function getStaticPaths() {
+  return WAVE1_TOOL_SLUGS.map((tool) => ({
+    params: { tool },
+  }));
+}
+
+const { tool } = Astro.params as { tool: Wave1ToolSlug };
+---
+
+<ToolLandingPage lang="en" slug={tool} />

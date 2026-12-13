@@ -1,0 +1,18 @@
+---
+import ToolLandingPage from '../../../components/ToolLandingPage.astro';
+import { languages } from '../../../i18n/locales';
+import { WAVE1_TOOL_SLUGS, type Wave1ToolSlug } from '../../../data/wave1Tools';
+
+export function getStaticPaths() {
+  const nonEnLangs = Object.keys(languages).filter((l) => l !== 'en');
+  return nonEnLangs.flatMap((lang) =>
+    WAVE1_TOOL_SLUGS.map((tool) => ({
+      params: { lang, tool },
+    }))
+  );
+}
+
+const { lang, tool } = Astro.params as { lang: string; tool: Wave1ToolSlug };
+---
+
+<ToolLandingPage lang={lang} slug={tool} />

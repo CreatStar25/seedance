@@ -4,7 +4,8 @@ export type AppPageType =
   | 'guide_detail'
   | 'blog_index'
   | 'blog_detail'
-  | 'legal';
+  | 'legal'
+  | `tool_${string}`;
 
 export interface AppUrlOptions {
   pageType?: AppPageType;

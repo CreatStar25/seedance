@@ -1,7 +1,8 @@
 ---
 import { getCollection } from 'astro:content';
 import { contentRobots } from '../utils/contentQuality';
-import { buildAppUrl } from '../utils/appUrl';
+import { buildAppUrl, type AppPageType } from '../utils/appUrl';
+import { WAVE1_TOOL_SLUGS, getLocalizedToolMeta } from '../data/wave1Tools';
 
 const { lang, t } = Astro.props;
 const prefix = lang === 'en' ? '' : `/${lang}`;
@@ -87,7 +88,20 @@ const blogLinks = [
   ...pickLinks('blog', allBlogs, featuredBlogSlugs),
 ];
 
-const footerAppUrl = buildAppUrl(lang, { pageType: 'home', placement: 'footer_cta' });
+const pathname = Astro.url.pathname;
+let footerPageType: AppPageType = 'home';
+const footerToolMatch = pathname.match(/\/tools\/([^/]+)\/?$/);
+if (footerToolMatch) footerPageType = `tool_${footerToolMatch[1]}`;
+else if (pathname.includes('/guide/')) footerPageType = /\/guide\/$/.test(pathname) ? 'guide_index' : 'guide_detail';
+else if (pathname.includes('/blog/')) footerPageType = /\/blog\/$/.test(pathname) ? 'blog_index' : 'blog_detail';
+else if (/\/(about|privacy|terms)\/$/.test(pathname)) footerPageType = 'legal';
+
+const footerAppUrl = buildAppUrl(lang, { pageType: footerPageType, placement: 'footer_cta' });
+
+const toolFooterLinks = WAVE1_TOOL_SLUGS.map((slug) => ({
+  label: getLocalizedToolMeta(slug, lang).navLabel,
+  href: `${prefix}/tools/${slug}/`,
+}));
 
 const companyPath = (p: string) => (lang === 'en' ? `/${p}/` : `/${lang}/${p}/`);
 const legalLinks = (companyI18n.links?.length
@@ -105,10 +119,7 @@ const columns = [
   {
     title: h.models,
     links: [
-      { label: h.modelsPro, href: `${homeHref}#seedance-2-5-models` },
-      { label: h.modelsFlash, href: `${homeHref}#seedance-2-5-models` },
-      { label: h.specs, href: `${homeHref}#seedance-2-5-specs` },
-      { label: h.prompts, href: `${homeHref}#seedance-2-5-prompts` },
+      ...toolFooterLinks,
       { label: h.launch, href: footerAppUrl, isApp: true },
     ],
   },

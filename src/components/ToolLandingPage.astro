@@ -1,0 +1,551 @@
+---
+import { getCollection } from 'astro:content';
+import SEOHead from './SEOHead.astro';
+import Header from './Header.astro';
+import Footer from './Footer.astro';
+import PersistLang from './PersistLang.astro';
+import ResponsiveImage from './ResponsiveImage.astro';
+import { toBcp47Lang } from '../i18n/locales';
+import { loadTranslations } from '../i18n/loadTranslations';
+import { contentRobots } from '../utils/contentQuality';
+import { buildAppUrl, type AppPageType } from '../utils/appUrl';
+import {
+  WAVE1_TOOL_SLUGS,
+  type Wave1ToolSlug,
+  getLocalizedToolMeta,
+  getWave1ToolContent,
+} from '../data/wave1Tools';
+
+interface Props {
+  lang: string;
+  slug: Wave1ToolSlug;
+}
+
+const { lang, slug } = Astro.props;
+const t = await loadTranslations(lang);
+const tool = getWave1ToolContent(slug, lang);
+
+const prefix = lang === 'en' ? '' : `/${lang}`;
+const homeHref = lang === 'en' ? '/' : `/${lang}/`;
+const toolHref = `${prefix}/tools/${slug}/`;
+const siteOrigin = 'https://seedance22.com';
+
+const pageType: AppPageType = `tool_${slug}`;
+const heroAppUrl = buildAppUrl(lang, { pageType, placement: 'hero' });
+const builderBaseUrl = buildAppUrl(lang, { pageType, placement: 'hero_prompt' });
+const promptCardBaseUrl = buildAppUrl(lang, { pageType, placement: 'prompt_card' });
+const bottomAppUrl = buildAppUrl(lang, { pageType, placement: 'bottom_cta' });
+
+function withPrompt(baseUrl: string, prompt: string): string {
+  try {
+    const u = new URL(baseUrl);
+    u.searchParams.set('prompt', prompt.slice(0, 600));
+    return u.toString();
+  } catch {
+    return baseUrl;
+  }
+}
+
+const initialBuilderUrl = tool.body.builder.modes[0]?.prompt
+  ? withPrompt(builderBaseUrl, tool.body.builder.modes[0].prompt)
+  : builderBaseUrl;
+
+const homeLabel = (t.nav?.home as string) || 'Home';
+const breadcrumbs = [
+  { name: homeLabel, url: `${siteOrigin}${homeHref}` },
+  { name: tool.meta.navLabel, url: `${siteOrigin}${toolHref}` },
+];
+
+// Cross-tool matrix: the other 3 Wave 1 feature landing pages in the same locale
+const otherTools = WAVE1_TOOL_SLUGS.filter((s) => s !== slug).map((otherSlug) => {
+  const otherMeta = getLocalizedToolMeta(otherSlug, lang);
+  return {
+    slug: otherSlug,
+    href: `${prefix}/tools/${otherSlug}/`,
+    navLabel: otherMeta.navLabel,
+    subtitle: otherMeta.subtitle,
+  };
+});
+
+// Related localized indexable Guides & Blogs
+const allGuides = await getCollection('guide');
+const allBlogs = await getCollection('blog');
+
+interface RelatedCard {
+  collection: 'guide' | 'blog';
+  href: string;
+  title: string;
+  description: string;
+}
+
+const relatedArticles: RelatedCard[] = [];
+const usedRelated = new Set<string>();
+
+for (const target of tool.body.relatedTargets) {
+  const pool = target.collection === 'guide' ? allGuides : allBlogs;
+  const found = pool.find((e) => {
+    const s = e.id.split('/').slice(1).join('/').replace(/\.mdx?$/, '');
+    return e.id.startsWith(`${lang}/`) && s === target.slug;
+  });
+  if (found && contentRobots(target.collection, found.id) === 'index, follow') {
+    relatedArticles.push({
+      collection: target.collection,
+      href: `${prefix}/${target.collection}/${target.slug}/`,
+      title: found.data.title,
+      description: found.data.description,
+    });
+    usedRelated.add(`${target.collection}/${target.slug}`);
+  }
+}
+
+if (relatedArticles.length < 3) {
+  for (const e of allGuides.filter((item) => item.id.startsWith(`${lang}/`))) {
+    if (relatedArticles.length >= 3) break;
+    const s = e.id.split('/').slice(1).join('/').replace(/\.mdx?$/, '');
+    if (usedRelated.has(`guide/${s}`)) continue;
+    if (contentRobots('guide', e.id) !== 'index, follow') continue;
+    relatedArticles.push({
+      collection: 'guide',
+      href: `${prefix}/guide/${s}/`,
+      title: e.data.title,
+      description: e.data.description,
+    });
+    usedRelated.add(`guide/${s}`);
+  }
+}
+
+const isRtl = ['ar', 'fa'].includes(lang);
+---
+
+<html lang={toBcp47Lang(lang)} dir={isRtl ? 'rtl' : 'ltr'} class="scroll-smooth" data-lang={lang}>
+  <head>
+    <SEOHead
+      title={tool.meta.seoTitle}
+      description={tool.meta.seoDescription}
+      lang={lang}
+      image={tool.body.heroVisualImage}
+      schemaType="faq"
+      faqs={tool.meta.faqs.map((item) => ({
+        question: item.q,
+        answer: item.a,
+      }))}
+      breadcrumbs={breadcrumbs}
+    />
+  </head>
+  <body class="bg-white text-gray-900 font-sans antialiased selection:bg-yellow-200 selection:text-black">
+    <PersistLang lang={lang} />
+    <Header lang={lang} t={t} />
+
+    <main>
+      <!-- Hero + Interactive Prompt Builder -->
+      <section class="relative pt-10 pb-20 sm:pt-14 sm:pb-24 overflow-hidden border-b border-gray-100">
+        <div class="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-amber-100/45 via-white to-white"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <!-- Breadcrumb -->
+          <nav aria-label="Breadcrumb" class="mb-6 flex items-center gap-2 text-sm text-gray-500">
+            <a href={homeHref} class="hover:text-gray-900 font-medium transition-colors">{homeLabel}</a>
+            <span aria-hidden="true" class="text-gray-300">/</span>
+            <span class="text-gray-900 font-semibold">{tool.meta.navLabel}</span>
+          </nav>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+            <!-- Left Copy & Primary CTA -->
+            <div class="lg:col-span-7">
+              <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-50 border border-amber-200 text-amber-800 text-xs sm:text-sm font-bold mb-5">
+                <span class="h-2 w-2 rounded-full bg-amber-500"></span>
+                <span>{tool.body.badge}</span>
+              </div>
+
+              <h1 class="text-3xl sm:text-5xl font-black tracking-tight text-gray-900 leading-[1.12] mb-5">
+                {tool.meta.h1}
+              </h1>
+
+              <p class="text-base sm:text-lg text-gray-600 leading-relaxed mb-6 max-w-2xl">
+                {tool.meta.subtitle}
+              </p>
+
+              <div class="flex flex-wrap gap-2 mb-7">
+                {tool.body.highlights.map((chip) => (
+                  <span class="inline-flex items-center rounded-full bg-gray-100 border border-gray-200 px-3 py-1 text-xs font-bold text-gray-700">
+                    ✓ {chip}
+                  </span>
+                ))}
+              </div>
+
+              <div class="flex flex-wrap items-center gap-3">
+                <a
+                  href={heroAppUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-cta-placement="hero"
+                  class="inline-flex items-center justify-center gap-2 rounded-full bg-black px-7 py-3.5 text-base font-black text-white hover:bg-amber-600 transition-colors shadow-lg shadow-gray-900/10"
+                >
+                  <span>{tool.meta.ctaLabel}</span>
+                  <span aria-hidden="true">→</span>
+                </a>
+                <a
+                  href="#prompts"
+                  class="inline-flex items-center justify-center rounded-full border border-gray-300 bg-white px-6 py-3.5 text-sm sm:text-base font-bold text-gray-800 hover:border-amber-400 hover:bg-amber-50 transition-colors"
+                >
+                  {tool.ui.promptsEyebrow}
+                </a>
+              </div>
+            </div>
+
+            <!-- Right Visual Preview Card -->
+            <div class="lg:col-span-5">
+              <div class="rounded-3xl overflow-hidden border border-gray-200 bg-gray-950 shadow-2xl shadow-gray-900/10">
+                <ResponsiveImage
+                  src={tool.body.heroVisualImage}
+                  alt={tool.body.heroVisualAlt}
+                  class="w-full aspect-[16/10] object-cover"
+                  loading="eager"
+                  fetchpriority="high"
+                  sizes="(max-width: 1024px) 100vw, 42vw"
+                />
+                <div class="px-5 py-3.5 bg-gray-900 text-gray-200 flex items-center justify-between text-xs font-semibold">
+                  <span>Seedance 2.5 Studio · 1080p · 4–30s</span>
+                  <span class="text-emerald-400 font-bold">● Live Online</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive Prompt / Parameter Builder -->
+          <div class="mt-12 rounded-3xl border border-gray-200 bg-white shadow-xl shadow-gray-900/5 p-5 sm:p-7">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+              <label for="tool-prompt-input" class="text-xs font-extrabold uppercase tracking-wider text-amber-700">
+                {tool.ui.builderLabel}
+              </label>
+              <span class="inline-flex items-center gap-1.5 rounded-full bg-gray-900 px-3 py-1 text-[11px] font-bold text-white">
+                <span class="h-1.5 w-1.5 rounded-full bg-emerald-400"></span>
+                Seedance 2.5 · {tool.meta.navLabel}
+              </span>
+            </div>
+
+            <div class="flex flex-wrap gap-2 mb-3">
+              {tool.body.builder.modes.map((mode, idx) => (
+                <button
+                  type="button"
+                  data-tool-preset={mode.prompt}
+                  class:list={[
+                    'tool-preset-btn inline-flex items-center gap-1.5 rounded-full border px-3.5 py-1.5 text-xs font-bold transition-colors',
+                    idx === 0
+                      ? 'border-amber-500 bg-amber-50 text-amber-900'
+                      : 'border-gray-200 bg-gray-50 text-gray-700 hover:border-amber-400 hover:bg-amber-50',
+                  ]}
+                >
+                  <span>{mode.label}</span>
+                  <span class="rounded bg-white/80 px-1.5 py-0.5 text-[10px] font-semibold text-gray-500">{mode.tag}</span>
+                </button>
+              ))}
+            </div>
+
+            <textarea
+              id="tool-prompt-input"
+              rows="3"
+              placeholder={tool.body.builder.placeholder}
+              class="w-full resize-y rounded-2xl border border-gray-200 bg-gray-50/70 px-4 py-3 text-sm sm:text-base text-gray-900 placeholder:text-gray-400 focus:border-amber-500 focus:bg-white focus:outline-none focus:ring-2 focus:ring-amber-200 transition-all"
+            >{tool.body.builder.modes[0]?.prompt ?? ''}</textarea>
+
+            <div class="mt-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <p class="text-xs text-gray-500 leading-relaxed">{tool.body.builder.helperText}</p>
+              <a
+                id="tool-prompt-launch"
+                href={initialBuilderUrl}
+                data-base-url={builderBaseUrl}
+                data-cta-placement="hero_prompt"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex shrink-0 items-center justify-center gap-2 rounded-full bg-black px-6 py-3 text-sm font-black text-white hover:bg-amber-600 transition-colors shadow-md"
+              >
+                <span>{tool.ui.builderBtn}</span>
+                <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Semantic HTML Specs Table -->
+      <section id="specs" class="py-16 sm:py-20 bg-gray-50/70 border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="max-w-3xl mb-8">
+            <p class="text-xs font-extrabold uppercase tracking-wider text-amber-700 mb-2">{tool.ui.specsEyebrow}</p>
+            <h2 class="text-2xl sm:text-4xl font-black tracking-tight text-gray-900 mb-3">{tool.body.specs.title}</h2>
+            <p class="text-base text-gray-600">{tool.body.specs.subtitle}</p>
+          </div>
+
+          <div class="overflow-x-auto rounded-2xl border border-gray-200 bg-white shadow-sm">
+            <table class="min-w-full divide-y divide-gray-200 text-left text-sm">
+              <thead class="bg-gray-900 text-white">
+                <tr>
+                  {tool.body.specs.headers.map((head, idx) => (
+                    <th scope="col" class:list={['px-5 py-4 font-bold', idx === 1 ? 'text-amber-300' : 'text-white']}>
+                      {head}
+                    </th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-gray-100">
+                {tool.body.specs.rows.map((row) => (
+                  <tr class="hover:bg-amber-50/30 transition-colors">
+                    <th scope="row" class="px-5 py-4 font-bold text-gray-900 whitespace-nowrap">{row.feature}</th>
+                    <td class="px-5 py-4 font-semibold text-gray-900 bg-amber-50/40">{row.pro25}</td>
+                    <td class="px-5 py-4 text-gray-700">{row.flash25}</td>
+                    <td class="px-5 py-4 text-gray-500">{row.v20}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3-Step Workflow -->
+      <section id="workflow" class="py-16 sm:py-20 bg-white border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="max-w-3xl mb-10">
+            <p class="text-xs font-extrabold uppercase tracking-wider text-amber-700 mb-2">{tool.ui.stepsEyebrow}</p>
+            <h2 class="text-2xl sm:text-4xl font-black tracking-tight text-gray-900 mb-3">{tool.body.steps.title}</h2>
+            <p class="text-base text-gray-600">{tool.body.steps.subtitle}</p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            {tool.body.steps.items.map((step, idx) => (
+              <div class="rounded-2xl border border-gray-200 bg-white p-6 shadow-sm hover:border-amber-300 hover:shadow-md transition-all">
+                <div class="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-amber-500 text-white font-black text-lg mb-4">
+                  {idx + 1}
+                </div>
+                <h3 class="text-lg font-extrabold text-gray-900 mb-2.5">{step.title}</h3>
+                <p class="text-sm text-gray-600 leading-relaxed">{step.desc}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <!-- Copyable Prompt Templates -->
+      <section id="prompts" class="py-16 sm:py-20 bg-gray-50/70 border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="max-w-3xl mb-10">
+            <p class="text-xs font-extrabold uppercase tracking-wider text-amber-700 mb-2">{tool.ui.promptsEyebrow}</p>
+            <h2 class="text-2xl sm:text-4xl font-black tracking-tight text-gray-900 mb-3">{tool.body.prompts.title}</h2>
+            <p class="text-base text-gray-600">{tool.body.prompts.subtitle}</p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            {tool.body.prompts.items.map((item) => (
+              <article class="flex flex-col justify-between rounded-2xl border border-gray-200 bg-white p-6 shadow-sm">
+                <div>
+                  <span class="inline-block rounded-full bg-amber-50 border border-amber-200 px-3 py-1 text-xs font-bold text-amber-800 mb-3">
+                    {item.category}
+                  </span>
+                  <h3 class="text-lg font-extrabold text-gray-900 mb-3">{item.title}</h3>
+                  <p class="rounded-xl bg-gray-50 border border-gray-200/80 p-4 text-sm text-gray-700 leading-relaxed font-mono">
+                    {item.prompt}
+                  </p>
+                </div>
+
+                <div class="mt-5 flex flex-wrap items-center gap-3">
+                  <button
+                    type="button"
+                    data-copy-text={item.prompt}
+                    data-label-default={tool.ui.copyLabel}
+                    data-label-copied={tool.ui.copiedLabel}
+                    class="tool-copy-btn inline-flex items-center justify-center rounded-full border border-gray-300 bg-white px-4 py-2 text-xs font-bold text-gray-800 hover:border-amber-400 hover:bg-amber-50 transition-colors"
+                  >
+                    {tool.ui.copyLabel}
+                  </button>
+                  <a
+                    href={withPrompt(promptCardBaseUrl, item.prompt)}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    data-cta-placement="prompt_card"
+                    class="inline-flex items-center justify-center gap-1.5 rounded-full bg-black px-4 py-2 text-xs font-bold text-white hover:bg-amber-600 transition-colors"
+                  >
+                    <span>{tool.ui.tryLabel}</span>
+                    <span aria-hidden="true">→</span>
+                  </a>
+                </div>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <!-- Pitfall Fixes -->
+      <section id="pitfalls" class="py-16 sm:py-20 bg-white border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="max-w-3xl mb-10">
+            <p class="text-xs font-extrabold uppercase tracking-wider text-amber-700 mb-2">{tool.ui.pitfallsEyebrow}</p>
+            <h2 class="text-2xl sm:text-4xl font-black tracking-tight text-gray-900 mb-3">{tool.body.pitfalls.title}</h2>
+            <p class="text-base text-gray-600">{tool.body.pitfalls.subtitle}</p>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            {tool.body.pitfalls.items.map((item) => (
+              <div class="rounded-2xl border border-gray-200 bg-gray-50/50 p-6 flex flex-col gap-3">
+                <h3 class="text-base font-extrabold text-gray-900 leading-snug">
+                  <span class="text-rose-600 mr-1.5">⚠</span>{item.problem}
+                </h3>
+                <p class="text-sm text-gray-600 leading-relaxed">{item.cause}</p>
+                <div class="mt-auto pt-3 border-t border-gray-200/80 text-sm font-semibold text-emerald-800 leading-relaxed">
+                  ✓ {item.fix}
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ Accordion (synced 1:1 with FAQPage JSON-LD) -->
+      <section id="faq" class="py-16 sm:py-20 bg-gray-50/70 border-b border-gray-100">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="text-center mb-10">
+            <p class="text-xs font-extrabold uppercase tracking-wider text-amber-700 mb-2">{tool.ui.faqEyebrow}</p>
+            <h2 class="text-2xl sm:text-4xl font-black tracking-tight text-gray-900">
+              {tool.meta.navLabel} — {tool.ui.faqEyebrow}
+            </h2>
+          </div>
+
+          <div class="space-y-3">
+            {tool.meta.faqs.map((faq, idx) => (
+              <details
+                open={idx === 0}
+                class="group rounded-2xl border border-gray-200 bg-white p-5 open:border-amber-300 open:shadow-sm transition-all"
+              >
+                <summary class="flex cursor-pointer items-center justify-between gap-4 font-bold text-gray-900 list-none">
+                  <span>{faq.q}</span>
+                  <span class="shrink-0 text-amber-600 text-xl font-black group-open:rotate-45 transition-transform">+</span>
+                </summary>
+                <p class="mt-3 text-sm sm:text-base text-gray-600 leading-relaxed">{faq.a}</p>
+              </details>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <!-- Cross-Tool Matrix & Related Guides -->
+      <section class="py-16 sm:py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
+          <!-- Other 3 Wave 1 Tools -->
+          <div>
+            <h2 class="text-2xl sm:text-3xl font-black tracking-tight text-gray-900 mb-6">{tool.ui.otherToolsTitle}</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+              {otherTools.map((other) => (
+                <a
+                  href={other.href}
+                  class="group rounded-2xl border border-gray-200 bg-gray-50/60 p-6 hover:border-amber-400 hover:bg-amber-50/40 transition-all"
+                >
+                  <div class="flex items-center justify-between mb-2">
+                    <h3 class="text-lg font-extrabold text-gray-900 group-hover:text-amber-700 transition-colors">
+                      {other.navLabel}
+                    </h3>
+                    <span class="text-gray-400 group-hover:text-amber-600 group-hover:translate-x-0.5 transition-all">→</span>
+                  </div>
+                  <p class="text-sm text-gray-600 line-clamp-2 leading-relaxed">{other.subtitle}</p>
+                </a>
+              ))}
+            </div>
+          </div>
+
+          <!-- Related Indexable Guides & Blogs -->
+          {relatedArticles.length > 0 && (
+            <div>
+              <h2 class="text-2xl sm:text-3xl font-black tracking-tight text-gray-900 mb-6">{tool.ui.relatedGuidesTitle}</h2>
+              <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                {relatedArticles.map((art) => (
+                  <a
+                    href={art.href}
+                    class="group rounded-2xl border border-gray-200 bg-white p-6 shadow-sm hover:border-amber-400 hover:shadow-md transition-all flex flex-col justify-between"
+                  >
+                    <div>
+                      <span class="inline-block rounded-full bg-gray-100 px-2.5 py-0.5 text-[11px] font-bold uppercase tracking-wider text-gray-600 mb-3">
+                        {art.collection}
+                      </span>
+                      <h3 class="text-base font-extrabold text-gray-900 group-hover:text-amber-700 transition-colors mb-2 leading-snug">
+                        {art.title}
+                      </h3>
+                      <p class="text-sm text-gray-600 line-clamp-2 leading-relaxed">{art.description}</p>
+                    </div>
+                  </a>
+                ))}
+              </div>
+            </div>
+          )}
+
+          <!-- Bottom Conversion Banner -->
+          <div class="rounded-3xl bg-gray-900 px-6 py-10 sm:px-12 sm:py-12 text-center text-white shadow-xl">
+            <h2 class="text-2xl sm:text-4xl font-black tracking-tight mb-3">{tool.meta.h1}</h2>
+            <p class="text-sm sm:text-base text-gray-300 max-w-2xl mx-auto mb-7">{tool.meta.subtitle}</p>
+            <a
+              href={bottomAppUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              data-cta-placement="bottom_cta"
+              class="inline-flex items-center justify-center gap-2 rounded-full bg-amber-400 px-8 py-3.5 text-base font-black text-gray-950 hover:bg-amber-300 transition-colors shadow-lg"
+            >
+              <span>{tool.meta.ctaLabel}</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <Footer lang={lang} t={t} />
+
+    <script is:inline>
+      (function () {
+        var input = document.getElementById('tool-prompt-input');
+        var launch = document.getElementById('tool-prompt-launch');
+        if (input && launch) {
+          function syncToolHref() {
+            var base = launch.getAttribute('data-base-url') || launch.href;
+            try {
+              var u = new URL(base);
+              var val = (input.value || '').trim();
+              if (val) u.searchParams.set('prompt', val.slice(0, 600));
+              else u.searchParams.delete('prompt');
+              launch.href = u.toString();
+            } catch (e) {}
+          }
+          input.addEventListener('input', syncToolHref);
+          var presetBtns = document.querySelectorAll('.tool-preset-btn');
+          presetBtns.forEach(function (btn) {
+            btn.addEventListener('click', function () {
+              var text = btn.getAttribute('data-tool-preset') || '';
+              input.value = text;
+              syncToolHref();
+              presetBtns.forEach(function (b) {
+                b.classList.remove('border-amber-500', 'bg-amber-50', 'text-amber-900');
+                b.classList.add('border-gray-200', 'bg-gray-50', 'text-gray-700');
+              });
+              btn.classList.remove('border-gray-200', 'bg-gray-50', 'text-gray-700');
+              btn.classList.add('border-amber-500', 'bg-amber-50', 'text-amber-900');
+              input.focus();
+            });
+          });
+        }
+
+        document.querySelectorAll('.tool-copy-btn').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            var text = btn.getAttribute('data-copy-text') || '';
+            var defaultLabel = btn.getAttribute('data-label-default') || 'Copy';
+            var copiedLabel = btn.getAttribute('data-label-copied') || 'Copied';
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+              navigator.clipboard.writeText(text).then(function () {
+                btn.textContent = '✓ ' + copiedLabel;
+                setTimeout(function () {
+                  btn.textContent = defaultLabel;
+                }, 1800);
+              }).catch(function () {});
+            }
+          });
+        });
+      })();
+    </script>
+  </body>
+</html>

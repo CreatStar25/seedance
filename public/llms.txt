@@ -14,6 +14,13 @@ Available languages (24): English, Simplified Chinese, Traditional Chinese, Span
 - Simplified Chinese Hub: https://seedance22.com/zh-cn/
 - Sitemap: https://seedance22.com/sitemap-index.xml
 
+## Feature landing pages (Seedance 2.5 Tools)
+
+- Seedance 2.5 Image to Video & 30-Image @Image Reference: https://seedance22.com/tools/image-to-video/
+- Seedance 2.5 AI Video Editor (In-Place Edit & 30s Extend): https://seedance22.com/tools/video-editor/
+- Seedance 2.5 Native AI Voice, 10+ Language Lip-Sync & @Audio Lock: https://seedance22.com/tools/ai-voice-lip-sync/
+- Seedance 2.5 Free Online Web Studio & Pro/Flash/Lite Credit Guide: https://seedance22.com/tools/free-online/
+
 ## Core evergreen guides
 
 - Seedance 2.5 vs 2.0, Pricing, Models & Kling/Veo Comparison: https://seedance22.com/blog/seedance-2-5-vs-2-0-pricing-comparison-guide/
