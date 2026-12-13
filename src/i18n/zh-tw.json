@@ -86,9 +86,9 @@
   },
   "footer": {
     "brand": {
-      "title": "Seedance 2.0",
-      "intro": "Seedance 2.0 是最先進的AI視頻生成模型，支持文本、圖像、音頻和視頻輸入，創造電影級內容。",
-      "email": "starwk@gmx.com"
+      "title": "Seedance 2.5",
+      "intro": "Seedance 2.5（即夢 Seedance 2.5 / 2.0）多模態 AI 影片生成與實戰教學站，涵蓋文生影片、圖生影片（30 張 @Image 參考）、原生音訊對口型、局部編輯（Edit）與 30 秒無縫續寫（Extend）。瀏覽器線上免安裝體驗 2.5 Pro / Flash / Lite 模型，免費取用提示詞範本與創作手冊。",
+      "email": "seedance@limaxai.com"
     },
     "company": {
       "title": "公司資訊",

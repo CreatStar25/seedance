@@ -6,6 +6,10 @@ import {
   getLocalizedToolMeta,
   getToolUiLabels,
 } from './wave1ToolsMeta';
+import { WAVE1_TOOLS_CORE_EUR } from './wave1ToolsCoreEur';
+import { WAVE1_TOOLS_CORE_ASIA_RU } from './wave1ToolsCoreAsiaRu';
+import { WAVE1_TOOLS_LONGTAIL_RTL_INDIC } from './wave1ToolsLongtailRtlIndic';
+import { WAVE1_TOOLS_LONGTAIL_EU } from './wave1ToolsLongtailEu';
 
 export { WAVE1_TOOL_SLUGS, type Wave1ToolSlug, getLocalizedToolMeta, getToolUiLabels };
 
@@ -1244,9 +1248,21 @@ const TOOL_BODY_PACKS: Record<Wave1ToolSlug, Record<'en' | 'zh-cn' | 'zh-tw', To
 export function getWave1ToolContent(slug: Wave1ToolSlug, lang: string): Wave1ToolContent {
   const meta = getLocalizedToolMeta(slug, lang);
   const ui = getToolUiLabels(lang);
-  const bodyLang: 'en' | 'zh-cn' | 'zh-tw' =
-    lang === 'zh-cn' ? 'zh-cn' : lang === 'zh-tw' ? 'zh-tw' : 'en';
-  const body = TOOL_BODY_PACKS[slug][bodyLang];
+  let body: ToolBodyPack;
+
+  if (lang === 'zh-cn' || lang === 'zh-tw' || lang === 'en') {
+    body = TOOL_BODY_PACKS[slug][lang];
+  } else if (lang in WAVE1_TOOLS_CORE_EUR[slug]) {
+    body = WAVE1_TOOLS_CORE_EUR[slug][lang as keyof (typeof WAVE1_TOOLS_CORE_EUR)[Wave1ToolSlug]];
+  } else if (lang in WAVE1_TOOLS_CORE_ASIA_RU[slug]) {
+    body = WAVE1_TOOLS_CORE_ASIA_RU[slug][lang as keyof (typeof WAVE1_TOOLS_CORE_ASIA_RU)[Wave1ToolSlug]];
+  } else if (lang in WAVE1_TOOLS_LONGTAIL_RTL_INDIC[slug]) {
+    body = WAVE1_TOOLS_LONGTAIL_RTL_INDIC[slug][lang as keyof (typeof WAVE1_TOOLS_LONGTAIL_RTL_INDIC)[Wave1ToolSlug]];
+  } else if (lang in WAVE1_TOOLS_LONGTAIL_EU[slug]) {
+    body = WAVE1_TOOLS_LONGTAIL_EU[slug][lang as keyof (typeof WAVE1_TOOLS_LONGTAIL_EU)[Wave1ToolSlug]];
+  } else {
+    body = TOOL_BODY_PACKS[slug].en;
+  }
 
   return {
     slug,

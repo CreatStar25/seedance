@@ -263,6 +263,12 @@ function generateStructuredData(type: 'website' | 'organization' | 'product' | '
         "@id": organizationId,
         "name": "Seedance AI",
         "url": siteBaseNormalized,
+        "email": "seedance@limaxai.com",
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "email": "seedance@limaxai.com",
+          "contactType": "customer support"
+        },
         "logo": {
           "@type": "ImageObject",
           "@id": `${organizationId}/logo`,

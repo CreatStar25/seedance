@@ -282,9 +282,9 @@
   },
   "footer": {
     "brand": {
-      "title": "Seedance 2.0",
-      "intro": "통합 멀티모달 AI 동영상 생성 플랫폼. 창작자에게 감독 수준의 제어력과 영화 품질을 제공합니다.",
-      "email": "starwk@gmx.com"
+      "title": "Seedance 2.5",
+      "intro": "Seedance 2.5 및 Seedance 2.0 멀티모달 AI 비디오 생성 허브 및 실전 가이드. 텍스트 투 비디오, 최대 30장 @Image 참조 이미지 투 비디오, 10개 이상 언어 네이티브 오디오 립싱크, 부분 편집(Edit) 및 30초 1080p 연장(Extend)을 2.5 Pro / Flash / Lite로 브라우저에서 바로 체험하세요.",
+      "email": "seedance@limaxai.com"
     },
     "company": {
       "title": "회사",

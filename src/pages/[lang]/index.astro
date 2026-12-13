@@ -43,6 +43,15 @@ const heroAppUrl = buildAppUrl(lang, { pageType: 'home', placement: 'hero' });
 const t2vAppUrl = buildAppUrl(lang, { pageType: 'home', placement: 'text_to_video' });
 const i2vAppUrl = buildAppUrl(lang, { pageType: 'home', placement: 'image_to_video' });
 const toolsAppUrl = buildAppUrl(lang, { pageType: 'home', placement: 'ai_tools' });
+
+const featureCardStyles = [
+  { gradient: 'from-purple-500 to-indigo-600', tagBg: 'bg-purple-50', tagText: 'text-purple-700' },
+  { gradient: 'from-cyan-500 to-blue-600', tagBg: 'bg-cyan-50', tagText: 'text-cyan-700' },
+  { gradient: 'from-orange-500 to-amber-600', tagBg: 'bg-orange-50', tagText: 'text-orange-700' },
+  { gradient: 'from-pink-500 to-rose-600', tagBg: 'bg-pink-50', tagText: 'text-pink-700' },
+  { gradient: 'from-emerald-500 to-teal-600', tagBg: 'bg-emerald-50', tagText: 'text-emerald-700' },
+  { gradient: 'from-blue-500 to-indigo-600', tagBg: 'bg-blue-50', tagText: 'text-blue-700' },
+];
 ---
 
 <html lang={toBcp47Lang(lang)} dir={['ar','fa'].includes(lang) ? 'rtl' : 'ltr'} class="scroll-smooth" data-lang={lang}>
@@ -308,7 +317,7 @@ const toolsAppUrl = buildAppUrl(lang, { pageType: 'home', placement: 'ai_tools' 
           <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {t.features.list.map((feature: any, i: number) => (
               <div class="group relative p-8 rounded-3xl bg-gray-50 border border-gray-100 hover:border-transparent hover:shadow-2xl hover:shadow-gray-200/50 transition-all duration-500 hover:-translate-y-2">
-                <div class={`w-16 h-16 rounded-2xl bg-gradient-to-br ${feature.iconColor} flex items-center justify-center text-white mb-6 group-hover:scale-110 group-hover:rotate-3 transition-transform duration-500 shadow-lg group-hover:shadow-xl`}>
+                <div class={`w-16 h-16 rounded-2xl bg-gradient-to-br ${featureCardStyles[i % featureCardStyles.length].gradient} flex items-center justify-center text-white mb-6 group-hover:scale-110 group-hover:rotate-3 transition-transform duration-500 shadow-lg group-hover:shadow-xl`}>
                   {i === 0 && <svg class="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25" /></svg>}
                   {i === 1 && <svg class="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M9.813 15.904L9 18.75l-.813-2.846a4.5 4.5 0 00-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 003.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 003.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 00-3.09 3.09zM18.259 8.715L18 9.75l-.259-1.035a3.375 3.375 0 00-2.455-2.456L14.25 6l1.036-.259a3.375 3.375 0 002.455-2.456L18 2.25l.259 1.035a3.375 3.375 0 002.455 2.456L21.75 6l-1.036.259a3.375 3.375 0 00-2.455 2.456z" /></svg>}
                   {i === 2 && <svg class="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M18 18.72a9.094 9.094 0 003.741-.479 3 3 0 00-4.682-2.72m.94 3.198l.001.031c0 .225-.012.447-.037.666A11.944 11.944 0 0112 21c-2.17 0-4.207-.576-5.963-1.584A6.062 6.062 0 016 18.719m12 0a5.971 5.971 0 00-.941-3.197m0 0A5.995 5.995 0 0012 12.75a5.995 5.995 0 00-5.058 2.772m0 0a3 3 0 00-4.681 2.72 8.986 8.986 0 003.74.477m.94-3.197a5.971 5.971 0 00-.94 3.197M15 6.75a3 3 0 11-6 0 3 3 0 016 0zm6 3a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0zm-13.5 0a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0z" /></svg>}

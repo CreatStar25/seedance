@@ -14,7 +14,10 @@ export function updateHomeVersion<T>(translations: T): T {
 
   if (translations && typeof translations === 'object') {
     return Object.fromEntries(
-      Object.entries(translations).map(([key, value]) => [key, updateHomeVersion(value)])
+      Object.entries(translations).map(([key, value]) => [
+        key,
+        key === 'footer' ? value : updateHomeVersion(value),
+      ])
     ) as T;
   }
 

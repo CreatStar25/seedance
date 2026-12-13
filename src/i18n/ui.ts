@@ -104,7 +104,7 @@ export const ui: Record<Locale, UILocale> = {
   en: {
     navbar: { home: "Home", blog: "Blog", text_to_video: "Text to Video", image_to_video: "Image to Video", ai_tools: "AI Tools", cta: "Try Seedance Free" },
     footer: {
-      brand: { title: "Seedance 2.0", intro: "The unified multimodal AI video generation platform. Empowering creators with director-level control and cinematic quality.", email: "starwk@gmx.com" },
+      brand: { title: "Seedance 2.5", intro: "Seedance 2.5 & Seedance 2.0 multimodal AI video generator hub and creator documentation. Explore Text-to-Video, Image-to-Video with up to 30 @Image references, native 10+ language audio lip-sync, in-place video Edit, and seamless 30-second 1080p Extend across Seedance 2.5 Pro, Flash, and Lite — right in your browser with copy-ready prompt guides.", email: "seedance@limaxai.com" },
       ai_tools: { title: "AI Tools", links: EN_FOOTER_LINKS.ai_tools },
       ai_video: { title: "AI Video", links: EN_FOOTER_LINKS.ai_video },
       ai_image: { title: "AI Image", links: EN_FOOTER_LINKS.ai_image },
@@ -119,7 +119,7 @@ export const ui: Record<Locale, UILocale> = {
   "zh-cn": {
     navbar: { home: "首页", blog: "博客", text_to_video: "文生视频", image_to_video: "图生视频", ai_tools: "AI工具箱", cta: "免费试用" },
     footer: {
-      brand: { title: "Seedance 2.0", intro: "统一多模态 AI 视频生成平台。为创作者提供导演级控制与电影级画质。", email: "starwk@gmx.com" },
+      brand: { title: "Seedance 2.5", intro: "Seedance 2.5（即梦 Seedance 2.5 / 2.0）多模态 AI 视频生成与创作指南站，覆盖文生视频、图生视频（30 张 @Image 参考）、原生音频与多语种对口型、视频局部编辑（Edit）与 30 秒无缝续写（Extend）。浏览器在线免安装体验 2.5 Pro / Flash / Lite 全系列模型，获取高成功率提示词模板与商业短片实战教程。", email: "seedance@limaxai.com" },
       ai_tools: { title: "AI 工具", links: EN_FOOTER_LINKS.ai_tools },
       ai_video: { title: "AI 视频", links: EN_FOOTER_LINKS.ai_video },
       ai_image: { title: "AI 图像", links: EN_FOOTER_LINKS.ai_image },
@@ -134,7 +134,7 @@ export const ui: Record<Locale, UILocale> = {
   "zh-tw": {
     navbar: { home: "首頁", blog: "博客", text_to_video: "文生視頻", image_to_video: "圖生視頻", ai_tools: "AI工具箱", cta: "免費試用" },
     footer: {
-      brand: { title: "Seedance 2.0", intro: "統一多模態 AI 視頻生成平台。為創作者提供導演級控制與電影級畫質。", email: "starwk@gmx.com" },
+      brand: { title: "Seedance 2.5", intro: "Seedance 2.5（即夢 Seedance 2.5 / 2.0）多模態 AI 影片生成與實戰教學站，涵蓋文生影片、圖生影片（30 張 @Image 參考）、原生音訊對口型、局部編輯（Edit）與 30 秒無縫續寫（Extend）。瀏覽器線上免安裝體驗 2.5 Pro / Flash / Lite 模型，免費取用提示詞範本與創作手冊。", email: "seedance@limaxai.com" },
       ai_tools: { title: "AI 工具", links: EN_FOOTER_LINKS.ai_tools },
       ai_video: { title: "AI 視頻", links: EN_FOOTER_LINKS.ai_video },
       ai_image: { title: "AI 圖像", links: EN_FOOTER_LINKS.ai_image },
@@ -149,7 +149,7 @@ export const ui: Record<Locale, UILocale> = {
   es: {
     navbar: { home: "Inicio", blog: "Blog", text_to_video: "Texto a Video", image_to_video: "Imagen a Video", ai_tools: "Herramientas AI", cta: "Prueba Gratis" },
     footer: {
-      brand: { title: "Seedance 2.0", intro: "The unified multimodal AI video generation platform. Empowering creators with director-level control and cinematic quality.", email: "starwk@gmx.com" },
+      brand: { title: "Seedance 2.5", intro: "Seedance 2.5 & Seedance 2.0 multimodal AI video generator hub and creator documentation. Explore Text-to-Video, Image-to-Video with up to 30 @Image references, native 10+ language audio lip-sync, in-place video Edit, and seamless 30-second 1080p Extend across Seedance 2.5 Pro, Flash, and Lite — right in your browser with copy-ready prompt guides.", email: "seedance@limaxai.com" },
       ai_tools: { title: "Herramientas AI", links: EN_FOOTER_LINKS.ai_tools },
       ai_video: { title: "AI Video", links: EN_FOOTER_LINKS.ai_video },
       ai_image: { title: "AI Image", links: EN_FOOTER_LINKS.ai_image },
@@ -164,7 +164,7 @@ export const ui: Record<Locale, UILocale> = {
   ar: {
     navbar: { home: "الرئيسية", blog: "المدونة", text_to_video: "نص إلى فيديو", image_to_video: "صورة إلى فيديو", ai_tools: "أدوات الذكاء الاصطناعي", cta: "جرب مجاناً" },
     footer: {
-      brand: { title: "Seedance 2.0", intro: "The unified multimodal AI video generation platform. Empowering creators with director-level control and cinematic quality.", email: "starwk@gmx.com" },
+      brand: { title: "Seedance 2.5", intro: "Seedance 2.5 & Seedance 2.0 multimodal AI video generator hub and creator documentation. Explore Text-to-Video, Image-to-Video with up to 30 @Image references, native 10+ language audio lip-sync, in-place video Edit, and seamless 30-second 1080p Extend across Seedance 2.5 Pro, Flash, and Lite — right in your browser with copy-ready prompt guides.", email: "seedance@limaxai.com" },
       ai_tools: { title: "أدوات الذكاء الاصطناعي", links: EN_FOOTER_LINKS.ai_tools },
       ai_video: { title: "فيديو AI", links: EN_FOOTER_LINKS.ai_video },
       ai_image: { title: "صورة AI", links: EN_FOOTER_LINKS.ai_image },
@@ -179,7 +179,7 @@ export const ui: Record<Locale, UILocale> = {
   pt: {
     navbar: { home: "Início", blog: "Blog", text_to_video: "Texto para Vídeo", image_to_video: "Imagem para Vídeo", ai_tools: "Ferramentas AI", cta: "Teste Grátis" },
     footer: {
-      brand: { title: "Seedance 2.0", intro: "The unified multimodal AI video generation platform. Empowering creators with director-level control and cinematic quality.", email: "starwk@gmx.com" },
+      brand: { title: "Seedance 2.5", intro: "Seedance 2.5 & Seedance 2.0 multimodal AI video generator hub and creator documentation. Explore Text-to-Video, Image-to-Video with up to 30 @Image references, native 10+ language audio lip-sync, in-place video Edit, and seamless 30-second 1080p Extend across Seedance 2.5 Pro, Flash, and Lite — right in your browser with copy-ready prompt guides.", email: "seedance@limaxai.com" },
       ai_tools: { title: "Ferramentas AI", links: EN_FOOTER_LINKS.ai_tools },
       ai_video: { title: "AI Video", links: EN_FOOTER_LINKS.ai_video },
       ai_image: { title: "AI Image", links: EN_FOOTER_LINKS.ai_image },
@@ -194,7 +194,7 @@ export const ui: Record<Locale, UILocale> = {
   id: {
     navbar: { home: "Beranda", blog: "Blog", text_to_video: "Teks ke Video", image_to_video: "Gambar ke Video", ai_tools: "Alat AI", cta: "Coba Gratis" },
     footer: {
-      brand: { title: "Seedance 2.0", intro: "The unified multimodal AI video generation platform. Empowering creators with director-level control and cinematic quality.", email: "starwk@gmx.com" },
+      brand: { title: "Seedance 2.5", intro: "Seedance 2.5 & Seedance 2.0 multimodal AI video generator hub and creator documentation. Explore Text-to-Video, Image-to-Video with up to 30 @Image references, native 10+ language audio lip-sync, in-place video Edit, and seamless 30-second 1080p Extend across Seedance 2.5 Pro, Flash, and Lite — right in your browser with copy-ready prompt guides.", email: "seedance@limaxai.com" },
       ai_tools: { title: "Alat AI", links: EN_FOOTER_LINKS.ai_tools },
       ai_video: { title: "AI Video", links: EN_FOOTER_LINKS.ai_video },
       ai_image: { title: "AI Image", links: EN_FOOTER_LINKS.ai_image },
@@ -209,7 +209,7 @@ export const ui: Record<Locale, UILocale> = {
   ms: {
     navbar: { home: "Laman Utama", blog: "Blog", text_to_video: "Teks ke Video", image_to_video: "Imej ke Video", ai_tools: "Alat AI", cta: "Cuba Percuma" },
     footer: {
-      brand: { title: "Seedance 2.0", intro: "The unified multimodal AI video generation platform. Empowering creators with director-level control and cinematic quality.", email: "starwk@gmx.com" },
+      brand: { title: "Seedance 2.5", intro: "Seedance 2.5 & Seedance 2.0 multimodal AI video generator hub and creator documentation. Explore Text-to-Video, Image-to-Video with up to 30 @Image references, native 10+ language audio lip-sync, in-place video Edit, and seamless 30-second 1080p Extend across Seedance 2.5 Pro, Flash, and Lite — right in your browser with copy-ready prompt guides.", email: "seedance@limaxai.com" },
       ai_tools: { title: "Alat AI", links: EN_FOOTER_LINKS.ai_tools },
       ai_video: { title: "AI Video", links: EN_FOOTER_LINKS.ai_video },
       ai_image: { title: "AI Image", links: EN_FOOTER_LINKS.ai_image },
@@ -224,7 +224,7 @@ export const ui: Record<Locale, UILocale> = {
   fr: {
     navbar: { home: "Accueil", blog: "Blog", text_to_video: "Texte en Vidéo", image_to_video: "Image en Vidéo", ai_tools: "Outils IA", cta: "Essai Gratuit" },
     footer: {
-      brand: { title: "Seedance 2.0", intro: "The unified multimodal AI video generation platform. Empowering creators with director-level control and cinematic quality.", email: "starwk@gmx.com" },
+      brand: { title: "Seedance 2.5", intro: "Seedance 2.5 & Seedance 2.0 multimodal AI video generator hub and creator documentation. Explore Text-to-Video, Image-to-Video with up to 30 @Image references, native 10+ language audio lip-sync, in-place video Edit, and seamless 30-second 1080p Extend across Seedance 2.5 Pro, Flash, and Lite — right in your browser with copy-ready prompt guides.", email: "seedance@limaxai.com" },
       ai_tools: { title: "Outils IA", links: EN_FOOTER_LINKS.ai_tools },
       ai_video: { title: "AI Video", links: EN_FOOTER_LINKS.ai_video },
       ai_image: { title: "AI Image", links: EN_FOOTER_LINKS.ai_image },
@@ -239,7 +239,7 @@ export const ui: Record<Locale, UILocale> = {
   ru: {
     navbar: { home: "Главная", blog: "Блог", text_to_video: "Текст в Видео", image_to_video: "Изображение в Видео", ai_tools: "ИИ Инструменты", cta: "Попробовать бесплатно" },
     footer: {
-      brand: { title: "Seedance 2.0", intro: "The unified multimodal AI video generation platform. Empowering creators with director-level control and cinematic quality.", email: "starwk@gmx.com" },
+      brand: { title: "Seedance 2.5", intro: "Seedance 2.5 & Seedance 2.0 multimodal AI video generator hub and creator documentation. Explore Text-to-Video, Image-to-Video with up to 30 @Image references, native 10+ language audio lip-sync, in-place video Edit, and seamless 30-second 1080p Extend across Seedance 2.5 Pro, Flash, and Lite — right in your browser with copy-ready prompt guides.", email: "seedance@limaxai.com" },
       ai_tools: { title: "ИИ Инструменты", links: EN_FOOTER_LINKS.ai_tools },
       ai_video: { title: "ИИ Видео", links: EN_FOOTER_LINKS.ai_video },
       ai_image: { title: "ИИ Изображения", links: EN_FOOTER_LINKS.ai_image },
@@ -254,7 +254,7 @@ export const ui: Record<Locale, UILocale> = {
   hi: {
     navbar: { home: "होम", blog: "ब्लॉग", text_to_video: "टेक्स्ट से वीडियो", image_to_video: "इमेज से वीडियो", ai_tools: "AI टूल्स", cta: "मुफ्त में आजमाएं" },
     footer: {
-      brand: { title: "Seedance 2.0", intro: "The unified multimodal AI video generation platform. Empowering creators with director-level control and cinematic quality.", email: "starwk@gmx.com" },
+      brand: { title: "Seedance 2.5", intro: "Seedance 2.5 & Seedance 2.0 multimodal AI video generator hub and creator documentation. Explore Text-to-Video, Image-to-Video with up to 30 @Image references, native 10+ language audio lip-sync, in-place video Edit, and seamless 30-second 1080p Extend across Seedance 2.5 Pro, Flash, and Lite — right in your browser with copy-ready prompt guides.", email: "seedance@limaxai.com" },
       ai_tools: { title: "AI टूल्स", links: EN_FOOTER_LINKS.ai_tools },
       ai_video: { title: "AI वीडियो", links: EN_FOOTER_LINKS.ai_video },
       ai_image: { title: "AI इमेज", links: EN_FOOTER_LINKS.ai_image },
@@ -269,7 +269,7 @@ export const ui: Record<Locale, UILocale> = {
   ja: {
     navbar: { home: "ホーム", blog: "ブログ", text_to_video: "テキスト動画生成", image_to_video: "画像動画生成", ai_tools: "AIツール", cta: "無料で試す" },
     footer: {
-      brand: { title: "Seedance 2.0", intro: "The unified multimodal AI video generation platform. Empowering creators with director-level control and cinematic quality.", email: "starwk@gmx.com" },
+      brand: { title: "Seedance 2.5", intro: "Seedance 2.5 & Seedance 2.0 multimodal AI video generator hub and creator documentation. Explore Text-to-Video, Image-to-Video with up to 30 @Image references, native 10+ language audio lip-sync, in-place video Edit, and seamless 30-second 1080p Extend across Seedance 2.5 Pro, Flash, and Lite — right in your browser with copy-ready prompt guides.", email: "seedance@limaxai.com" },
       ai_tools: { title: "AIツール", links: EN_FOOTER_LINKS.ai_tools },
       ai_video: { title: "AI動画", links: EN_FOOTER_LINKS.ai_video },
       ai_image: { title: "AI画像", links: EN_FOOTER_LINKS.ai_image },
@@ -284,7 +284,7 @@ export const ui: Record<Locale, UILocale> = {
   de: {
     navbar: { home: "Startseite", blog: "Blog", text_to_video: "Text zu Video", image_to_video: "Bild zu Video", ai_tools: "KI-Tools", cta: "Kostenlos Testen" },
     footer: {
-      brand: { title: "Seedance 2.0", intro: "The unified multimodal AI video generation platform. Empowering creators with director-level control and cinematic quality.", email: "starwk@gmx.com" },
+      brand: { title: "Seedance 2.5", intro: "Seedance 2.5 & Seedance 2.0 multimodal AI video generator hub and creator documentation. Explore Text-to-Video, Image-to-Video with up to 30 @Image references, native 10+ language audio lip-sync, in-place video Edit, and seamless 30-second 1080p Extend across Seedance 2.5 Pro, Flash, and Lite — right in your browser with copy-ready prompt guides.", email: "seedance@limaxai.com" },
       ai_tools: { title: "KI-Tools", links: EN_FOOTER_LINKS.ai_tools },
       ai_video: { title: "KI-Video", links: EN_FOOTER_LINKS.ai_video },
       ai_image: { title: "KI-Bild", links: EN_FOOTER_LINKS.ai_image },
@@ -299,7 +299,7 @@ export const ui: Record<Locale, UILocale> = {
   ko: {
     navbar: { home: "홈", blog: "블로그", text_to_video: "텍스트 비디오 변환", image_to_video: "이미지 비디오 변환", ai_tools: "AI 도구", cta: "무료 체험" },
     footer: {
-      brand: { title: "Seedance 2.0", intro: "The unified multimodal AI video generation platform. Empowering creators with director-level control and cinematic quality.", email: "starwk@gmx.com" },
+      brand: { title: "Seedance 2.5", intro: "Seedance 2.5 & Seedance 2.0 multimodal AI video generator hub and creator documentation. Explore Text-to-Video, Image-to-Video with up to 30 @Image references, native 10+ language audio lip-sync, in-place video Edit, and seamless 30-second 1080p Extend across Seedance 2.5 Pro, Flash, and Lite — right in your browser with copy-ready prompt guides.", email: "seedance@limaxai.com" },
       ai_tools: { title: "AI 도구", links: EN_FOOTER_LINKS.ai_tools },
       ai_video: { title: "AI 비디오", links: EN_FOOTER_LINKS.ai_video },
       ai_image: { title: "AI 이미지", links: EN_FOOTER_LINKS.ai_image },
@@ -314,7 +314,7 @@ export const ui: Record<Locale, UILocale> = {
   tr: {
     navbar: { home: "Anasayfa", blog: "Blog", text_to_video: "Metinden Videoya", image_to_video: "Görüntüden Videoya", ai_tools: "AI Araçları", cta: "Ücretsiz Dene" },
     footer: {
-      brand: { title: "Seedance 2.0", intro: "The unified multimodal AI video generation platform. Empowering creators with director-level control and cinematic quality.", email: "starwk@gmx.com" },
+      brand: { title: "Seedance 2.5", intro: "Seedance 2.5 & Seedance 2.0 multimodal AI video generator hub and creator documentation. Explore Text-to-Video, Image-to-Video with up to 30 @Image references, native 10+ language audio lip-sync, in-place video Edit, and seamless 30-second 1080p Extend across Seedance 2.5 Pro, Flash, and Lite — right in your browser with copy-ready prompt guides.", email: "seedance@limaxai.com" },
       ai_tools: { title: "AI Araçları", links: EN_FOOTER_LINKS.ai_tools },
       ai_video: { title: "AI Video", links: EN_FOOTER_LINKS.ai_video },
       ai_image: { title: "AI Görsel", links: EN_FOOTER_LINKS.ai_image },
@@ -329,7 +329,7 @@ export const ui: Record<Locale, UILocale> = {
   vi: {
     navbar: { home: "Trang chủ", blog: "Blog", text_to_video: "Văn bản sang Video", image_to_video: "Hình ảnh sang Video", ai_tools: "Công cụ AI", cta: "Dùng thử miễn phí" },
     footer: {
-      brand: { title: "Seedance 2.0", intro: "The unified multimodal AI video generation platform. Empowering creators with director-level control and cinematic quality.", email: "starwk@gmx.com" },
+      brand: { title: "Seedance 2.5", intro: "Seedance 2.5 & Seedance 2.0 multimodal AI video generator hub and creator documentation. Explore Text-to-Video, Image-to-Video with up to 30 @Image references, native 10+ language audio lip-sync, in-place video Edit, and seamless 30-second 1080p Extend across Seedance 2.5 Pro, Flash, and Lite — right in your browser with copy-ready prompt guides.", email: "seedance@limaxai.com" },
       ai_tools: { title: "Công cụ AI", links: EN_FOOTER_LINKS.ai_tools },
       ai_video: { title: "AI Video", links: EN_FOOTER_LINKS.ai_video },
       ai_image: { title: "AI Hình ảnh", links: EN_FOOTER_LINKS.ai_image },
@@ -344,7 +344,7 @@ export const ui: Record<Locale, UILocale> = {
   th: {
     navbar: { home: "หน้าแรก", blog: "บล็อก", text_to_video: "ข้อความเป็นวิดีโอ", image_to_video: "รูปภาพเป็นวิดีโอ", ai_tools: "เครื่องมือ AI", cta: "ทดลองฟรี" },
     footer: {
-      brand: { title: "Seedance 2.0", intro: "The unified multimodal AI video generation platform. Empowering creators with director-level control and cinematic quality.", email: "starwk@gmx.com" },
+      brand: { title: "Seedance 2.5", intro: "Seedance 2.5 & Seedance 2.0 multimodal AI video generator hub and creator documentation. Explore Text-to-Video, Image-to-Video with up to 30 @Image references, native 10+ language audio lip-sync, in-place video Edit, and seamless 30-second 1080p Extend across Seedance 2.5 Pro, Flash, and Lite — right in your browser with copy-ready prompt guides.", email: "seedance@limaxai.com" },
       ai_tools: { title: "เครื่องมือ AI", links: EN_FOOTER_LINKS.ai_tools },
       ai_video: { title: "AI วิดีโอ", links: EN_FOOTER_LINKS.ai_video },
       ai_image: { title: "AI รูปภาพ", links: EN_FOOTER_LINKS.ai_image },
@@ -359,7 +359,7 @@ export const ui: Record<Locale, UILocale> = {
   it: {
     navbar: { home: "Home", blog: "Blog", text_to_video: "Testo a Video", image_to_video: "Immagine a Video", ai_tools: "Strumenti AI", cta: "Prova Gratis" },
     footer: {
-      brand: { title: "Seedance 2.0", intro: "The unified multimodal AI video generation platform. Empowering creators with director-level control and cinematic quality.", email: "starwk@gmx.com" },
+      brand: { title: "Seedance 2.5", intro: "Seedance 2.5 & Seedance 2.0 multimodal AI video generator hub and creator documentation. Explore Text-to-Video, Image-to-Video with up to 30 @Image references, native 10+ language audio lip-sync, in-place video Edit, and seamless 30-second 1080p Extend across Seedance 2.5 Pro, Flash, and Lite — right in your browser with copy-ready prompt guides.", email: "seedance@limaxai.com" },
       ai_tools: { title: "Strumenti AI", links: EN_FOOTER_LINKS.ai_tools },
       ai_video: { title: "AI Video", links: EN_FOOTER_LINKS.ai_video },
       ai_image: { title: "AI Immagine", links: EN_FOOTER_LINKS.ai_image },
@@ -374,7 +374,7 @@ export const ui: Record<Locale, UILocale> = {
   fa: {
     navbar: { home: "خانه", blog: "بلاگ", text_to_video: "متن به ویدئو", image_to_video: "تصویر به ویدئو", ai_tools: "ابزارهای هوش مصنوعی", cta: "امتحان رایگان" },
     footer: {
-      brand: { title: "Seedance 2.0", intro: "The unified multimodal AI video generation platform. Empowering creators with director-level control and cinematic quality.", email: "starwk@gmx.com" },
+      brand: { title: "Seedance 2.5", intro: "Seedance 2.5 & Seedance 2.0 multimodal AI video generator hub and creator documentation. Explore Text-to-Video, Image-to-Video with up to 30 @Image references, native 10+ language audio lip-sync, in-place video Edit, and seamless 30-second 1080p Extend across Seedance 2.5 Pro, Flash, and Lite — right in your browser with copy-ready prompt guides.", email: "seedance@limaxai.com" },
       ai_tools: { title: "ابزارهای هوش مصنوعی", links: EN_FOOTER_LINKS.ai_tools },
       ai_video: { title: "ویدئو AI", links: EN_FOOTER_LINKS.ai_video },
       ai_image: { title: "تصویر AI", links: EN_FOOTER_LINKS.ai_image },
@@ -389,7 +389,7 @@ export const ui: Record<Locale, UILocale> = {
   nl: {
     navbar: { home: "Home", blog: "Blog", text_to_video: "Tekst naar Video", image_to_video: "Afbeelding naar Video", ai_tools: "AI Tools", cta: "Probeer Gratis" },
     footer: {
-      brand: { title: "Seedance 2.0", intro: "The unified multimodal AI video generation platform. Empowering creators with director-level control and cinematic quality.", email: "starwk@gmx.com" },
+      brand: { title: "Seedance 2.5", intro: "Seedance 2.5 & Seedance 2.0 multimodal AI video generator hub and creator documentation. Explore Text-to-Video, Image-to-Video with up to 30 @Image references, native 10+ language audio lip-sync, in-place video Edit, and seamless 30-second 1080p Extend across Seedance 2.5 Pro, Flash, and Lite — right in your browser with copy-ready prompt guides.", email: "seedance@limaxai.com" },
       ai_tools: { title: "AI Tools", links: EN_FOOTER_LINKS.ai_tools },
       ai_video: { title: "AI Video", links: EN_FOOTER_LINKS.ai_video },
       ai_image: { title: "AI Afbeelding", links: EN_FOOTER_LINKS.ai_image },
@@ -404,7 +404,7 @@ export const ui: Record<Locale, UILocale> = {
   pl: {
     navbar: { home: "Strona główna", blog: "Blog", text_to_video: "Tekst na Wideo", image_to_video: "Obraz na Wideo", ai_tools: "Narzędzia AI", cta: "Wypróbuj za darmo" },
     footer: {
-      brand: { title: "Seedance 2.0", intro: "The unified multimodal AI video generation platform. Empowering creators with director-level control and cinematic quality.", email: "starwk@gmx.com" },
+      brand: { title: "Seedance 2.5", intro: "Seedance 2.5 & Seedance 2.0 multimodal AI video generator hub and creator documentation. Explore Text-to-Video, Image-to-Video with up to 30 @Image references, native 10+ language audio lip-sync, in-place video Edit, and seamless 30-second 1080p Extend across Seedance 2.5 Pro, Flash, and Lite — right in your browser with copy-ready prompt guides.", email: "seedance@limaxai.com" },
       ai_tools: { title: "Narzędzia AI", links: EN_FOOTER_LINKS.ai_tools },
       ai_video: { title: "AI Wideo", links: EN_FOOTER_LINKS.ai_video },
       ai_image: { title: "AI Obraz", links: EN_FOOTER_LINKS.ai_image },
@@ -419,7 +419,7 @@ export const ui: Record<Locale, UILocale> = {
   sv: {
     navbar: { home: "Hem", blog: "Blogg", text_to_video: "Text till Video", image_to_video: "Bild till Video", ai_tools: "AI-verktyg", cta: "Prova Gratis" },
     footer: {
-      brand: { title: "Seedance 2.0", intro: "The unified multimodal AI video generation platform. Empowering creators with director-level control and cinematic quality.", email: "starwk@gmx.com" },
+      brand: { title: "Seedance 2.5", intro: "Seedance 2.5 & Seedance 2.0 multimodal AI video generator hub and creator documentation. Explore Text-to-Video, Image-to-Video with up to 30 @Image references, native 10+ language audio lip-sync, in-place video Edit, and seamless 30-second 1080p Extend across Seedance 2.5 Pro, Flash, and Lite — right in your browser with copy-ready prompt guides.", email: "seedance@limaxai.com" },
       ai_tools: { title: "AI-verktyg", links: EN_FOOTER_LINKS.ai_tools },
       ai_video: { title: "AI-video", links: EN_FOOTER_LINKS.ai_video },
       ai_image: { title: "AI-bild", links: EN_FOOTER_LINKS.ai_image },
@@ -434,7 +434,7 @@ export const ui: Record<Locale, UILocale> = {
   uk: {
     navbar: { home: "Головна", blog: "Блог", text_to_video: "Текст у Відео", image_to_video: "Зображення у Відео", ai_tools: "Інструменти ШІ", cta: "Спробувати безкоштовно" },
     footer: {
-      brand: { title: "Seedance 2.0", intro: "The unified multimodal AI video generation platform. Empowering creators with director-level control and cinematic quality.", email: "starwk@gmx.com" },
+      brand: { title: "Seedance 2.5", intro: "Seedance 2.5 & Seedance 2.0 multimodal AI video generator hub and creator documentation. Explore Text-to-Video, Image-to-Video with up to 30 @Image references, native 10+ language audio lip-sync, in-place video Edit, and seamless 30-second 1080p Extend across Seedance 2.5 Pro, Flash, and Lite — right in your browser with copy-ready prompt guides.", email: "seedance@limaxai.com" },
       ai_tools: { title: "Інструменти ШІ", links: EN_FOOTER_LINKS.ai_tools },
       ai_video: { title: "ШІ Відео", links: EN_FOOTER_LINKS.ai_video },
       ai_image: { title: "ШІ Зображення", links: EN_FOOTER_LINKS.ai_image },
@@ -449,7 +449,7 @@ export const ui: Record<Locale, UILocale> = {
   ro: {
     navbar: { home: "Acasă", blog: "Blog", text_to_video: "Text în Video", image_to_video: "Imagine în Video", ai_tools: "Instrumente AI", cta: "Încearcă Gratuit" },
     footer: {
-      brand: { title: "Seedance 2.0", intro: "The unified multimodal AI video generation platform. Empowering creators with director-level control and cinematic quality.", email: "starwk@gmx.com" },
+      brand: { title: "Seedance 2.5", intro: "Seedance 2.5 & Seedance 2.0 multimodal AI video generator hub and creator documentation. Explore Text-to-Video, Image-to-Video with up to 30 @Image references, native 10+ language audio lip-sync, in-place video Edit, and seamless 30-second 1080p Extend across Seedance 2.5 Pro, Flash, and Lite — right in your browser with copy-ready prompt guides.", email: "seedance@limaxai.com" },
       ai_tools: { title: "Instrumente AI", links: EN_FOOTER_LINKS.ai_tools },
       ai_video: { title: "AI Video", links: EN_FOOTER_LINKS.ai_video },
       ai_image: { title: "AI Imagine", links: EN_FOOTER_LINKS.ai_image },

@@ -282,9 +282,9 @@
   },
   "footer": {
     "brand": {
-      "title": "Seedance 2.0",
-      "intro": "統一されたマルチモーダルAI動画生成プラットフォーム。クリエイターに監督レベルのコントロールと映画品質を提供します。",
-      "email": "starwk@gmx.com"
+      "title": "Seedance 2.5",
+      "intro": "Seedance 2.5・Seedance 2.0 マルチモーダルAI動画生成ハブ＆実践ガイド。テキスト動画生成、最大30枚の@Image参照による画像から動画生成、10言語以上対応のネイティブ音声リップシンク、動画の部分編集（Edit）・30秒シームレス延長（Extend）を2.5 Pro / Flash / Liteでブラウザからオンライン体験。",
+      "email": "seedance@limaxai.com"
     },
     "company": {
       "title": "会社情報",

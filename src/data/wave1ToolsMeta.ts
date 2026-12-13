@@ -243,6 +243,182 @@ export const TOOL_UI_LABELS: Record<string, ToolNavLabels> = {
     builderLabel: 'Generatore Interattivo di Prompt',
     builderBtn: 'Apri in Seedance 2.5',
   },
+  ar: {
+    menuLabel: 'أدوات 2.5',
+    breadcrumbRoot: 'الأدوات',
+    otherToolsTitle: 'اكتشف المزيد من أدوات Seedance 2.5',
+    relatedGuidesTitle: 'الأدلة والشروحات الموصى بها',
+    specsEyebrow: 'المواصفات التقنية',
+    stepsEyebrow: 'سير العمل في 3 خطوات',
+    promptsEyebrow: 'قوالب أوامر جاهزة للنسخ',
+    pitfallsEyebrow: 'الأخطاء الشائعة وحلولها',
+    faqEyebrow: 'الأسئلة الشائعة',
+    copyLabel: 'نسخ الأمر',
+    copiedLabel: 'تم النسخ',
+    tryLabel: 'جرّب في 2.5',
+    builderLabel: 'منشئ الأوامر التفاعلي',
+    builderBtn: 'تشغيل في Seedance 2.5',
+  },
+  fa: {
+    menuLabel: 'ابزارهای 2.5',
+    breadcrumbRoot: 'ابزارها',
+    otherToolsTitle: 'سایر ابزارهای Seedance 2.5',
+    relatedGuidesTitle: 'راهنماها و آموزش‌های پیشنهادی',
+    specsEyebrow: 'مشخصات فنی',
+    stepsEyebrow: 'فرآیند ۳ مرحله‌ای',
+    promptsEyebrow: 'پرامپت‌های آماده کپی',
+    pitfallsEyebrow: 'خطاهای رایج و راه‌حل‌ها',
+    faqEyebrow: 'پرسش‌های متداول',
+    copyLabel: 'کپی پرامپت',
+    copiedLabel: 'کپی شد',
+    tryLabel: 'اجرا در 2.5',
+    builderLabel: 'سازنده تعاملی پرامپت',
+    builderBtn: 'اجرا در Seedance 2.5',
+  },
+  hi: {
+    menuLabel: '2.5 टूल्स',
+    breadcrumbRoot: 'टूल्स',
+    otherToolsTitle: 'अन्य Seedance 2.5 टूल्स देखें',
+    relatedGuidesTitle: 'अनुशंसित गाइड और ट्यूटोरियल',
+    specsEyebrow: 'तकनीकी स्पेसिफिकेशन',
+    stepsEyebrow: '3-स्टेप वर्कफ़्लो',
+    promptsEyebrow: 'तैयार प्रॉम्प्ट टेम्पलेट',
+    pitfallsEyebrow: 'सामान्य गलतियाँ और समाधान',
+    faqEyebrow: 'सामान्य प्रश्न',
+    copyLabel: 'प्रॉम्प्ट कॉपी करें',
+    copiedLabel: 'कॉपी हो गया',
+    tryLabel: '2.5 स्टूडियो में चलाएँ',
+    builderLabel: 'इंटरएक्टिव प्रॉम्प्ट बिल्डर',
+    builderBtn: 'Seedance 2.5 में खोलें',
+  },
+  id: {
+    menuLabel: 'Fitur 2.5',
+    breadcrumbRoot: 'Fitur',
+    otherToolsTitle: 'Jelajahi Fitur Seedance 2.5 Lainnya',
+    relatedGuidesTitle: 'Panduan & Tutorial Terkait',
+    specsEyebrow: 'Spesifikasi Teknis',
+    stepsEyebrow: 'Alur 3 Langkah',
+    promptsEyebrow: 'Template Prompt Siap Pakai',
+    pitfallsEyebrow: 'Solusi Kesalahan Umum',
+    faqEyebrow: 'FAQ',
+    copyLabel: 'Salin Prompt',
+    copiedLabel: 'Tersalin',
+    tryLabel: 'Coba di 2.5',
+    builderLabel: 'Pembuat Prompt Interaktif',
+    builderBtn: 'Buka di Seedance 2.5',
+  },
+  ms: {
+    menuLabel: 'Alat 2.5',
+    breadcrumbRoot: 'Alat',
+    otherToolsTitle: 'Terokai Lagi Alat Seedance 2.5',
+    relatedGuidesTitle: 'Panduan & Tutorial Berkaitan',
+    specsEyebrow: 'Spesifikasi Teknikal',
+    stepsEyebrow: 'Aliran 3 Langkah',
+    promptsEyebrow: 'Templat Prompt Sedia Guna',
+    pitfallsEyebrow: 'Masalah Lazim & Penyelesaian',
+    faqEyebrow: 'Soalan Lazim',
+    copyLabel: 'Salin Prompt',
+    copiedLabel: 'Disalin',
+    tryLabel: 'Cuba di 2.5',
+    builderLabel: 'Pembina Prompt Interaktif',
+    builderBtn: 'Lancarkan di Seedance 2.5',
+  },
+  nl: {
+    menuLabel: '2.5 Tools',
+    breadcrumbRoot: 'Tools',
+    otherToolsTitle: 'Ontdek Meer Seedance 2.5 Tools',
+    relatedGuidesTitle: 'Aanbevolen Gidsen & Tutorials',
+    specsEyebrow: 'Technische Specs',
+    stepsEyebrow: 'Workflow in 3 Stappen',
+    promptsEyebrow: 'Direct Bruikbare Prompts',
+    pitfallsEyebrow: 'Veelgemaakte Fouten & Oplossingen',
+    faqEyebrow: 'Veelgestelde Vragen',
+    copyLabel: 'Prompt kopiëren',
+    copiedLabel: 'Gekopieerd',
+    tryLabel: 'Test in 2.5 Studio',
+    builderLabel: 'Interactieve Prompt-Bouwer',
+    builderBtn: 'Start in Seedance 2.5',
+  },
+  pl: {
+    menuLabel: 'Narzędzia 2.5',
+    breadcrumbRoot: 'Narzędzia',
+    otherToolsTitle: 'Poznaj Inne Narzędzia Seedance 2.5',
+    relatedGuidesTitle: 'Polecane Poradniki i Instrukcje',
+    specsEyebrow: 'Specyfikacja Techniczna',
+    stepsEyebrow: 'Praca w 3 Krokach',
+    promptsEyebrow: 'Gotowe Szablony Promptów',
+    pitfallsEyebrow: 'Częste Błędy i Rozwiązania',
+    faqEyebrow: 'FAQ',
+    copyLabel: 'Kopiuj prompt',
+    copiedLabel: 'Skopiowano',
+    tryLabel: 'Uruchom w 2.5',
+    builderLabel: 'Interaktywny Kreator Promptów',
+    builderBtn: 'Otwórz w Seedance 2.5',
+  },
+  tr: {
+    menuLabel: '2.5 Araçları',
+    breadcrumbRoot: 'Araçlar',
+    otherToolsTitle: 'Diğer Seedance 2.5 Araçlarını Keşfet',
+    relatedGuidesTitle: 'Önerilen Rehberler ve Eğitimler',
+    specsEyebrow: 'Teknik Özellikler',
+    stepsEyebrow: '3 Adımlı İş Akışı',
+    promptsEyebrow: 'Hazır İstem Şablonları',
+    pitfallsEyebrow: 'Sık Hatalar ve Çözümler',
+    faqEyebrow: 'SSS',
+    copyLabel: 'İstemi Kopyala',
+    copiedLabel: 'Kopyalandı',
+    tryLabel: '2.5’te Dene',
+    builderLabel: 'Etkileşimli İstem Oluşturucu',
+    builderBtn: 'Seedance 2.5’te Başlat',
+  },
+  sv: {
+    menuLabel: '2.5 Verktyg',
+    breadcrumbRoot: 'Verktyg',
+    otherToolsTitle: 'Utforska Fler Seedance 2.5-Verktyg',
+    relatedGuidesTitle: 'Rekommenderade Guider',
+    specsEyebrow: 'Tekniska Specifikationer',
+    stepsEyebrow: 'Arbetsflöde i 3 Steg',
+    promptsEyebrow: 'Färdiga Promptmallar',
+    pitfallsEyebrow: 'Vanliga Misstag & Lösningar',
+    faqEyebrow: 'Vanliga Frågor',
+    copyLabel: 'Kopiera prompt',
+    copiedLabel: 'Kopierad',
+    tryLabel: 'Kör i 2.5 Studio',
+    builderLabel: 'Interaktiv Promptbyggare',
+    builderBtn: 'Starta i Seedance 2.5',
+  },
+  uk: {
+    menuLabel: 'Інструменти 2.5',
+    breadcrumbRoot: 'Інструменти',
+    otherToolsTitle: 'Інші Інструменти Seedance 2.5',
+    relatedGuidesTitle: 'Рекомендовані Гайди та Уроки',
+    specsEyebrow: 'Технічні Характеристики',
+    stepsEyebrow: 'Робота у 3 Кроки',
+    promptsEyebrow: 'Готові Шаблони Промптів',
+    pitfallsEyebrow: 'Типові Помилки та Рішення',
+    faqEyebrow: 'Часті Запитання',
+    copyLabel: 'Копіювати промпт',
+    copiedLabel: 'Скопійовано',
+    tryLabel: 'Запустити в 2.5',
+    builderLabel: 'Інтерактивний Конструктор Промптів',
+    builderBtn: 'Відкрити в Seedance 2.5',
+  },
+  ro: {
+    menuLabel: 'Instrumente 2.5',
+    breadcrumbRoot: 'Instrumente',
+    otherToolsTitle: 'Descoperă Alte Instrumente Seedance 2.5',
+    relatedGuidesTitle: 'Ghiduri și Tutoriale Recomandate',
+    specsEyebrow: 'Specificații Tehnice',
+    stepsEyebrow: 'Flux în 3 Pași',
+    promptsEyebrow: 'Prompturi Gata de Folosit',
+    pitfallsEyebrow: 'Greșeli Frecvente și Soluții',
+    faqEyebrow: 'Întrebări Frecvente',
+    copyLabel: 'Copiază promptul',
+    copiedLabel: 'Copiat',
+    tryLabel: 'Testează în 2.5',
+    builderLabel: 'Constructor Interactiv de Prompturi',
+    builderBtn: 'Deschide în Seedance 2.5',
+  },
 };
 
 export function getToolUiLabels(lang: string): ToolNavLabels {
@@ -975,6 +1151,207 @@ const extraLocaleMeta: Record<string, Record<Wave1ToolSlug, { navLabel: string; 
   },
 };
 
+const extraLocaleFaqs: Record<string, Record<Wave1ToolSlug, Array<{ q: string; a: string }>>> = {
+  ar: {
+    'image-to-video': [
+      { q: 'كم عدد الصور المرجعية التي يدعمها Seedance 2.5؟', a: 'يدعم Seedance 2.5 Pro حتى 30 صورة مرجعية @Image (بحجم أقصى 30 ميجابايت للصورة) ضمن حد 50 أصلاً، بينما يدعم 2.5 Flash حتى 10 صور.' },
+      { q: 'كيف أمنع تشوه الوجوه أو نصوص المنتجات؟', a: 'ارفع صورة أمامية واضحة كـ @Image1، واختر دقة 1080p في 2.5 Pro مع حركة كاميرا بطيئة أو ثابتة.' },
+    ],
+    'video-editor': [
+      { q: 'هل يحافظ التعديل الموضعي (Edit) على حركة الكاميرا الأصلية؟', a: 'نعم، ارفع المقطع كـ @Video1 وحدد العنصر المطلوب تغييره فقط مع تثبيت الكاميرا والإضاءة الأصلية.' },
+      { q: 'إلى أي مدة يمكن تمديد الفيديو في Seedance 2.5؟', a: 'يمكن تمديد المقاطع بسلاسة من الإطار الأخير حتى 30 ثانية متصلة دون قفزات لونية.' },
+    ],
+    'ai-voice-lip-sync': [
+      { q: 'كم لغة يدعمها Seedance 2.5 لمزامنة الشفاه؟', a: 'يدعم أكثر من 10 لغات ولهجات مع حوار متزامن ومؤثرات صوتية وموسيقى في تمريرة واحدة.' },
+      { q: 'كيف أثبّت صوت الشخصية عبر عدة لقطات؟', a: 'ارفع عينة صوت نقية من 5 إلى 10 ثوانٍ كـ @Audio1 وأعد استخدامها في كل مشهد لنفس الشخصية.' },
+    ],
+    'free-online': [
+      { q: 'هل أحتاج لتحميل برنامج أو بطاقة GPU لتجربة Seedance 2.5؟', a: 'لا، يعمل Seedance 2.5 بالكامل عبر السحابة في متصفح الكمبيوتر أو الهاتف بدون تثبيت.' },
+      { q: 'كيف أوفر حتى 70% من الرصيد المجاني؟', a: 'اختبر الأوامر أولاً على 2.5 Flash أو Lite السريع ثم صدّر النسخة النهائية بدقة 1080p على 2.5 Pro.' },
+    ],
+  },
+  fa: {
+    'image-to-video': [
+      { q: 'Seedance 2.5 حداکثر از چند تصویر مرجع پشتیبانی می‌کند؟', a: 'مدل 2.5 Pro تا ۳۰ تصویر @Image (هرکدام تا ۳۰ مگابایت) در سقف ۵۰ فایل چندرسانه‌ای و 2.5 Flash تا ۱۰ تصویر پشتیبانی می‌کند.' },
+      { q: 'چگونه از تغییر چهره یا محو شدن متن محصول جلوگیری کنیم؟', a: 'تصویر روبرو و باکیفیت را به عنوان @Image1 بارگذاری کنید و در 2.5 Pro با کیفیت 1080p و حرکت آرام دوربین رندر بگیرید.' },
+    ],
+    'video-editor': [
+      { q: 'آیا ویرایش موضعی (Edit) حرکت دوربین ویدیو را حفظ می‌کند؟', a: 'بله، با معرفی @Video1 و مشخص کردن تغییر موردنظر، دوربین، نورپردازی و چهره حفظ می‌شوند.' },
+      { q: 'ویدیو را تا چند ثانیه می‌توان با Extend ادامه داد؟', a: 'می‌توانید کلیپ را به‌صورت روان از فریم پایانی تا ۳۰ ثانیه پیوسته ادامه دهید.' },
+    ],
+    'ai-voice-lip-sync': [
+      { q: 'لب‌خوانی Seedance 2.5 از چند زبان پشتیبانی می‌کند؟', a: 'از بیش از ۱۰ زبان با تولید هم‌زمان دیالوگ، افکت صوتی (SFX) و موسیقی پشتیبانی می‌کند.' },
+      { q: 'چگونه صدای کاراکتر را در چند سکانس ثابت نگه داریم؟', a: 'یک نمونه صدای تمیز ۵ تا ۱۰ ثانیه‌ای به عنوان @Audio1 آپلود کرده و در تمام شات‌ها به آن ارجاع دهید.' },
+    ],
+    'free-online': [
+      { q: 'آیا برای استفاده از Seedance 2.5 نیاز به نصب نرم‌افزار یا GPU هست؟', a: 'خیر، تمام پردازش به‌صورت ابری در مرورگر انجام می‌شود و نیازی به دانلود نیست.' },
+      { q: 'چطور در مصرف اعتبار رایگان صرفه‌جویی کنیم؟', a: 'ابتدا پرامپت را روی 2.5 Flash یا Lite تست کنید و نسخه نهایی را با 2.5 Pro در کیفیت 1080p خروجی بگیرید.' },
+    ],
+  },
+  hi: {
+    'image-to-video': [
+      { q: 'Seedance 2.5 इमेज से वीडियो में कितनी रेफरेंस इमेज सपोर्ट होती हैं?', a: 'Seedance 2.5 Pro 50 मल्टीमोडल एसेट्स की सीमा में 30 @Image रेफरेंस (≤30MB प्रत्येक) और 2.5 Flash 10 इमेज सपोर्ट करता है।' },
+      { q: 'चेहरे या प्रोडक्ट लेबल को बिगड़ने से कैसे रोकें?', a: 'स्पष्ट फ्रंट फोटो को @Image1 के रूप में अपलोड करें, 2.5 Pro 1080p चुनें और धीमी कैमरा मूवमेंट दें।' },
+    ],
+    'video-editor': [
+      { q: 'क्या लोकल Edit मूल कैमरा मूवमेंट को सुरक्षित रखता है?', a: 'हाँ, @Video1 देकर केवल बदलने वाले हिस्से को बताएं—बाकी दृश्य, लाइटिंग और कैमरा मूवमेंट यथावत रहते हैं।' },
+      { q: 'Extend से वीडियो को कितना लंबा बढ़ाया जा सकता है?', a: 'अंतिम फ्रेम से बिना झटके के वीडियो को 30 सेकंड तक बढ़ाया जा सकता है।' },
+    ],
+    'ai-voice-lip-sync': [
+      { q: 'Seedance 2.5 कितनी भाषाओं में लिप-सिंक सपोर्ट करता है?', a: 'यह एक ही पास में 10+ भाषाओं में डायलॉग, SFX और सटीक लिप-सिंक जनरेट करता है।' },
+      { q: 'मल्टी-शॉट वीडियो में कैरेक्टर की आवाज़ एक जैसी कैसे रखें?', a: '5–10 सेकंड की साफ़ वोकल क्लिप को @Audio1 के रूप में हर शॉट में दोबारा उपयोग करें।' },
+    ],
+    'free-online': [
+      { q: 'क्या Seedance 2.5 चलाने के लिए डाउनलोड या लोकल GPU चाहिए?', a: 'नहीं, यह सीधे ब्राउज़र में क्लाउड GPU पर चलता है—किसी EXE या इंस्टॉलेशन की आवश्यकता नहीं है।' },
+      { q: 'फ्री क्रेडिट्स से 70% तक बचत कैसे करें?', a: 'पहले 2.5 Flash/Lite में कम लागत पर ड्राफ्ट टेस्ट करें और अंतिम 1080p आउटपुट 2.5 Pro में निकालें।' },
+    ],
+  },
+  id: {
+    'image-to-video': [
+      { q: 'Berapa banyak gambar referensi yang didukung Seedance 2.5?', a: 'Seedance 2.5 Pro mendukung hingga 30 gambar @Image (≤30MB/gambar) dalam batas 50 aset, sedangkan 2.5 Flash mendukung hingga 10 gambar.' },
+      { q: 'Bagaimana mencegah wajah atau teks produk berubah bentuk?', a: 'Gunakan foto depan yang tajam sebagai @Image1, render di 2.5 Pro 1080p, dan gunakan gerakan kamera lambat.' },
+    ],
+    'video-editor': [
+      { q: 'Apakah Edit lokal tetap mempertahankan gerak kamera asli?', a: 'Ya. Unggah klip sebagai @Video1 dan sebutkan detail yang ingin diganti saja agar kamera dan pencahayaan tetap utuh.' },
+      { q: 'Seberapa panjang klip dapat diperpanjang dengan Extend?', a: 'Klip dapat diperpanjang mulus dari frame akhir hingga total durasi 30 detik.' },
+    ],
+    'ai-voice-lip-sync': [
+      { q: 'Berapa banyak bahasa yang didukung lip-sync Seedance 2.5?', a: 'Mendukung 10+ bahasa lengkap dengan dialog, efek suara (SFX), dan musik secara serempak.' },
+      { q: 'Bagaimana mengunci suara karakter di beberapa adegan?', a: 'Unggah sampel suara bersih 5–10 detik sebagai @Audio1 dan gunakan ulang di setiap shot.' },
+    ],
+    'free-online': [
+      { q: 'Apakah perlu mengunduh aplikasi atau punya GPU lokal?', a: 'Tidak. Seedance 2.5 berjalan 100% di cloud langsung dari browser PC maupun ponsel.' },
+      { q: 'Bagaimana cara menghemat hingga 70% kredit gratis?', a: 'Uji prompt terlebih dahulu di 2.5 Flash/Lite yang hemat, lalu render master 1080p di 2.5 Pro.' },
+    ],
+  },
+  ms: {
+    'image-to-video': [
+      { q: 'Berapa banyak imej rujukan disokong Seedance 2.5?', a: 'Seedance 2.5 Pro menyokong sehingga 30 imej @Image (≤30MB setiap satu) dalam had 50 aset, manakala 2.5 Flash menyokong hingga 10 imej.' },
+      { q: 'Bagaimana mengelakkan wajah atau teks produk herot?', a: 'Gunakan foto hadapan yang jelas sebagai @Image1, pilih 2.5 Pro 1080p dan pergerakan kamera perlahan.' },
+    ],
+    'video-editor': [
+      { q: 'Adakah Edit setempat mengekalkan gerak kamera asal?', a: 'Ya. Muat naik klip sebagai @Video1 dan nyatakan hanya elemen yang ingin ditukar.' },
+      { q: 'Sejauh mana video boleh dipanjangkan dengan Extend?', a: 'Anda boleh memanjangkan adegan secara lancar dari bingkai akhir sehingga 30 saat.' },
+    ],
+    'ai-voice-lip-sync': [
+      { q: 'Berapa bahasa disokong untuk lip-sync Seedance 2.5?', a: 'Menyokong 10+ bahasa dengan dialog segerak, SFX dan muzik latar dalam satu laluan.' },
+      { q: 'Bagaimana mengekalkan suara watak merentas babak?', a: 'Gunakan sampel vokal bersih 5–10 saat sebagai @Audio1 secara konsisten bagi setiap babak.' },
+    ],
+    'free-online': [
+      { q: 'Perlukah saya muat turun perisian atau guna GPU tempatan?', a: 'Tidak, Seedance 2.5 beroperasi sepenuhnya di awan melalui pelayar web.' },
+      { q: 'Bagaimana menjimatkan sehingga 70% kredit percuma?', a: 'Uji draf di 2.5 Flash/Lite dahulu sebelum menjana hasil akhir 1080p menggunakan 2.5 Pro.' },
+    ],
+  },
+  nl: {
+    'image-to-video': [
+      { q: 'Hoeveel referentiebeelden ondersteunt Seedance 2.5?', a: 'Seedance 2.5 Pro ondersteunt tot 30 @Image-afbeeldingen (≤30MB per stuk) binnen de limiet van 50 assets; 2.5 Flash tot 10.' },
+      { q: 'Hoe voorkom ik vervormde gezichten of productlabels?', a: 'Gebruik een scherpe frontale foto als @Image1, render in 2.5 Pro 1080p en kies rustige camerabeweging.' },
+    ],
+    'video-editor': [
+      { q: 'Behoudt lokale Edit de oorspronkelijke camerabeweging?', a: 'Ja. Geef @Video1 op en benoem uitsluitend het detail dat aangepast moet worden.' },
+      { q: 'Hoe lang kan ik een clip verlengen met Extend?', a: 'Clips kunnen naadloos vanaf het laatste frame worden verlengd tot 30 seconden.' },
+    ],
+    'ai-voice-lip-sync': [
+      { q: 'Hoeveel talen ondersteunt Seedance 2.5 lip-sync?', a: 'Meer dan 10 talen met synchrone dialoog, geluidseffecten en muziek in één render.' },
+      { q: 'Hoe houd ik een stem consistent over meerdere shots?', a: 'Upload een schone stemopname van 5–10s als @Audio1 en hergebruik deze in elk shot.' },
+    ],
+    'free-online': [
+      { q: 'Moet ik software downloaden voor Seedance 2.5?', a: 'Nee, Seedance 2.5 draait volledig in de cloud via je browser zonder lokale GPU.' },
+      { q: 'Hoe bespaar ik tot 70% credits?', a: 'Test je prompt eerst snel in 2.5 Flash/Lite en render alleen het eindresultaat in 2.5 Pro 1080p.' },
+    ],
+  },
+  pl: {
+    'image-to-video': [
+      { q: 'Ile zdjęć referencyjnych obsługuje Seedance 2.5?', a: 'Seedance 2.5 Pro obsługuje do 30 zdjęć @Image (≤30 MB każde) w limicie 50 zasobów, a 2.5 Flash do 10.' },
+      { q: 'Jak uniknąć zniekształcenia twarzy i napisów na produktach?', a: 'Użyj ostrego zdjęcia od frontu jako @Image1, wybierz 2.5 Pro 1080p i powolny ruch kamery.' },
+    ],
+    'video-editor': [
+      { q: 'Czy lokalny Edit zachowuje oryginalny ruch kamery?', a: 'Tak — wskaż @Video1 i opisz wyłącznie element do podmiany, zachowując resztę kadru.' },
+      { q: 'Do ilu sekund można wydłużyć klip funkcją Extend?', a: 'Klip można płynnie przedłużyć od ostatniej klatki do 30 sekund ciągłego ujęcia.' },
+    ],
+    'ai-voice-lip-sync': [
+      { q: 'Ile języków obsługuje lip-sync w Seedance 2.5?', a: 'Ponad 10 języków z jednoczesnym generowaniem dialogów, SFX i muzyki w jednym przebiegu.' },
+      { q: 'Jak utrzymać ten sam głos postaci w wielu ujęciach?', a: 'Prześlij czystą próbkę głosu 5–10s jako @Audio1 i przypisuj ją w każdym ujęciu.' },
+    ],
+    'free-online': [
+      { q: 'Czy muszę pobierać program lub mieć mocną GPU?', a: 'Nie — Seedance 2.5 działa w całości w chmurze bezpośrednio w przeglądarce.' },
+      { q: 'Jak zaoszczędzić do 70% darmowych kredytów?', a: 'Testuj wersje robocze w 2.5 Flash/Lite, a finalny render 1080p wykonuj w 2.5 Pro.' },
+    ],
+  },
+  tr: {
+    'image-to-video': [
+      { q: 'Seedance 2.5 kaç adet referans görsel destekler?', a: 'Seedance 2.5 Pro 50 varlık sınırı içinde 30 adede kadar @Image (≤30MB) ve 2.5 Flash 10 adede kadar görsel destekler.' },
+      { q: 'Yüz veya ürün yazılarının bozulması nasıl önlenir?', a: 'Net önden çekilmiş bir fotoğrafı @Image1 olarak yükleyin, 2.5 Pro 1080p seçin ve yavaş kamera hareketi verin.' },
+    ],
+    'video-editor': [
+      { q: 'Yerinde Edit orijinal kamera hareketini korur mu?', a: 'Evet, @Video1 klibini koruyup yalnızca değiştirmek istediğiniz öğeyi belirtmeniz yeterlidir.' },
+      { q: 'Extend ile video ne kadar uzatılabilir?', a: 'Son kareden kesintisiz biçimde 30 saniyeye kadar uzatılabilir.' },
+    ],
+    'ai-voice-lip-sync': [
+      { q: 'Seedance 2.5 kaç dilde dudak senkronu destekler?', a: 'Tek geçişte 10+ dilde senkronize diyalog, SFX ve müzik üretir.' },
+      { q: 'Çoklu sahnelerde karakter sesi nasıl sabit tutulur?', a: '5–10 saniyelik temiz bir ses örneğini @Audio1 olarak yükleyip tüm sahnelerde referans verin.' },
+    ],
+    'free-online': [
+      { q: 'Seedance 2.5 için program indirmem veya yerel GPU gerekir mi?', a: 'Hayır, doğrudan tarayıcı üzerinden bulutta çalışır; kurulum gerekmez.' },
+      { q: 'Ücretsiz kredilerde %70’e kadar nasıl tasarruf edilir?', a: 'İlk denemeleri 2.5 Flash/Lite ile yapıp final 1080p çıktıyı 2.5 Pro ile alın.' },
+    ],
+  },
+  sv: {
+    'image-to-video': [
+      { q: 'Hur många referensbilder stöder Seedance 2.5?', a: 'Seedance 2.5 Pro stöder upp till 30 @Image-bilder (≤30 MB styck) inom 50-filsgränsen; 2.5 Flash upp till 10.' },
+      { q: 'Hur undviker jag förvrängda ansikten eller produktetiketter?', a: 'Använd en skarp frontbild som @Image1, rendera i 2.5 Pro 1080p och välj långsam kamerarörelse.' },
+    ],
+    'video-editor': [
+      { q: 'Bevarar lokal Edit kamerarörelsen i originalklippet?', a: 'Ja, lås @Video1 och ange enbart detaljen som ska bytas ut.' },
+      { q: 'Hur långt kan klipp förlängas med Extend?', a: 'Klipp kan förlängas sömlöst från sista bildrutan upp till 30 sekunder.' },
+    ],
+    'ai-voice-lip-sync': [
+      { q: 'Hur många språk stöder Seedance 2.5 läppsynk?', a: 'Över 10 språk med synkad dialog, ljudeffekter och musik i ett enda steg.' },
+      { q: 'Hur behåller jag samma röst över flera scener?', a: 'Ladda upp ett rent 5–10s röstprov som @Audio1 och återanvänd det i varje tagning.' },
+    ],
+    'free-online': [
+      { q: 'Behöver jag ladda ner programvara eller ha lokal GPU?', a: 'Nej, Seedance 2.5 körs helt i molnet direkt i webbläsaren.' },
+      { q: 'Hur sparar jag upp till 70% krediter?', a: 'Testa utkast i 2.5 Flash/Lite först och rendera slutversionen i 2.5 Pro 1080p.' },
+    ],
+  },
+  uk: {
+    'image-to-video': [
+      { q: 'Скільки референсних фото підтримує Seedance 2.5?', a: 'Seedance 2.5 Pro підтримує до 30 зображень @Image (≤30 МБ кожне) у межах 50 файлів, а 2.5 Flash — до 10.' },
+      { q: 'Як уникнути спотворення обличчя чи написів на товарі?', a: 'Завантажте чітке фронтальне фото як @Image1, оберіть 2.5 Pro 1080p і плавний рух камери.' },
+    ],
+    'video-editor': [
+      { q: 'Чи зберігає локальний Edit рух камери оригіналу?', a: 'Так, зафіксуйте @Video1 і вкажіть лише елемент, який потрібно замінити.' },
+      { q: 'До якої тривалості можна подовжити відео через Extend?', a: 'Кліп можна безшовно продовжити з останнього кадру до 30 секунд.' },
+    ],
+    'ai-voice-lip-sync': [
+      { q: 'Скільки мов підтримує ліпсинк у Seedance 2.5?', a: 'Понад 10 мов із синхронними діалогами, SFX і музикою за один прохід.' },
+      { q: 'Як зафіксувати голос персонажа між сценами?', a: 'Завантажте чистий 5–10-секундний семпл голосу як @Audio1 і повторюйте його в кожному кадрі.' },
+    ],
+    'free-online': [
+      { q: 'Чи потрібно завантажувати програму або мати локальну GPU?', a: 'Ні, Seedance 2.5 працює повністю в хмарі прямо в браузері.' },
+      { q: 'Як зекономити до 70% безкоштовних кредитів?', a: 'Тестуйте чернетки на 2.5 Flash/Lite, а фінальний 1080p рендер запускайте на 2.5 Pro.' },
+    ],
+  },
+  ro: {
+    'image-to-video': [
+      { q: 'Câte imagini de referință acceptă Seedance 2.5?', a: 'Seedance 2.5 Pro acceptă până la 30 de imagini @Image (≤30 MB fiecare) în limita de 50 de fișiere; 2.5 Flash până la 10.' },
+      { q: 'Cum evit distorsionarea fețelor sau a etichetelor?', a: 'Încarcă o fotografie frontală clară ca @Image1, alege 2.5 Pro 1080p și mișcare lentă a camerei.' },
+    ],
+    'video-editor': [
+      { q: 'Editarea locală (Edit) păstrează mișcarea originală a camerei?', a: 'Da, menționează @Video1 și specifică doar elementul care trebuie înlocuit.' },
+      { q: 'Până la cât pot extinde un clip cu Extend?', a: 'Poți extinde lin scena din ultimul cadru până la 30 de secunde continue.' },
+    ],
+    'ai-voice-lip-sync': [
+      { q: 'Câte limbi acceptă lip-sync-ul Seedance 2.5?', a: 'Peste 10 limbi cu dialog sincronizat, SFX și muzică generate într-o singură trecere.' },
+      { q: 'Cum păstrez vocea personajului consecventă între cadre?', a: 'Încarcă un eșantion vocal curat de 5–10s ca @Audio1 și reutilizează-l în fiecare scenă.' },
+    ],
+    'free-online': [
+      { q: 'Trebuie să descarc un program sau să am GPU local?', a: 'Nu, Seedance 2.5 rulează 100% în cloud direct în browser.' },
+      { q: 'Cum economisesc până la 70% din creditele gratuite?', a: 'Testează ciornele în 2.5 Flash/Lite și randează versiunea finală 1080p în 2.5 Pro.' },
+    ],
+  },
+};
+
 export function getLocalizedToolMeta(slug: Wave1ToolSlug, lang: string): LocalizedToolMeta {
   const direct = LOCALIZED_TOOL_META[slug][lang];
   if (direct) return direct;
@@ -982,7 +1359,7 @@ export function getLocalizedToolMeta(slug: Wave1ToolSlug, lang: string): Localiz
   if (extra) {
     return {
       ...extra,
-      faqs: LOCALIZED_TOOL_META[slug].en.faqs,
+      faqs: extraLocaleFaqs[lang]?.[slug] ?? LOCALIZED_TOOL_META[slug].en.faqs,
     };
   }
   return LOCALIZED_TOOL_META[slug].en;

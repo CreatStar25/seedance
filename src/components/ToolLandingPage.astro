@@ -205,8 +205,8 @@ const isRtl = ['ar', 'fa'].includes(lang);
                   sizes="(max-width: 1024px) 100vw, 42vw"
                 />
                 <div class="px-5 py-3.5 bg-gray-900 text-gray-200 flex items-center justify-between text-xs font-semibold">
-                  <span>Seedance 2.5 Studio · 1080p · 4–30s</span>
-                  <span class="text-emerald-400 font-bold">● Live Online</span>
+                  <span>Seedance 2.5 · 1080p · 4–30s</span>
+                  <span class="text-emerald-400 font-bold">● {tool.meta.navLabel}</span>
                 </div>
               </div>
             </div>
@@ -462,8 +462,8 @@ const isRtl = ['ar', 'fa'].includes(lang);
                     class="group rounded-2xl border border-gray-200 bg-white p-6 shadow-sm hover:border-amber-400 hover:shadow-md transition-all flex flex-col justify-between"
                   >
                     <div>
-                      <span class="inline-block rounded-full bg-gray-100 px-2.5 py-0.5 text-[11px] font-bold uppercase tracking-wider text-gray-600 mb-3">
-                        {art.collection}
+                      <span class="inline-block rounded-full bg-gray-100 px-2.5 py-0.5 text-[11px] font-bold tracking-wider text-gray-600 mb-3">
+                        {art.collection === 'guide' ? (t.nav?.guide || 'Guide') : (t.nav?.blog || 'Blog')}
                       </span>
                       <h3 class="text-base font-extrabold text-gray-900 group-hover:text-amber-700 transition-colors mb-2 leading-snug">
                         {art.title}

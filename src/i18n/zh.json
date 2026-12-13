@@ -280,9 +280,9 @@
   },
   "footer": {
     "brand": {
-      "title": "Seedance 2.0",
-      "intro": "统一的多模态AI视频生成平台。为创作者提供导演级控制和电影级画质。",
-      "email": "starwk@gmx.com"
+      "title": "Seedance 2.5",
+      "intro": "Seedance 2.5（即梦 Seedance 2.5 / 2.0）多模态 AI 视频生成与创作指南站，覆盖文生视频、图生视频（30 张 @Image 参考）、原生音频与多语种对口型、视频局部编辑（Edit）与 30 秒无缝续写（Extend）。浏览器在线免安装体验 2.5 Pro / Flash / Lite 全系列模型，获取高成功率提示词模板与商业短片实战教程。",
+      "email": "seedance@limaxai.com"
     },
     "ai_tools": {
       "title": "AI 工具",
