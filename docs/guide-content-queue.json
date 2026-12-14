@@ -18,8 +18,8 @@
       "secondaryKeywords": ["seedance video edit tutorial", "seedance extend 30s guide", "@Video1 局部换装"],
       "angle": "实操演示如何使用 @Video1 执行原位局部编辑（换装/换背景/换道具/重配音效）以及尾帧无缝续写至 30 秒。",
       "isPillar": true,
-      "status": "pending",
-      "completedAt": null
+      "status": "done",
+      "completedAt": "2026-12-14"
     },
     {
       "slug": "seedance-2-5-native-audio-lip-sync-tutorial",

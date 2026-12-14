@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+  <rect width="960" height="400" rx="20" fill="#f8fafc" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="44" y="48" fill="#0f172a" font-size="22" font-weight="800">@Video1 原位局部编辑流程（Edit Mode）</text>
+  <text x="44" y="74" fill="#64748b" font-size="14">保持原视频动作、机位与时长（duration = -1），仅替换指定服装、道具、背景或音效</text>
+
+  <!-- Step Card 1 -->
+  <rect x="44" y="106" width="240" height="226" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <circle cx="72" cy="136" r="14" fill="#f59e0b"/>
+  <text x="72" y="141" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="800">1</text>
+  <text x="96" y="141" fill="#0f172a" font-size="15" font-weight="700">挂载原片与目标参考</text>
+  <rect x="64" y="162" width="200" height="82" rx="10" fill="#fef3c7"/>
+  <text x="164" y="196" text-anchor="middle" fill="#92400e" font-size="15" font-weight="800">@Video1 + @Image1</text>
+  <text x="164" y="220" text-anchor="middle" fill="#b45309" font-size="12">原视频（2–30s）+ 替换参考图</text>
+  <text x="64" y="274" fill="#475569" font-size="12">• 最多支持 10 段 @Video</text>
+  <text x="64" y="296" fill="#475569" font-size="12">• 可叠加 @Audio1 重配音效</text>
+  <text x="64" y="318" fill="#475569" font-size="12">• 继承原片画幅比例与帧率</text>
+
+  <!-- Arrow 1 -->
+  <path d="M292 218 L326 218" stroke="#f59e0b" stroke-width="3" stroke-linecap="round"/>
+  <polygon points="324,210 340,218 324,226" fill="#f59e0b"/>
+
+  <!-- Step Card 2 -->
+  <rect x="348" y="106" width="268" height="226" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <circle cx="376" cy="136" r="14" fill="#0ea5e9"/>
+  <text x="376" y="141" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="800">2</text>
+  <text x="400" y="141" fill="#0f172a" font-size="15" font-weight="700">编写「保留 + 单一修改」</text>
+  <rect x="368" y="162" width="228" height="96" rx="10" fill="#0f172a"/>
+  <text x="382" y="188" fill="#38bdf8" font-size="12" font-family="ui-monospace, monospace">严格保留 @Video1 人物脸部、</text>
+  <text x="382" y="210" fill="#38bdf8" font-size="12" font-family="ui-monospace, monospace">动作走位与镜头运镜不变；</text>
+  <text x="382" y="232" fill="#fbbf24" font-size="12" font-family="ui-monospace, monospace">仅将外套替换为 @Image1 银色夹克。</text>
+  <text x="368" y="286" fill="#475569" font-size="12">• 先列保留项，再写单一改动</text>
+  <text x="368" y="308" fill="#475569" font-size="12">• 避免同时改服装+背景+运镜</text>
+
+  <!-- Arrow 2 -->
+  <path d="M624 218 L658 218" stroke="#0ea5e9" stroke-width="3" stroke-linecap="round"/>
+  <polygon points="656,210 672,218 656,226" fill="#0ea5e9"/>
+
+  <!-- Step Card 3 -->
+  <rect x="680" y="106" width="236" height="226" rx="16" fill="#0f172a"/>
+  <circle cx="708" cy="136" r="14" fill="#10b981"/>
+  <text x="708" y="141" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="800">3</text>
+  <text x="732" y="141" fill="#f8fafc" font-size="15" font-weight="700">原位输出 1080p 成片</text>
+  <rect x="700" y="162" width="196" height="82" rx="10" fill="#1e293b" stroke="#334155"/>
+  <text x="798" y="196" text-anchor="middle" fill="#34d399" font-size="15" font-weight="800">Edit Mode</text>
+  <text x="798" y="220" text-anchor="middle" fill="#cbd5e1" font-size="12">时长锁定原片（duration = -1）</text>
+  <text x="700" y="274" fill="#cbd5e1" font-size="12">• 光影边缘自动与原片融合</text>
+  <text x="700" y="296" fill="#cbd5e1" font-size="12">• 原生音画同步，不破坏口型</text>
+  <text x="700" y="318" fill="#cbd5e1" font-size="12">• 局部返修无需整段重抽</text>
+
+  <text x="44" y="370" fill="#64748b" font-size="12">提示：在 50 个全模态参考上限内，Seedance 2.5 支持最多 30 张 @Image + 10 段 @Video + 10 段 @Audio 协同编辑。</text>
+</svg>

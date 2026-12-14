@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+  <rect width="960" height="400" rx="20" fill="#f8fafc" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="44" y="48" fill="#0f172a" font-size="22" font-weight="800">尾帧无缝续写至 30 秒时间轴（Extend Mode）</text>
+  <text x="44" y="74" fill="#64748b" font-size="14">支持向前或向后延展 4–30 秒新镜头，自动继承角色造型、声场环境与光线色温</text>
+
+  <!-- Timeline Bar -->
+  <rect x="44" y="108" width="872" height="106" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <!-- Source Clip -->
+  <rect x="64" y="128" width="250" height="66" rx="10" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.5"/>
+  <text x="189" y="156" text-anchor="middle" fill="#075985" font-size="15" font-weight="800">@Video1 原片（2–15s）</text>
+  <text x="189" y="178" text-anchor="middle" fill="#0369a1" font-size="12">锁定角色、服饰与环境基准</text>
+
+  <!-- Seam Marker -->
+  <rect x="322" y="124" width="12" height="74" rx="4" fill="#f59e0b"/>
+  <text x="328" y="118" text-anchor="middle" fill="#b45309" font-size="11" font-weight="700">衔接帧</text>
+
+  <!-- Extend Round 1 -->
+  <rect x="342" y="128" width="272" height="66" rx="10" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+  <text x="478" y="156" text-anchor="middle" fill="#166534" font-size="15" font-weight="800">① 首次续写（+4–15s）</text>
+  <text x="478" y="178" text-anchor="middle" fill="#15803d" font-size="12">动作顺延 + 新景别推进</text>
+
+  <!-- Arrow -->
+  <path d="M622 161 L648 161" stroke="#16a34a" stroke-width="3" stroke-linecap="round"/>
+  <polygon points="646,154 660,161 646,168" fill="#16a34a"/>
+
+  <!-- Extend Round 2 -->
+  <rect x="668" y="128" width="228" height="66" rx="10" fill="#0f172a"/>
+  <text x="782" y="156" text-anchor="middle" fill="#34d399" font-size="15" font-weight="800">② 多轮续写至 30s</text>
+  <text x="782" y="178" text-anchor="middle" fill="#cbd5e1" font-size="12">单次可设 4–30 秒延展时长</text>
+
+  <!-- 3 Action Cards -->
+  <rect x="44" y="236" width="278" height="106" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <circle cx="70" cy="264" r="13" fill="#f59e0b"/>
+  <text x="70" y="269" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="800">1</text>
+  <text x="92" y="269" fill="#0f172a" font-size="14" font-weight="700">选定续写方向</text>
+  <text x="62" y="296" fill="#475569" font-size="12">• 向后续写（Forward）：承接尾帧动作</text>
+  <text x="62" y="318" fill="#475569" font-size="12">• 向前补全（Backward）：补足入画前摇</text>
+
+  <rect x="341" y="236" width="278" height="106" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <circle cx="367" cy="264" r="13" fill="#0ea5e9"/>
+  <text x="367" y="269" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="800">2</text>
+  <text x="389" y="269" fill="#0f172a" font-size="14" font-weight="700">写清衔接动作与音效</text>
+  <text x="359" y="296" fill="#475569" font-size="12">• 用「紧接 @Video1 尾帧…」开头</text>
+  <text x="359" y="318" fill="#475569" font-size="12">• 同步延续环境音与背景色调</text>
+
+  <rect x="638" y="236" width="278" height="106" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <circle cx="664" cy="264" r="13" fill="#10b981"/>
+  <text x="664" y="269" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="800">3</text>
+  <text x="686" y="269" fill="#0f172a" font-size="14" font-weight="700">防跳色与省积分技巧</text>
+  <text x="656" y="296" fill="#475569" font-size="12">• 附上 @Image1 角色锚点防漂移</text>
+  <text x="656" y="318" fill="#475569" font-size="12">• 续写段同样先用 2.5 Flash 试跑</text>
+
+  <text x="44" y="374" fill="#64748b" font-size="12">注：若仅需单段 30 秒内连贯分镜，也可直接在 Seedance 2.5 Pro 一次性生成，再用 Extend 接力扩展。</text>
+</svg>

@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-13T08:30:43.281Z",
+  "generatedAt": "2026-12-14T01:06:03.258Z",
   "policyVersion": 2,
   "summary": {
-    "total": 965,
-    "indexable": 937,
+    "total": 981,
+    "indexable": 953,
     "noindex": 28
   },
   "entries": {
@@ -497,6 +497,16 @@
         "substantialParagraphs": 12
       }
     },
+    "blog/de/seedance-2-5-vs-google-veo-3-comparison": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 1237,
+        "characters": 7573,
+        "headings": 12,
+        "substantialParagraphs": 24
+      }
+    },
     "blog/de/seedance2-ai-video-generator-guide": {
       "indexable": true,
       "reasons": [],
@@ -765,6 +775,16 @@
         "characters": 4797,
         "headings": 10,
         "substantialParagraphs": 18
+      }
+    },
+    "blog/en/seedance-2-5-vs-google-veo-3-comparison": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 1412,
+        "characters": 7576,
+        "headings": 12,
+        "substantialParagraphs": 22
       }
     },
     "blog/en/seedance-2-5-vs-kling-ai-comparison": {
@@ -1045,6 +1065,16 @@
         "characters": 2644,
         "headings": 10,
         "substantialParagraphs": 12
+      }
+    },
+    "blog/es/seedance-2-5-vs-google-veo-3-comparison": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 1452,
+        "characters": 7555,
+        "headings": 12,
+        "substantialParagraphs": 23
       }
     },
     "blog/es/seedance2-ai-video-generator-guide": {
@@ -1587,6 +1617,16 @@
         "characters": 2448,
         "headings": 10,
         "substantialParagraphs": 12
+      }
+    },
+    "blog/fr/seedance-2-5-vs-google-veo-3-comparison": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 1398,
+        "characters": 7447,
+        "headings": 12,
+        "substantialParagraphs": 24
       }
     },
     "blog/fr/seedance2-ai-video-generator-guide": {
@@ -2673,6 +2713,16 @@
         "substantialParagraphs": 16
       }
     },
+    "blog/ja/seedance-2-5-vs-google-veo-3-comparison": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 1654,
+        "characters": 4131,
+        "headings": 12,
+        "substantialParagraphs": 23
+      }
+    },
     "blog/ja/seedance2-ai-video-generator-guide": {
       "indexable": true,
       "reasons": [],
@@ -2941,6 +2991,16 @@
         "characters": 1555,
         "headings": 10,
         "substantialParagraphs": 18
+      }
+    },
+    "blog/ko/seedance-2-5-vs-google-veo-3-comparison": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 1226,
+        "characters": 3899,
+        "headings": 12,
+        "substantialParagraphs": 24
       }
     },
     "blog/ko/seedance2-ai-video-generator-guide": {
@@ -6197,6 +6257,16 @@
         "substantialParagraphs": 20
       }
     },
+    "blog/zh-cn/seedance-2-5-vs-google-veo-3-comparison": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 1676,
+        "characters": 3575,
+        "headings": 12,
+        "substantialParagraphs": 21
+      }
+    },
     "blog/zh-cn/seedance-2-5-vs-kling-ai-comparison": {
       "indexable": true,
       "reasons": [],
@@ -6475,6 +6545,16 @@
         "characters": 1876,
         "headings": 10,
         "substantialParagraphs": 19
+      }
+    },
+    "blog/zh-tw/seedance-2-5-vs-google-veo-3-comparison": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 1593,
+        "characters": 3539,
+        "headings": 12,
+        "substantialParagraphs": 21
       }
     },
     "blog/zh-tw/seedance-2-5-vs-kling-ai-comparison": {
@@ -6777,6 +6857,16 @@
         "substantialParagraphs": 10
       }
     },
+    "guide/de/seedance-2-5-video-edit-and-extend-tutorial": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 1119,
+        "characters": 6848,
+        "headings": 16,
+        "substantialParagraphs": 24
+      }
+    },
     "guide/de/seedance2-batch-object-generation-tips": {
       "indexable": true,
       "reasons": [],
@@ -6917,6 +7007,16 @@
         "substantialParagraphs": 17
       }
     },
+    "guide/en/seedance-2-5-video-edit-and-extend-tutorial": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 1045,
+        "characters": 5487,
+        "headings": 15,
+        "substantialParagraphs": 19
+      }
+    },
     "guide/en/seedance2-batch-object-generation-tips": {
       "indexable": true,
       "reasons": [],
@@ -7045,6 +7145,16 @@
         "characters": 1749,
         "headings": 5,
         "substantialParagraphs": 11
+      }
+    },
+    "guide/es/seedance-2-5-video-edit-and-extend-tutorial": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 1251,
+        "characters": 6587,
+        "headings": 15,
+        "substantialParagraphs": 23
       }
     },
     "guide/es/seedance2-batch-object-generation-tips": {
@@ -7311,6 +7421,16 @@
         "characters": 1585,
         "headings": 5,
         "substantialParagraphs": 10
+      }
+    },
+    "guide/fr/seedance-2-5-video-edit-and-extend-tutorial": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 1188,
+        "characters": 6334,
+        "headings": 15,
+        "substantialParagraphs": 23
       }
     },
     "guide/fr/seedance2-batch-object-generation-tips": {
@@ -7823,6 +7943,16 @@
         "substantialParagraphs": 12
       }
     },
+    "guide/ja/seedance-2-5-video-edit-and-extend-tutorial": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 1403,
+        "characters": 3161,
+        "headings": 15,
+        "substantialParagraphs": 23
+      }
+    },
     "guide/ja/seedance2-batch-object-generation-tips": {
       "indexable": true,
       "reasons": [],
@@ -7951,6 +8081,16 @@
         "characters": 1100,
         "headings": 5,
         "substantialParagraphs": 12
+      }
+    },
+    "guide/ko/seedance-2-5-video-edit-and-extend-tutorial": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 985,
+        "characters": 2884,
+        "headings": 15,
+        "substantialParagraphs": 23
       }
     },
     "guide/ko/seedance2-batch-object-generation-tips": {
@@ -9553,6 +9693,16 @@
         "substantialParagraphs": 18
       }
     },
+    "guide/zh-cn/seedance-2-5-video-edit-and-extend-tutorial": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 1344,
+        "characters": 2601,
+        "headings": 15,
+        "substantialParagraphs": 20
+      }
+    },
     "guide/zh-cn/seedance2-batch-object-generation-tips": {
       "indexable": true,
       "reasons": [],
@@ -9691,6 +9841,16 @@
         "characters": 1348,
         "headings": 6,
         "substantialParagraphs": 15
+      }
+    },
+    "guide/zh-tw/seedance-2-5-video-edit-and-extend-tutorial": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 1303,
+        "characters": 2601,
+        "headings": 15,
+        "substantialParagraphs": 20
       }
     },
     "guide/zh-tw/seedance2-batch-object-generation-tips": {
