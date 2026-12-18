@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bgAcc2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="400" rx="20" fill="url(#bgAcc2)"/>
+  <text x="48" y="50" fill="#f8fafc" font-size="22" font-weight="800">Official Seedance 2.5 Entry Matrix &amp; Free-Credit Flow</text>
+  <text x="48" y="76" fill="#94a3b8" font-size="13">Matching region, workflow, and Flash-to-Pro tiering to maximize free starter credits</text>
+
+  <!-- Card 1 -->
+  <rect x="48" y="106" width="204" height="236" rx="14" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="66" y="136" fill="#fbbf24" font-size="15" font-weight="800">Jimeng AI (Mainland)</text>
+  <text x="66" y="162" fill="#e2e8f0" font-size="12" font-weight="700">Best for: China Creators</text>
+  <text x="66" y="188" fill="#94a3b8" font-size="12">Direct Chinese UI</text>
+  <text x="66" y="210" fill="#94a3b8" font-size="12">Fastest new model rollout</text>
+  <text x="66" y="232" fill="#94a3b8" font-size="12">Douyin / ByteDance login</text>
+  <text x="66" y="254" fill="#94a3b8" font-size="12">Daily free check-in credits</text>
+  <rect x="66" y="280" width="168" height="36" rx="8" fill="#0f172a"/>
+  <text x="78" y="302" fill="#fbbf24" font-size="12" font-weight="700">Web + Official App</text>
+
+  <!-- Card 2 -->
+  <rect x="268" y="106" width="204" height="236" rx="14" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="286" y="136" fill="#38bdf8" font-size="15" font-weight="800">Dreamina (Global)</text>
+  <text x="286" y="162" fill="#e2e8f0" font-size="12" font-weight="700">Best for: Global Teams</text>
+  <text x="286" y="188" fill="#94a3b8" font-size="12">CapCut ecosystem portal</text>
+  <text x="286" y="210" fill="#94a3b8" font-size="12">10+ language lip-sync</text>
+  <text x="286" y="232" fill="#94a3b8" font-size="12">Global payment support</text>
+  <text x="286" y="254" fill="#94a3b8" font-size="12">Free daily starter credits</text>
+  <rect x="286" y="280" width="168" height="36" rx="8" fill="#0f172a"/>
+  <text x="298" y="302" fill="#38bdf8" font-size="12" font-weight="700">Browser Workspace</text>
+
+  <!-- Card 3 -->
+  <rect x="488" y="106" width="204" height="236" rx="14" fill="#1e293b" stroke="#c084fc" stroke-width="1.5"/>
+  <text x="506" y="136" fill="#c084fc" font-size="15" font-weight="800">Seedance22 Studio</text>
+  <text x="506" y="162" fill="#e2e8f0" font-size="12" font-weight="700">Best for: Fast Onboarding</text>
+  <text x="506" y="188" fill="#94a3b8" font-size="12">Direct Seedance 2.5 presets</text>
+  <text x="506" y="210" fill="#94a3b8" font-size="12">24-language guides &amp; UI</text>
+  <text x="506" y="232" fill="#94a3b8" font-size="12">Flash draft -&gt; Pro master</text>
+  <text x="506" y="254" fill="#94a3b8" font-size="12">Zero local GPU needed</text>
+  <rect x="506" y="280" width="168" height="36" rx="8" fill="#0f172a"/>
+  <text x="518" y="302" fill="#c084fc" font-size="12" font-weight="700">Instant Web Studio</text>
+
+  <!-- Card 4 -->
+  <rect x="708" y="106" width="204" height="236" rx="14" fill="#1e293b" stroke="#34d399" stroke-width="1.5"/>
+  <text x="726" y="136" fill="#34d399" font-size="15" font-weight="800">Volcano / BytePlus</text>
+  <text x="726" y="162" fill="#e2e8f0" font-size="12" font-weight="700">Best for: Developers</text>
+  <text x="726" y="188" fill="#94a3b8" font-size="12">Enterprise ModelArk API</text>
+  <text x="726" y="210" fill="#94a3b8" font-size="12">Batch pipeline integration</text>
+  <text x="726" y="232" fill="#94a3b8" font-size="12">Webhook async callbacks</text>
+  <text x="726" y="254" fill="#94a3b8" font-size="12">Pay-as-you-go billing</text>
+  <rect x="726" y="280" width="168" height="36" rx="8" fill="#0f172a"/>
+  <text x="738" y="302" fill="#34d399" font-size="12" font-weight="700">REST / SDK Endpoint</text>
+
+  <text x="48" y="374" fill="#64748b" font-size="12">Tip: Validate prompts in 2.5 Flash (480p/720p) before spending Pro credits on 1080p/4K finals.</text>
+</svg>

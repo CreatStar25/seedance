@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bgAcc1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="400" rx="20" fill="url(#bgAcc1)"/>
+  <text x="48" y="50" fill="#f8fafc" font-size="22" font-weight="800">Official Seedance 2.5 Access vs. Fake Download Scams</text>
+  <text x="48" y="76" fill="#94a3b8" font-size="13">How to verify legitimate ByteDance web portals and avoid malicious cracked EXE / APK traps</text>
+
+  <!-- Safe Column -->
+  <rect x="48" y="104" width="420" height="248" rx="16" fill="#0f172a" stroke="#10b981" stroke-width="1.5"/>
+  <rect x="68" y="124" width="12" height="12" rx="3" fill="#34d399"/>
+  <text x="90" y="135" fill="#34d399" font-size="16" font-weight="800">Verified Official Access (Safe)</text>
+
+  <rect x="68" y="154" width="380" height="42" rx="8" fill="#1e293b"/>
+  <text x="84" y="172" fill="#f8fafc" font-size="13" font-weight="700">100% Browser &amp; Cloud API Native</text>
+  <text x="84" y="188" fill="#94a3b8" font-size="12">Dreamina / Jimeng / Seedance22 Web / BytePlus API</text>
+
+  <rect x="68" y="206" width="380" height="42" rx="8" fill="#1e293b"/>
+  <text x="84" y="224" fill="#f8fafc" font-size="13" font-weight="700">Transparent Free Starter Credits</text>
+  <text x="84" y="240" fill="#94a3b8" font-size="12">Standard daily / signup trial allotments via HTTPS login</text>
+
+  <rect x="68" y="258" width="380" height="42" rx="8" fill="#1e293b"/>
+  <text x="84" y="276" fill="#f8fafc" font-size="13" font-weight="700">Zero Desktop Installers Required</text>
+  <text x="84" y="292" fill="#94a3b8" font-size="12">GPU inference runs remotely on ByteDance cloud clusters</text>
+
+  <text x="68" y="330" fill="#34d399" font-size="12" font-weight="700">Verify HTTPS domain before signing in</text>
+
+  <!-- Scam Column -->
+  <rect x="492" y="104" width="420" height="248" rx="16" fill="#0f172a" stroke="#ef4444" stroke-width="1.5"/>
+  <rect x="512" y="124" width="12" height="12" rx="3" fill="#f87171"/>
+  <text x="534" y="135" fill="#f87171" font-size="16" font-weight="800">High-Risk Fake Downloads (Scam)</text>
+
+  <rect x="512" y="154" width="380" height="42" rx="8" fill="#1e293b"/>
+  <text x="528" y="172" fill="#f8fafc" font-size="13" font-weight="700">"Seedance 2.5 Cracked .EXE / .MSI / .APK"</text>
+  <text x="528" y="188" fill="#fca5a5" font-size="12">Carries infostealers, trojans &amp; wallet drainers</text>
+
+  <rect x="512" y="206" width="380" height="42" rx="8" fill="#1e293b"/>
+  <text x="528" y="224" fill="#f8fafc" font-size="13" font-weight="700">"Unlimited Free Credit Generator"</text>
+  <text x="528" y="240" fill="#fca5a5" font-size="12">Phishing traps designed to steal cookies &amp; passwords</text>
+
+  <rect x="512" y="258" width="380" height="42" rx="8" fill="#1e293b"/>
+  <text x="528" y="276" fill="#f8fafc" font-size="13" font-weight="700">Lookalike Typosquatting Domains</text>
+  <text x="528" y="292" fill="#fca5a5" font-size="12">Misspelled URLs bundling fake desktop ZIP archives</text>
+
+  <text x="512" y="330" fill="#f87171" font-size="12" font-weight="700">Never run third-party executables for Seedance 2.5</text>
+
+  <text x="48" y="380" fill="#64748b" font-size="12">Source: ByteDance Seed security advisories &amp; Seedance22 editorial verification (2026).</text>
+</svg>

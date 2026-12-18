@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-18T02:04:15.934Z",
+  "generatedAt": "2026-12-18T02:09:37.563Z",
   "policyVersion": 2,
   "summary": {
-    "total": 1009,
-    "indexable": 981,
+    "total": 1015,
+    "indexable": 987,
     "noindex": 28
   },
   "entries": {
@@ -481,8 +481,8 @@
       "indexable": true,
       "reasons": [],
       "metrics": {
-        "words": 930,
-        "characters": 5754,
+        "words": 1333,
+        "characters": 8272,
         "headings": 15,
         "substantialParagraphs": 22
       }
@@ -757,6 +757,16 @@
         "substantialParagraphs": 15
       }
     },
+    "blog/en/seedance-2-5-30-second-one-take-filmmaking": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 1098,
+        "characters": 5852,
+        "headings": 11,
+        "substantialParagraphs": 19
+      }
+    },
     "blog/en/seedance-2-5-launch-30s-50-assets-preview": {
       "indexable": true,
       "reasons": [],
@@ -771,10 +781,20 @@
       "indexable": true,
       "reasons": [],
       "metrics": {
-        "words": 1020,
-        "characters": 5666,
+        "words": 1240,
+        "characters": 6942,
         "headings": 15,
         "substantialParagraphs": 23
+      }
+    },
+    "blog/en/seedance-2-5-pro-flash-lite-benchmark-guide": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 1228,
+        "characters": 6389,
+        "headings": 13,
+        "substantialParagraphs": 21
       }
     },
     "blog/en/seedance-2-5-version-update-use-cases": {
@@ -1643,8 +1663,8 @@
       "indexable": true,
       "reasons": [],
       "metrics": {
-        "words": 1089,
-        "characters": 6175,
+        "words": 1157,
+        "characters": 6570,
         "headings": 15,
         "substantialParagraphs": 24
       }
@@ -6297,6 +6317,16 @@
         "substantialParagraphs": 16
       }
     },
+    "blog/zh-cn/seedance-2-5-30-second-one-take-filmmaking": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 1257,
+        "characters": 2358,
+        "headings": 11,
+        "substantialParagraphs": 18
+      }
+    },
     "blog/zh-cn/seedance-2-5-launch-30s-50-assets-preview": {
       "indexable": true,
       "reasons": [],
@@ -6311,10 +6341,20 @@
       "indexable": true,
       "reasons": [],
       "metrics": {
-        "words": 1311,
-        "characters": 2649,
+        "words": 1401,
+        "characters": 2814,
         "headings": 15,
         "substantialParagraphs": 23
+      }
+    },
+    "blog/zh-cn/seedance-2-5-pro-flash-lite-benchmark-guide": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 1482,
+        "characters": 2956,
+        "headings": 13,
+        "substantialParagraphs": 21
       }
     },
     "blog/zh-cn/seedance-2-5-version-update-use-cases": {
@@ -6607,6 +6647,16 @@
         "substantialParagraphs": 9
       }
     },
+    "blog/zh-tw/seedance-2-5-30-second-one-take-filmmaking": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 1204,
+        "characters": 2348,
+        "headings": 11,
+        "substantialParagraphs": 18
+      }
+    },
     "blog/zh-tw/seedance-2-5-launch-30s-50-assets-preview": {
       "indexable": true,
       "reasons": [],
@@ -6621,10 +6671,20 @@
       "indexable": true,
       "reasons": [],
       "metrics": {
-        "words": 1232,
-        "characters": 2662,
+        "words": 1318,
+        "characters": 2828,
         "headings": 15,
         "substantialParagraphs": 23
+      }
+    },
+    "blog/zh-tw/seedance-2-5-pro-flash-lite-benchmark-guide": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 1426,
+        "characters": 2960,
+        "headings": 13,
+        "substantialParagraphs": 21
       }
     },
     "blog/zh-tw/seedance-2-5-version-update-use-cases": {
@@ -7112,19 +7172,19 @@
       "reasons": [],
       "metrics": {
         "words": 896,
-        "characters": 4637,
-        "headings": 10,
-        "substantialParagraphs": 39
+        "characters": 4582,
+        "headings": 9,
+        "substantialParagraphs": 16
       }
     },
     "guide/en/seedance-2-5-first-last-frame-transition-guide": {
       "indexable": true,
       "reasons": [],
       "metrics": {
-        "words": 1129,
-        "characters": 5972,
-        "headings": 11,
-        "substantialParagraphs": 22
+        "words": 1026,
+        "characters": 5549,
+        "headings": 9,
+        "substantialParagraphs": 15
       }
     },
     "guide/en/seedance-2-5-image-to-video-step-by-step-guide": {
@@ -7161,10 +7221,10 @@
       "indexable": true,
       "reasons": [],
       "metrics": {
-        "words": 1049,
-        "characters": 5484,
-        "headings": 10,
-        "substantialParagraphs": 21
+        "words": 1079,
+        "characters": 5677,
+        "headings": 14,
+        "substantialParagraphs": 18
       }
     },
     "guide/en/seedance-2-5-video-edit-and-extend-tutorial": {
@@ -9877,20 +9937,20 @@
       "indexable": true,
       "reasons": [],
       "metrics": {
-        "words": 1083,
-        "characters": 2110,
-        "headings": 10,
-        "substantialParagraphs": 34
+        "words": 1012,
+        "characters": 1892,
+        "headings": 9,
+        "substantialParagraphs": 15
       }
     },
     "guide/zh-cn/seedance-2-5-first-last-frame-transition-guide": {
       "indexable": true,
       "reasons": [],
       "metrics": {
-        "words": 1124,
-        "characters": 2138,
-        "headings": 10,
-        "substantialParagraphs": 17
+        "words": 1125,
+        "characters": 2130,
+        "headings": 9,
+        "substantialParagraphs": 14
       }
     },
     "guide/zh-cn/seedance-2-5-image-to-video-step-by-step-guide": {
@@ -9927,9 +9987,9 @@
       "indexable": true,
       "reasons": [],
       "metrics": {
-        "words": 1162,
-        "characters": 2169,
-        "headings": 9,
+        "words": 1125,
+        "characters": 2116,
+        "headings": 14,
         "substantialParagraphs": 18
       }
     },
@@ -10067,20 +10127,20 @@
       "indexable": true,
       "reasons": [],
       "metrics": {
-        "words": 1048,
-        "characters": 2109,
-        "headings": 10,
-        "substantialParagraphs": 34
+        "words": 975,
+        "characters": 1887,
+        "headings": 9,
+        "substantialParagraphs": 15
       }
     },
     "guide/zh-tw/seedance-2-5-first-last-frame-transition-guide": {
       "indexable": true,
       "reasons": [],
       "metrics": {
-        "words": 1084,
-        "characters": 2139,
-        "headings": 10,
-        "substantialParagraphs": 17
+        "words": 1079,
+        "characters": 2122,
+        "headings": 9,
+        "substantialParagraphs": 14
       }
     },
     "guide/zh-tw/seedance-2-5-image-to-video-step-by-step-guide": {
@@ -10117,9 +10177,9 @@
       "indexable": true,
       "reasons": [],
       "metrics": {
-        "words": 1140,
-        "characters": 2176,
-        "headings": 9,
+        "words": 1085,
+        "characters": 2113,
+        "headings": 14,
         "substantialParagraphs": 18
       }
     },

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bgTier2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="360" rx="20" fill="url(#bgTier2)"/>
+  <text x="48" y="50" fill="#f8fafc" font-size="22" font-weight="800">Recommended 2-Stage Flash -&gt; Pro Production Split</text>
+  <text x="48" y="76" fill="#94a3b8" font-size="13">How commercial teams reserve Pro credits for locked shots while iterating rapidly in Flash</text>
+
+  <!-- Stage 1 -->
+  <rect x="48" y="108" width="260" height="190" rx="14" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="68" y="138" fill="#38bdf8" font-size="15" font-weight="800">Stage 1: Flash Exploration</text>
+  <text x="68" y="164" fill="#e2e8f0" font-size="13" font-weight="700">~70% of Generation Runs</text>
+  <text x="68" y="190" fill="#94a3b8" font-size="12">- Test camera path &amp; [0-10s] beats</text>
+  <text x="68" y="212" fill="#94a3b8" font-size="12">- Use 3-6 key @Image references</text>
+  <text x="68" y="234" fill="#94a3b8" font-size="12">- Check 480p / 720p pacing (~2x speed)</text>
+  <text x="68" y="274" fill="#38bdf8" font-size="12" font-weight="700">Low cost per variation</text>
+
+  <!-- Arrow -->
+  <line x1="316" y1="203" x2="348" y2="203" stroke="#64748b" stroke-width="2.5"/>
+  <polygon points="346,196 358,203 346,210" fill="#64748b"/>
+
+  <!-- Stage 2 -->
+  <rect x="362" y="108" width="260" height="190" rx="14" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="382" y="138" fill="#fbbf24" font-size="15" font-weight="800">Stage 2: Pro Mastering</text>
+  <text x="382" y="164" fill="#e2e8f0" font-size="13" font-weight="700">~25% of Generation Runs</text>
+  <text x="382" y="190" fill="#94a3b8" font-size="12">- Attach full 30 @Image + @Audio locks</text>
+  <text x="382" y="212" fill="#94a3b8" font-size="12">- Render 1080p / 4K final commercial</text>
+  <text x="382" y="234" fill="#94a3b8" font-size="12">- Verify fine label text &amp; lip-sync</text>
+  <text x="382" y="274" fill="#fbbf24" font-size="12" font-weight="700">Maximum visual &amp; audio fidelity</text>
+
+  <!-- Arrow -->
+  <line x1="630" y1="203" x2="662" y2="203" stroke="#64748b" stroke-width="2.5"/>
+  <polygon points="660,196 672,203 660,210" fill="#64748b"/>
+
+  <!-- Stage 3 -->
+  <rect x="676" y="108" width="236" height="190" rx="14" fill="#1e293b" stroke="#34d399" stroke-width="1.5"/>
+  <text x="696" y="138" fill="#34d399" font-size="15" font-weight="800">Stage 3: Targeted Edit</text>
+  <text x="696" y="164" fill="#e2e8f0" font-size="13" font-weight="700">~5% of Generation Runs</text>
+  <text x="696" y="190" fill="#94a3b8" font-size="12">- Swap jacket, prop, or audio</text>
+  <text x="696" y="212" fill="#94a3b8" font-size="12">- Keep approved camera intact</text>
+  <text x="696" y="234" fill="#94a3b8" font-size="12">- Extend tail up to 30s+ if needed</text>
+  <text x="696" y="274" fill="#34d399" font-size="12" font-weight="700">Avoids costly full re-rolls</text>
+
+  <text x="48" y="336" fill="#64748b" font-size="12">Result: Rapid creative exploration on Flash without paying Pro rates on unverified camera blocking.</text>
+</svg>

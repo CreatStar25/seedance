@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bgOne2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="360" rx="20" fill="url(#bgOne2)"/>
+  <text x="48" y="50" fill="#f8fafc" font-size="22" font-weight="800">Preventing Identity &amp; Spatial Drift Across 30s Takes</text>
+  <text x="48" y="76" fill="#94a3b8" font-size="13">How @Image, @Video, and @Audio anchors keep long continuous shots coherent</text>
+
+  <!-- Left: Without Anchors -->
+  <rect x="48" y="106" width="420" height="206" rx="14" fill="#1e293b" stroke="#ef4444" stroke-width="1.5"/>
+  <text x="68" y="136" fill="#f87171" font-size="15" font-weight="800">Unanchored Text-Only 30s Prompt</text>
+  <text x="68" y="166" fill="#cbd5e1" font-size="13">- Character face morphs after doorway turn</text>
+  <text x="68" y="192" fill="#cbd5e1" font-size="13">- Costume embroidery changes backstage -&gt; stage</text>
+  <text x="68" y="218" fill="#cbd5e1" font-size="13">- Camera speed stalls or whips unpredictably</text>
+  <text x="68" y="244" fill="#cbd5e1" font-size="13">- Overstuffed beats cram 6 actions into 10s</text>
+  <text x="68" y="286" fill="#f87171" font-size="12" font-weight="700">High re-roll waste on long shots</text>
+
+  <!-- Right: With Seedance 2.5 Anchors -->
+  <rect x="492" y="106" width="420" height="206" rx="14" fill="#1e293b" stroke="#10b981" stroke-width="1.5"/>
+  <text x="512" y="136" fill="#34d399" font-size="15" font-weight="800">Seedance 2.5 Anchored One-Take</text>
+  <text x="512" y="166" fill="#cbd5e1" font-size="13">- @Image1-4 lock face, headdress &amp; embroidery</text>
+  <text x="512" y="192" fill="#cbd5e1" font-size="13">- @Video1 guides corridor camera path &amp; speed</text>
+  <text x="512" y="218" fill="#cbd5e1" font-size="13">- @Audio1 drives music swell &amp; stage cue</text>
+  <text x="512" y="244" fill="#cbd5e1" font-size="13">- Max 1-2 camera verbs per 10s window</text>
+  <text x="512" y="286" fill="#34d399" font-size="12" font-weight="700">Consistent identity from 0s to 30s</text>
+
+  <text x="48" y="340" fill="#64748b" font-size="12">Best practice: Draft 30s choreography in 2.5 Flash first, then lock final 1080p/4K master in 2.5 Pro.</text>
+</svg>

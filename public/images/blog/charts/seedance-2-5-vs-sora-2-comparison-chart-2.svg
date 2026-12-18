@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 380" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bgSora2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="960" height="380" rx="20" fill="url(#bgSora2)"/>
+
+  <!-- Header -->
+  <text x="48" y="50" fill="#f8fafc" font-size="22" font-weight="800">Seedance 2.5 Commercial R2V &amp; Local Edit Pipeline</text>
+  <text x="48" y="76" fill="#94a3b8" font-size="13">Replacing retired Sora 2 workflows with White-Model / Green-Screen @Video + 2-Stage Rendering</text>
+
+  <!-- Step 1: Multimodal Inputs -->
+  <rect x="48" y="108" width="200" height="190" rx="14" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="66" y="138" fill="#38bdf8" font-size="15" font-weight="800">1. Multimodal Refs</text>
+  <rect x="66" y="156" width="164" height="36" rx="8" fill="#0f172a"/>
+  <text x="76" y="178" fill="#e2e8f0" font-size="12" font-weight="600">@Video1: Clay / Green</text>
+  <rect x="66" y="202" width="164" height="36" rx="8" fill="#0f172a"/>
+  <text x="76" y="224" fill="#e2e8f0" font-size="12" font-weight="600">@Image1-30: Cast &amp; SKU</text>
+  <rect x="66" y="248" width="164" height="36" rx="8" fill="#0f172a"/>
+  <text x="76" y="270" fill="#e2e8f0" font-size="12" font-weight="600">@Audio1-10: Voice / SFX</text>
+
+  <!-- Arrow 1 -> 2 -->
+  <line x1="256" y1="203" x2="288" y2="203" stroke="#64748b" stroke-width="2.5"/>
+  <polygon points="286,196 298,203 286,210" fill="#64748b"/>
+
+  <!-- Step 2: Flash Blocking -->
+  <rect x="302" y="108" width="190" height="190" rx="14" fill="#1e293b" stroke="#a855f7" stroke-width="1.5"/>
+  <text x="320" y="138" fill="#c084fc" font-size="15" font-weight="800">2. Flash Blocking</text>
+  <text x="320" y="166" fill="#e2e8f0" font-size="13" font-weight="600">Seedance 2.5 Flash</text>
+  <text x="320" y="190" fill="#94a3b8" font-size="12">~2x faster iteration</text>
+  <text x="320" y="212" fill="#94a3b8" font-size="12">480p / 720p drafts</text>
+  <text x="320" y="234" fill="#94a3b8" font-size="12">Verify 30s physics</text>
+  <text x="320" y="256" fill="#94a3b8" font-size="12">&amp; [0-10s] beats</text>
+  <text x="320" y="282" fill="#c084fc" font-size="12" font-weight="700">Low credit cost</text>
+
+  <!-- Arrow 2 -> 3 -->
+  <line x1="500" y1="203" x2="532" y2="203" stroke="#64748b" stroke-width="2.5"/>
+  <polygon points="530,196 542,203 530,210" fill="#64748b"/>
+
+  <!-- Step 3: Pro Render + Edit -->
+  <rect x="546" y="108" width="190" height="190" rx="14" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="564" y="138" fill="#fbbf24" font-size="15" font-weight="800">3. Pro &amp; Local Edit</text>
+  <text x="564" y="166" fill="#e2e8f0" font-size="13" font-weight="600">Seedance 2.5 Pro</text>
+  <text x="564" y="190" fill="#94a3b8" font-size="12">Native 1080p / 4K</text>
+  <text x="564" y="212" fill="#94a3b8" font-size="12">Swap wardrobe/props</text>
+  <text x="564" y="234" fill="#94a3b8" font-size="12">via in-place Edit</text>
+  <text x="564" y="256" fill="#94a3b8" font-size="12">Keep camera intact</text>
+  <text x="564" y="282" fill="#fbbf24" font-size="12" font-weight="700">Zero full re-rolls</text>
+
+  <!-- Arrow 3 -> 4 -->
+  <line x1="744" y1="203" x2="776" y2="203" stroke="#64748b" stroke-width="2.5"/>
+  <polygon points="774,196 786,203 774,210" fill="#64748b"/>
+
+  <!-- Step 4: Delivery -->
+  <rect x="790" y="108" width="122" height="190" rx="14" fill="#1e293b" stroke="#10b981" stroke-width="1.5"/>
+  <text x="806" y="138" fill="#34d399" font-size="15" font-weight="800">4. Master</text>
+  <text x="806" y="172" fill="#e2e8f0" font-size="13" font-weight="700">30s Take</text>
+  <text x="806" y="198" fill="#94a3b8" font-size="12">Locked SKU</text>
+  <text x="806" y="220" fill="#94a3b8" font-size="12">Matched SFX</text>
+  <text x="806" y="242" fill="#94a3b8" font-size="12">10+ Lip-Sync</text>
+  <text x="806" y="276" fill="#34d399" font-size="12" font-weight="700">Extendable</text>
+
+  <!-- Footer -->
+  <text x="48" y="346" fill="#64748b" font-size="12">Workflow: Combine 3D clay/green-screen @Video with Flash pre-vis and Pro Edit for commercial-grade continuity.</text>
+</svg>

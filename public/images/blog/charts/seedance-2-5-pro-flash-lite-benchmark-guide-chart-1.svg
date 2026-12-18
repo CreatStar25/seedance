@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bgTier1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="bPro" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#fbbf24"/>
+    </linearGradient>
+    <linearGradient id="bFlash" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#0ea5e9"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="440" rx="20" fill="url(#bgTier1)"/>
+  <text x="48" y="50" fill="#f8fafc" font-size="22" font-weight="800">Seedance 2.5 Pro vs. Flash vs. Lite Ecosystem Tiers</text>
+  <text x="48" y="76" fill="#94a3b8" font-size="13">Comparing speed, output ceiling, multimodal reference budget, and ideal production stage</text>
+
+  <!-- Legend -->
+  <rect x="616" y="36" width="14" height="14" rx="4" fill="url(#bPro)"/>
+  <text x="638" y="48" fill="#e2e8f0" font-size="13" font-weight="600">Seedance 2.5 Pro</text>
+  <rect x="768" y="36" width="14" height="14" rx="4" fill="url(#bFlash)"/>
+  <text x="790" y="48" fill="#e2e8f0" font-size="13" font-weight="600">Seedance 2.5 Flash</text>
+
+  <!-- Row 1: Resolution Ceiling -->
+  <text x="48" y="136" fill="#e2e8f0" font-size="14" font-weight="700">Resolution Ceiling</text>
+  <rect x="250" y="114" width="460" height="18" rx="9" fill="#334155"/>
+  <rect x="250" y="114" width="460" height="18" rx="9" fill="url(#bPro)"/>
+  <text x="726" y="128" fill="#fbbf24" font-size="14" font-weight="700">1080p / Native 4K</text>
+  <rect x="250" y="138" width="460" height="18" rx="9" fill="#334155"/>
+  <rect x="250" y="138" width="230" height="18" rx="9" fill="url(#bFlash)"/>
+  <text x="496" y="152" fill="#38bdf8" font-size="14" font-weight="700">480p / 720p cap</text>
+
+  <!-- Row 2: Multimodal Reference Pool -->
+  <text x="48" y="214" fill="#e2e8f0" font-size="14" font-weight="700">Multimodal Refs / Pass</text>
+  <rect x="250" y="192" width="460" height="18" rx="9" fill="#334155"/>
+  <rect x="250" y="192" width="460" height="18" rx="9" fill="url(#bPro)"/>
+  <text x="726" y="206" fill="#fbbf24" font-size="14" font-weight="700">50 assets (30+10+10)</text>
+  <rect x="250" y="216" width="460" height="18" rx="9" fill="#334155"/>
+  <rect x="250" y="216" width="140" height="18" rx="9" fill="url(#bFlash)"/>
+  <text x="406" y="230" fill="#38bdf8" font-size="14" font-weight="700">~10 img + 5 vid/audio</text>
+
+  <!-- Row 3: Iteration Speed -->
+  <text x="48" y="292" fill="#e2e8f0" font-size="14" font-weight="700">Generation Speed</text>
+  <rect x="250" y="270" width="460" height="18" rx="9" fill="#334155"/>
+  <rect x="250" y="270" width="230" height="18" rx="9" fill="url(#bPro)"/>
+  <text x="496" y="284" fill="#fbbf24" font-size="14" font-weight="700">1x (Full fidelity pass)</text>
+  <rect x="250" y="294" width="460" height="18" rx="9" fill="#334155"/>
+  <rect x="250" y="294" width="460" height="18" rx="9" fill="url(#bFlash)"/>
+  <text x="726" y="308" fill="#38bdf8" font-size="14" font-weight="700">~2x Faster (Drafting)</text>
+
+  <!-- Row 4: Lite Note -->
+  <rect x="48" y="344" width="864" height="54" rx="10" fill="#0f172a" stroke="#64748b" stroke-width="1"/>
+  <text x="68" y="368" fill="#c084fc" font-size="13" font-weight="700">Where does "Lite" fit in ByteDance's Seed ecosystem?</text>
+  <text x="68" y="386" fill="#94a3b8" font-size="12">In ByteDance Seed 2.0/2.5, "Lite" primarily designates low-latency multimodal/text variants (e.g. Seed-2.0-Lite), while video uses 2.5 Flash for fast/low-cost runs.</text>
+
+  <text x="48" y="422" fill="#64748b" font-size="12">Both 2.5 Pro and 2.5 Flash support up to 30s single-pass clips and native joint audio-video synthesis.</text>
+</svg>

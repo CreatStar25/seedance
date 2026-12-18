@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 380" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bgOne1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="380" rx="20" fill="url(#bgOne1)"/>
+  <text x="48" y="50" fill="#f8fafc" font-size="22" font-weight="800">Seedance 2.5 30-Second One-Take Timeline Architecture</text>
+  <text x="48" y="76" fill="#94a3b8" font-size="13">Structuring a continuous single-pass generation (2x longer than Seedance 2.0's 15s cap)</text>
+
+  <!-- Timeline Bar -->
+  <rect x="48" y="106" width="864" height="14" rx="7" fill="#334155"/>
+  <rect x="48" y="106" width="288" height="14" rx="7" fill="#38bdf8"/>
+  <rect x="336" y="106" width="288" height="14" rx="0" fill="#c084fc"/>
+  <rect x="624" y="106" width="288" height="14" rx="7" fill="#fbbf24"/>
+
+  <!-- Act 1 -->
+  <rect x="48" y="138" width="276" height="184" rx="14" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="68" y="168" fill="#38bdf8" font-size="15" font-weight="800">[0-10s] Act 1: Setup</text>
+  <text x="68" y="194" fill="#e2e8f0" font-size="12" font-weight="700">Establish Space &amp; Craft</text>
+  <text x="68" y="218" fill="#94a3b8" font-size="12">- Close-up detail / backstage prep</text>
+  <text x="68" y="240" fill="#94a3b8" font-size="12">- Anchor @Image1 character &amp; props</text>
+  <text x="68" y="262" fill="#94a3b8" font-size="12">- Ambient Foley &amp; quiet room tone</text>
+  <text x="68" y="298" fill="#38bdf8" font-size="12" font-weight="700">Slow macro / steady push-in</text>
+
+  <!-- Act 2 -->
+  <rect x="342" y="138" width="276" height="184" rx="14" fill="#1e293b" stroke="#c084fc" stroke-width="1.5"/>
+  <text x="362" y="168" fill="#c084fc" font-size="15" font-weight="800">[10-20s] Act 2: Corridor</text>
+  <text x="362" y="194" fill="#e2e8f0" font-size="12" font-weight="700">Continuous Camera Bridge</text>
+  <text x="362" y="218" fill="#94a3b8" font-size="12">- Follow-through doorway or hallway</text>
+  <text x="362" y="240" fill="#94a3b8" font-size="12">- Lighting shifts cool -&gt; warm rim</text>
+  <text x="362" y="262" fill="#94a3b8" font-size="12">- Music swells / footsteps accelerate</text>
+  <text x="362" y="298" fill="#c084fc" font-size="12" font-weight="700">Orbit or Steadicam tracking shot</text>
+
+  <!-- Act 3 -->
+  <rect x="636" y="138" width="276" height="184" rx="14" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="656" y="168" fill="#fbbf24" font-size="15" font-weight="800">[20-30s] Act 3: Stage Climax</text>
+  <text x="656" y="194" fill="#e2e8f0" font-size="12" font-weight="700">Wide Reveal &amp; Peak Motion</text>
+  <text x="656" y="218" fill="#94a3b8" font-size="12">- Pull back into lit stage or crowd</text>
+  <text x="656" y="240" fill="#94a3b8" font-size="12">- Water sleeves / vocal climax sync</text>
+  <text x="656" y="262" fill="#94a3b8" font-size="12">- Clean 2s hero hold before cut</text>
+  <text x="656" y="298" fill="#fbbf24" font-size="12" font-weight="700">Zero seam cuts across all 30s</text>
+
+  <text x="48" y="356" fill="#64748b" font-size="12">Source: ByteDance Seedance 2.5 one-take architecture (30s single-pass generation vs 2.0's 15s limit).</text>
+</svg>
