@@ -36,8 +36,8 @@
       "secondaryKeywords": ["seedance 30s prompt template", "时间轴分段提示词", "0-10s 10-20s prompt"],
       "angle": "可复制的 Seedance 2.5 时间轴分段提示词手册（0–10s / 10–20s / 20–30s），附带节奏、景别与转场衔接模板。",
       "isPillar": false,
-      "status": "pending",
-      "completedAt": null
+      "status": "done",
+      "completedAt": "2026-12-15"
     },
     {
       "slug": "seedance-2-5-first-last-frame-transition-guide",
@@ -45,8 +45,8 @@
       "secondaryKeywords": ["first and last frame ai video", "seedance keyframe transition", "无缝转场运镜"],
       "angle": "详解日夜转场、空间穿梭、产品形态演变等 4 大首尾帧场景的构图对齐技巧与提示词写法。",
       "isPillar": false,
-      "status": "pending",
-      "completedAt": null
+      "status": "done",
+      "completedAt": "2026-12-16"
     },
     {
       "slug": "seedance-2-5-product-label-anti-distortion-guide",
@@ -54,8 +54,8 @@
       "secondaryKeywords": ["keep product text clear ai video", "电商主图转视频防糊字", "packshot ai video"],
       "angle": "针对瓶身小字、Logo 与包装变形的 5 步修复指南：素材分辨率、机位角度、运镜限速与 Pro 1080p 参数设置。",
       "isPillar": false,
-      "status": "pending",
-      "completedAt": null
+      "status": "done",
+      "completedAt": "2026-12-17"
     },
     {
       "slug": "seedance-2-5-camera-angle-edit-workflow",

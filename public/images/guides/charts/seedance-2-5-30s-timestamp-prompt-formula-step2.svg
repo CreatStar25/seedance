@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bgTs2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="360" rx="20" fill="url(#bgTs2)"/>
+  <text x="48" y="50" fill="#f8fafc" font-size="22" font-weight="800">Three Camera &amp; Transition Patterns for 30s Prompts</text>
+  <text x="48" y="76" fill="#94a3b8" font-size="13">Choosing the right pacing template for commercials, micro-dramas, or product explainers</text>
+
+  <rect x="48" y="106" width="864" height="56" rx="10" fill="#1e293b" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="68" y="130" fill="#38bdf8" font-size="14" font-weight="800">Pattern A: Commercial Macro -&gt; Hero Pull-Back</text>
+  <text x="68" y="150" fill="#cbd5e1" font-size="12">[0-8s] Texture macro push-in  -&gt;  [8-18s] 180-deg orbit demo  -&gt;  [18-30s] Pull-back to packshot + CTA</text>
+
+  <rect x="48" y="178" width="864" height="56" rx="10" fill="#1e293b" stroke="#c084fc" stroke-width="1.2"/>
+  <text x="68" y="202" fill="#c084fc" font-size="14" font-weight="800">Pattern B: Dialogue Shot / Reverse-Shot</text>
+  <text x="68" y="222" fill="#cbd5e1" font-size="12">[0-10s] Speaker A (@Audio1)  -&gt;  [10-12s] Silent reaction cut  -&gt;  [12-22s] Speaker B (@Audio2)  -&gt;  [22-30s] Two-shot resolve</text>
+
+  <rect x="48" y="250" width="864" height="56" rx="10" fill="#1e293b" stroke="#f59e0b" stroke-width="1.2"/>
+  <text x="68" y="274" fill="#fbbf24" font-size="14" font-weight="800">Pattern C: Continuous Tracking Walkthrough</text>
+  <text x="68" y="294" fill="#cbd5e1" font-size="12">[0-10s] Exterior follow  -&gt;  [10-20s] Doorway light shift  -&gt;  [20-30s] Interior crane reveal</text>
+
+  <text x="48" y="338" fill="#64748b" font-size="12">Tip: Test timing in 2.5 Flash first; lock final audio &amp; typography in 2.5 Pro 1080p.</text>
+</svg>

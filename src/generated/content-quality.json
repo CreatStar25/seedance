@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-18T00:33:47.356Z",
+  "generatedAt": "2026-12-18T02:04:15.934Z",
   "policyVersion": 2,
   "summary": {
-    "total": 989,
-    "indexable": 961,
+    "total": 1009,
+    "indexable": 981,
     "noindex": 28
   },
   "entries": {
@@ -477,6 +477,16 @@
         "substantialParagraphs": 10
       }
     },
+    "blog/de/seedance-2-5-official-free-online-access-guide": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 930,
+        "characters": 5754,
+        "headings": 15,
+        "substantialParagraphs": 22
+      }
+    },
     "blog/de/seedance-2-5-version-update-use-cases": {
       "indexable": true,
       "reasons": [],
@@ -757,6 +767,16 @@
         "substantialParagraphs": 14
       }
     },
+    "blog/en/seedance-2-5-official-free-online-access-guide": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 1020,
+        "characters": 5666,
+        "headings": 15,
+        "substantialParagraphs": 23
+      }
+    },
     "blog/en/seedance-2-5-version-update-use-cases": {
       "indexable": true,
       "reasons": [],
@@ -795,6 +815,16 @@
         "characters": 2835,
         "headings": 11,
         "substantialParagraphs": 11
+      }
+    },
+    "blog/en/seedance-2-5-vs-sora-2-comparison": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 1209,
+        "characters": 6493,
+        "headings": 11,
+        "substantialParagraphs": 22
       }
     },
     "blog/en/seedance2-ai-video-generator-guide": {
@@ -1045,6 +1075,16 @@
         "characters": 1873,
         "headings": 7,
         "substantialParagraphs": 14
+      }
+    },
+    "blog/es/seedance-2-5-official-free-online-access-guide": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 1179,
+        "characters": 6485,
+        "headings": 15,
+        "substantialParagraphs": 24
       }
     },
     "blog/es/seedance-2-5-version-update-use-cases": {
@@ -1597,6 +1637,16 @@
         "characters": 1577,
         "headings": 7,
         "substantialParagraphs": 12
+      }
+    },
+    "blog/fr/seedance-2-5-official-free-online-access-guide": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 1089,
+        "characters": 6175,
+        "headings": 15,
+        "substantialParagraphs": 24
       }
     },
     "blog/fr/seedance-2-5-version-update-use-cases": {
@@ -2693,6 +2743,16 @@
         "substantialParagraphs": 14
       }
     },
+    "blog/ja/seedance-2-5-official-free-online-access-guide": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 1341,
+        "characters": 3165,
+        "headings": 15,
+        "substantialParagraphs": 24
+      }
+    },
     "blog/ja/seedance-2-5-version-update-use-cases": {
       "indexable": true,
       "reasons": [],
@@ -2971,6 +3031,16 @@
         "characters": 1002,
         "headings": 7,
         "substantialParagraphs": 15
+      }
+    },
+    "blog/ko/seedance-2-5-official-free-online-access-guide": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 942,
+        "characters": 2971,
+        "headings": 15,
+        "substantialParagraphs": 26
       }
     },
     "blog/ko/seedance-2-5-version-update-use-cases": {
@@ -6237,6 +6307,16 @@
         "substantialParagraphs": 15
       }
     },
+    "blog/zh-cn/seedance-2-5-official-free-online-access-guide": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 1311,
+        "characters": 2649,
+        "headings": 15,
+        "substantialParagraphs": 23
+      }
+    },
     "blog/zh-cn/seedance-2-5-version-update-use-cases": {
       "indexable": true,
       "reasons": [],
@@ -6275,6 +6355,16 @@
         "characters": 1658,
         "headings": 11,
         "substantialParagraphs": 13
+      }
+    },
+    "blog/zh-cn/seedance-2-5-vs-sora-2-comparison": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 1478,
+        "characters": 3091,
+        "headings": 11,
+        "substantialParagraphs": 22
       }
     },
     "blog/zh-cn/seedance2-ai-video-generator-guide": {
@@ -6527,6 +6617,16 @@
         "substantialParagraphs": 15
       }
     },
+    "blog/zh-tw/seedance-2-5-official-free-online-access-guide": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 1232,
+        "characters": 2662,
+        "headings": 15,
+        "substantialParagraphs": 23
+      }
+    },
     "blog/zh-tw/seedance-2-5-version-update-use-cases": {
       "indexable": true,
       "reasons": [],
@@ -6565,6 +6665,16 @@
         "characters": 936,
         "headings": 7,
         "substantialParagraphs": 8
+      }
+    },
+    "blog/zh-tw/seedance-2-5-vs-sora-2-comparison": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 1419,
+        "characters": 3090,
+        "headings": 11,
+        "substantialParagraphs": 22
       }
     },
     "blog/zh-tw/seedance2-ai-video-generator-guide": {
@@ -6997,6 +7107,26 @@
         "substantialParagraphs": 11
       }
     },
+    "guide/en/seedance-2-5-30s-timestamp-prompt-formula": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 896,
+        "characters": 4637,
+        "headings": 10,
+        "substantialParagraphs": 39
+      }
+    },
+    "guide/en/seedance-2-5-first-last-frame-transition-guide": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 1129,
+        "characters": 5972,
+        "headings": 11,
+        "substantialParagraphs": 22
+      }
+    },
     "guide/en/seedance-2-5-image-to-video-step-by-step-guide": {
       "indexable": true,
       "reasons": [],
@@ -7024,6 +7154,16 @@
         "words": 1139,
         "characters": 6042,
         "headings": 12,
+        "substantialParagraphs": 21
+      }
+    },
+    "guide/en/seedance-2-5-product-label-anti-distortion-guide": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 1049,
+        "characters": 5484,
+        "headings": 10,
         "substantialParagraphs": 21
       }
     },
@@ -9733,6 +9873,26 @@
         "substantialParagraphs": 9
       }
     },
+    "guide/zh-cn/seedance-2-5-30s-timestamp-prompt-formula": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 1083,
+        "characters": 2110,
+        "headings": 10,
+        "substantialParagraphs": 34
+      }
+    },
+    "guide/zh-cn/seedance-2-5-first-last-frame-transition-guide": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 1124,
+        "characters": 2138,
+        "headings": 10,
+        "substantialParagraphs": 17
+      }
+    },
     "guide/zh-cn/seedance-2-5-image-to-video-step-by-step-guide": {
       "indexable": true,
       "reasons": [],
@@ -9761,6 +9921,16 @@
         "characters": 2419,
         "headings": 11,
         "substantialParagraphs": 16
+      }
+    },
+    "guide/zh-cn/seedance-2-5-product-label-anti-distortion-guide": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 1162,
+        "characters": 2169,
+        "headings": 9,
+        "substantialParagraphs": 18
       }
     },
     "guide/zh-cn/seedance-2-5-video-edit-and-extend-tutorial": {
@@ -9893,6 +10063,26 @@
         "substantialParagraphs": 5
       }
     },
+    "guide/zh-tw/seedance-2-5-30s-timestamp-prompt-formula": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 1048,
+        "characters": 2109,
+        "headings": 10,
+        "substantialParagraphs": 34
+      }
+    },
+    "guide/zh-tw/seedance-2-5-first-last-frame-transition-guide": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 1084,
+        "characters": 2139,
+        "headings": 10,
+        "substantialParagraphs": 17
+      }
+    },
     "guide/zh-tw/seedance-2-5-image-to-video-step-by-step-guide": {
       "indexable": true,
       "reasons": [],
@@ -9921,6 +10111,16 @@
         "characters": 2420,
         "headings": 11,
         "substantialParagraphs": 16
+      }
+    },
+    "guide/zh-tw/seedance-2-5-product-label-anti-distortion-guide": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 1140,
+        "characters": 2176,
+        "headings": 9,
+        "substantialParagraphs": 18
       }
     },
     "guide/zh-tw/seedance-2-5-video-edit-and-extend-tutorial": {

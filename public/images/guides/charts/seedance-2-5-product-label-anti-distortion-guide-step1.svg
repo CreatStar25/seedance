@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 380" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bgLbl1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="380" rx="20" fill="url(#bgLbl1)"/>
+  <text x="48" y="50" fill="#f8fafc" font-size="22" font-weight="800">5-Step Product Label Anti-Distortion Pipeline</text>
+  <text x="48" y="76" fill="#94a3b8" font-size="13">Keeping small packaging text, logos, and bottle typography crisp in Seedance 2.5</text>
+
+  <!-- 5 step boxes -->
+  <rect x="48" y="108" width="160" height="192" rx="12" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="64" y="138" fill="#38bdf8" font-size="14" font-weight="800">1. High-Res Input</text>
+  <text x="64" y="168" fill="#cbd5e1" font-size="12">>= 1500px sharp</text>
+  <text x="64" y="190" fill="#cbd5e1" font-size="12">front-facing PNG</text>
+  <text x="64" y="212" fill="#94a3b8" font-size="12">No glare or heavy</text>
+  <text x="64" y="232" fill="#94a3b8" font-size="12">JPEG artifacts</text>
+
+  <rect x="224" y="108" width="160" height="192" rx="12" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="240" y="138" fill="#38bdf8" font-size="14" font-weight="800">2. Multi-Angle Refs</text>
+  <text x="240" y="168" fill="#cbd5e1" font-size="12">@Image1 front</text>
+  <text x="240" y="190" fill="#cbd5e1" font-size="12">@Image2 45-deg</text>
+  <text x="240" y="212" fill="#94a3b8" font-size="12">@Image3 label</text>
+  <text x="240" y="232" fill="#94a3b8" font-size="12">macro crop</text>
+
+  <rect x="400" y="108" width="160" height="192" rx="12" fill="#1e293b" stroke="#c084fc" stroke-width="1.5"/>
+  <text x="416" y="138" fill="#c084fc" font-size="14" font-weight="800">3. Slow Camera</text>
+  <text x="416" y="168" fill="#cbd5e1" font-size="12">Limit arc &lt;= 45 deg</text>
+  <text x="416" y="190" fill="#cbd5e1" font-size="12">or gentle push-in</text>
+  <text x="416" y="212" fill="#94a3b8" font-size="12">Avoid fast 360</text>
+  <text x="416" y="232" fill="#94a3b8" font-size="12">whip spins</text>
+
+  <rect x="576" y="108" width="160" height="192" rx="12" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="592" y="138" fill="#fbbf24" font-size="14" font-weight="800">4. Pro 1080p/4K</text>
+  <text x="592" y="168" fill="#cbd5e1" font-size="12">Flash for blocking</text>
+  <text x="592" y="190" fill="#cbd5e1" font-size="12">only; always ship</text>
+  <text x="592" y="212" fill="#94a3b8" font-size="12">Pro 1080p+ for</text>
+  <text x="592" y="232" fill="#94a3b8" font-size="12">fine typography</text>
+
+  <rect x="752" y="108" width="160" height="192" rx="12" fill="#1e293b" stroke="#34d399" stroke-width="1.5"/>
+  <text x="768" y="138" fill="#34d399" font-size="14" font-weight="800">5. Hero Freeze</text>
+  <text x="768" y="168" fill="#cbd5e1" font-size="12">Hold final 2-3s</text>
+  <text x="768" y="190" fill="#cbd5e1" font-size="12">straight-on</text>
+  <text x="768" y="212" fill="#94a3b8" font-size="12">packshot for</text>
+  <text x="768" y="232" fill="#94a3b8" font-size="12">crisp conversion</text>
+
+  <text x="48" y="340" fill="#64748b" font-size="12">Key rule: Small label distortion multiplies in 480p/720p or when hands obscure packaging lettering.</text>
+</svg>

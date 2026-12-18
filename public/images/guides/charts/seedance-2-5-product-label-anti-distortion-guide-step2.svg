@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bgLbl2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="360" rx="20" fill="url(#bgLbl2)"/>
+  <text x="48" y="50" fill="#f8fafc" font-size="22" font-weight="800">Safe vs. Risky Camera Angles for Packaging Text</text>
+  <text x="48" y="76" fill="#94a3b8" font-size="13">Controlling subject scale and hand placement so brand typography never warps</text>
+
+  <rect x="48" y="106" width="420" height="206" rx="14" fill="#1e293b" stroke="#10b981" stroke-width="1.5"/>
+  <text x="68" y="136" fill="#34d399" font-size="15" font-weight="800">High-Legibility Setup (Recommended)</text>
+  <text x="68" y="166" fill="#cbd5e1" font-size="13">- Product occupies &gt;= 25% of frame height</text>
+  <text x="68" y="192" fill="#cbd5e1" font-size="13">- Fingers grip cap or base, never across label</text>
+  <text x="68" y="218" fill="#cbd5e1" font-size="13">- Gentle 15-30 degree dolly arc</text>
+  <text x="68" y="244" fill="#cbd5e1" font-size="13">- Explicit prompt lock: "preserve printed text"</text>
+  <text x="68" y="286" fill="#34d399" font-size="12" font-weight="700">Consistent logo across 9:16 &amp; 16:9</text>
+
+  <rect x="492" y="106" width="420" height="206" rx="14" fill="#1e293b" stroke="#ef4444" stroke-width="1.5"/>
+  <text x="512" y="136" fill="#f87171" font-size="15" font-weight="800">Distortion Triggers (Avoid)</text>
+  <text x="512" y="166" fill="#cbd5e1" font-size="13">- Tiny bottle far away in wide room shot</text>
+  <text x="512" y="192" fill="#cbd5e1" font-size="13">- Fast 360-degree spin or heavy motion blur</text>
+  <text x="512" y="218" fill="#cbd5e1" font-size="13">- Water splashes covering front typography</text>
+  <text x="512" y="244" fill="#cbd5e1" font-size="13">- Shipping 480p Flash output as final ad</text>
+  <text x="512" y="286" fill="#f87171" font-size="12" font-weight="700">Causes garbled letters &amp; warped logos</text>
+
+  <text x="48" y="342" fill="#64748b" font-size="12">Fallback: If background motion is complex, lock the final 3s hero packshot via Extend or Edit.</text>
+</svg>
