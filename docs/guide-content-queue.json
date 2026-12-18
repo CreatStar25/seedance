@@ -27,8 +27,8 @@
       "secondaryKeywords": ["seedance lip sync guide", "@Audio1 音色锁定", "ai 配音台词字数公式"],
       "angle": "分步讲解纯人声干声采样上传、台词引号与每秒字数配比、双人反打不串声及 10+ 语种口型同步调优。",
       "isPillar": true,
-      "status": "pending",
-      "completedAt": null
+      "status": "done",
+      "completedAt": "2026-12-18"
     },
     {
       "slug": "seedance-2-5-30s-timestamp-prompt-formula",

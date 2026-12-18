@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-14T01:06:03.258Z",
+  "generatedAt": "2026-12-18T00:33:47.356Z",
   "policyVersion": 2,
   "summary": {
-    "total": 981,
-    "indexable": 953,
+    "total": 989,
+    "indexable": 961,
     "noindex": 28
   },
   "entries": {
@@ -6857,6 +6857,16 @@
         "substantialParagraphs": 10
       }
     },
+    "guide/de/seedance-2-5-native-audio-lip-sync-tutorial": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 1114,
+        "characters": 6914,
+        "headings": 12,
+        "substantialParagraphs": 23
+      }
+    },
     "guide/de/seedance-2-5-video-edit-and-extend-tutorial": {
       "indexable": true,
       "reasons": [],
@@ -7007,6 +7017,16 @@
         "substantialParagraphs": 17
       }
     },
+    "guide/en/seedance-2-5-native-audio-lip-sync-tutorial": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 1139,
+        "characters": 6042,
+        "headings": 12,
+        "substantialParagraphs": 21
+      }
+    },
     "guide/en/seedance-2-5-video-edit-and-extend-tutorial": {
       "indexable": true,
       "reasons": [],
@@ -7145,6 +7165,16 @@
         "characters": 1749,
         "headings": 5,
         "substantialParagraphs": 11
+      }
+    },
+    "guide/es/seedance-2-5-native-audio-lip-sync-tutorial": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 1188,
+        "characters": 6057,
+        "headings": 12,
+        "substantialParagraphs": 21
       }
     },
     "guide/es/seedance-2-5-video-edit-and-extend-tutorial": {
@@ -7421,6 +7451,16 @@
         "characters": 1585,
         "headings": 5,
         "substantialParagraphs": 10
+      }
+    },
+    "guide/fr/seedance-2-5-native-audio-lip-sync-tutorial": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 1110,
+        "characters": 5866,
+        "headings": 12,
+        "substantialParagraphs": 21
       }
     },
     "guide/fr/seedance-2-5-video-edit-and-extend-tutorial": {
@@ -7943,6 +7983,16 @@
         "substantialParagraphs": 12
       }
     },
+    "guide/ja/seedance-2-5-native-audio-lip-sync-tutorial": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 1395,
+        "characters": 2914,
+        "headings": 11,
+        "substantialParagraphs": 21
+      }
+    },
     "guide/ja/seedance-2-5-video-edit-and-extend-tutorial": {
       "indexable": true,
       "reasons": [],
@@ -8081,6 +8131,16 @@
         "characters": 1100,
         "headings": 5,
         "substantialParagraphs": 12
+      }
+    },
+    "guide/ko/seedance-2-5-native-audio-lip-sync-tutorial": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 923,
+        "characters": 2619,
+        "headings": 11,
+        "substantialParagraphs": 21
       }
     },
     "guide/ko/seedance-2-5-video-edit-and-extend-tutorial": {
@@ -9693,6 +9753,16 @@
         "substantialParagraphs": 18
       }
     },
+    "guide/zh-cn/seedance-2-5-native-audio-lip-sync-tutorial": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 1328,
+        "characters": 2419,
+        "headings": 11,
+        "substantialParagraphs": 16
+      }
+    },
     "guide/zh-cn/seedance-2-5-video-edit-and-extend-tutorial": {
       "indexable": true,
       "reasons": [],
@@ -9841,6 +9911,16 @@
         "characters": 1348,
         "headings": 6,
         "substantialParagraphs": 15
+      }
+    },
+    "guide/zh-tw/seedance-2-5-native-audio-lip-sync-tutorial": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 1250,
+        "characters": 2420,
+        "headings": 11,
+        "substantialParagraphs": 16
       }
     },
     "guide/zh-tw/seedance-2-5-video-edit-and-extend-tutorial": {

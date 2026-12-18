@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+  <rect width="960" height="400" rx="20" fill="#f8fafc" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="44" y="48" fill="#0f172a" font-size="22" font-weight="800">双人反打不串声 &amp; 多语种时间轴隔离方案</text>
+  <text x="44" y="74" fill="#64748b" font-size="14">用「角色×音色双绑定 + 分段时间戳 + 禁止叠声约束」彻底消除抢词与换音</text>
+
+  <!-- Track A -->
+  <rect x="44" y="106" width="872" height="62" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="60" y="120" width="136" height="34" rx="8" fill="#fef3c7"/>
+  <text x="128" y="142" text-anchor="middle" fill="#92400e" font-size="13" font-weight="800">角色 A 绑定</text>
+  <text x="214" y="142" fill="#0f172a" font-size="13" font-weight="700">@Image1（左/正打） + @Audio1（音色 A）</text>
+  <rect x="540" y="118" width="180" height="38" rx="8" fill="#f59e0b"/>
+  <text x="630" y="142" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="800">[0–5s] 角色 A 清晰独白</text>
+  <rect x="730" y="118" width="170" height="38" rx="8" fill="#e2e8f0"/>
+  <text x="815" y="142" text-anchor="middle" fill="#64748b" font-size="12">闭口倾听 + 眼神回应</text>
+
+  <!-- Track B -->
+  <rect x="44" y="182" width="872" height="62" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="60" y="196" width="136" height="34" rx="8" fill="#e0f2fe"/>
+  <text x="128" y="218" text-anchor="middle" fill="#075985" font-size="13" font-weight="800">角色 B 绑定</text>
+  <text x="214" y="218" fill="#0f172a" font-size="13" font-weight="700">@Image2（右/反打） + @Audio2（音色 B）</text>
+  <rect x="540" y="194" width="180" height="38" rx="8" fill="#e2e8f0"/>
+  <text x="630" y="218" text-anchor="middle" fill="#64748b" font-size="12">点头倾听（严格闭口）</text>
+  <rect x="730" y="194" width="170" height="38" rx="8" fill="#0284c7"/>
+  <text x="815" y="218" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="800">[6–12s] 角色 B 反打回应</text>
+
+  <!-- 3 Rules -->
+  <rect x="44" y="264" width="278" height="86" rx="14" fill="#0f172a"/>
+  <circle cx="70" cy="292" r="12" fill="#f59e0b"/>
+  <text x="70" y="296" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="800">1</text>
+  <text x="90" y="296" fill="#f8fafc" font-size="14" font-weight="700">时间窗留 0.5–1s 气口</text>
+  <text x="60" y="324" fill="#cbd5e1" font-size="12">A 结束与 B 开口之间留白，防止抢词叠声</text>
+
+  <rect x="341" y="264" width="278" height="86" rx="14" fill="#0f172a"/>
+  <circle cx="367" cy="292" r="12" fill="#0ea5e9"/>
+  <text x="367" y="296" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="800">2</text>
+  <text x="387" y="296" fill="#f8fafc" font-size="14" font-weight="700">明确写清非发言方闭口</text>
+  <text x="357" y="324" fill="#cbd5e1" font-size="12">加上“单人清晰发音，非发言角色闭口倾听”</text>
+
+  <rect x="638" y="264" width="278" height="86" rx="14" fill="#0f172a"/>
+  <circle cx="664" cy="292" r="12" fill="#10b981"/>
+  <text x="664" y="296" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="800">3</text>
+  <text x="684" y="296" fill="#f8fafc" font-size="14" font-weight="700">多语种原生口型切换</text>
+  <text x="654" y="324" fill="#cbd5e1" font-size="12">支持中/英/日/韩/西/法/德等 11 语种直出</text>
+
+  <text x="44" y="378" fill="#64748b" font-size="12">建议在多镜头短剧中全片复用同一组 @Audio1/@Audio2 样本，并在每段开头保留固定声音身份卡描述。</text>
+</svg>

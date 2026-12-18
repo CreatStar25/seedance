@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+  <rect width="960" height="400" rx="20" fill="#f8fafc" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="44" y="48" fill="#0f172a" font-size="22" font-weight="800">@Audio1 干声采样与台词密度公式（Lip-Sync 流程）</text>
+  <text x="44" y="74" fill="#64748b" font-size="14">纯人声干声 + 黄金语速配比 + 引号台词语法，避免吞字与音色发木</text>
+
+  <!-- Step Card 1 -->
+  <rect x="44" y="106" width="248" height="226" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <circle cx="72" cy="136" r="14" fill="#f59e0b"/>
+  <text x="72" y="141" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="800">1</text>
+  <text x="96" y="141" fill="#0f172a" font-size="15" font-weight="700">准备纯人声干声采样</text>
+  <rect x="64" y="162" width="208" height="82" rx="10" fill="#fef3c7"/>
+  <text x="168" y="196" text-anchor="middle" fill="#92400e" font-size="15" font-weight="800">@Audio1（6–12 秒）</text>
+  <text x="168" y="220" text-anchor="middle" fill="#b45309" font-size="12">MP3 / WAV / M4A，≤ 15 MB</text>
+  <text x="64" y="274" fill="#475569" font-size="12">• 仅含人声，剔除鼓点与 BGM</text>
+  <text x="64" y="296" fill="#475569" font-size="12">• 样本带自然抑扬顿挫</text>
+  <text x="64" y="318" fill="#475569" font-size="12">• 最多可挂载 10 段 @Audio</text>
+
+  <!-- Arrow 1 -->
+  <path d="M300 218 L334 218" stroke="#f59e0b" stroke-width="3" stroke-linecap="round"/>
+  <polygon points="332,210 348,218 332,226" fill="#f59e0b"/>
+
+  <!-- Step Card 2 -->
+  <rect x="356" y="106" width="268" height="226" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <circle cx="384" cy="136" r="14" fill="#0ea5e9"/>
+  <text x="384" y="141" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="800">2</text>
+  <text x="408" y="141" fill="#0f172a" font-size="15" font-weight="700">控字数 + 引号台词语法</text>
+  <rect x="376" y="162" width="228" height="96" rx="10" fill="#0f172a"/>
+  <text x="390" y="188" fill="#38bdf8" font-size="12" font-family="ui-monospace, monospace">中文：2.5–3.5 字/秒（10s≤35字）</text>
+  <text x="390" y="210" fill="#38bdf8" font-size="12" font-family="ui-monospace, monospace">英文：2.2–2.8 词/秒（10s≤28词）</text>
+  <text x="390" y="236" fill="#fbbf24" font-size="12" font-family="ui-monospace, monospace">@Image1 看着镜头微笑说：“台词”</text>
+  <text x="376" y="286" fill="#475569" font-size="12">• 用标点逗号/句号制造呼吸停顿</text>
+  <text x="376" y="308" fill="#475569" font-size="12">• 写明“情绪副词 + 咬字清晰”</text>
+
+  <!-- Arrow 2 -->
+  <path d="M632 218 L666 218" stroke="#0ea5e9" stroke-width="3" stroke-linecap="round"/>
+  <polygon points="664,210 680,218 664,226" fill="#0ea5e9"/>
+
+  <!-- Step Card 3 -->
+  <rect x="688" y="106" width="228" height="226" rx="16" fill="#0f172a"/>
+  <circle cx="716" cy="136" r="14" fill="#10b981"/>
+  <text x="716" y="141" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="800">3</text>
+  <text x="740" y="141" fill="#f8fafc" font-size="15" font-weight="700">音画联合原生直出</text>
+  <rect x="708" y="162" width="188" height="82" rx="10" fill="#1e293b" stroke="#334155"/>
+  <text x="802" y="196" text-anchor="middle" fill="#34d399" font-size="15" font-weight="800">4–30 秒联合生成</text>
+  <text x="802" y="220" text-anchor="middle" fill="#cbd5e1" font-size="12">嘴型、微表情、呼吸声同步</text>
+  <text x="708" y="274" fill="#cbd5e1" font-size="12">• 覆盖 11 种原生语言口型</text>
+  <text x="708" y="296" fill="#cbd5e1" font-size="12">• 非后期贴嘴，面部肌肉联动</text>
+  <text x="708" y="318" fill="#cbd5e1" font-size="12">• 先用 Flash 测节奏再切 Pro</text>
+
+  <text x="44" y="370" fill="#64748b" font-size="12">注意：切勿直接上传带重低音或强伴奏的混音成品作为 @Audio1，否则口型易跟随鼓点抖动。</text>
+</svg>
