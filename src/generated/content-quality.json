@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-21T02:47:18.700Z",
+  "generatedAt": "2026-12-21T02:49:04.786Z",
   "policyVersion": 2,
   "summary": {
-    "total": 1018,
-    "indexable": 990,
+    "total": 1021,
+    "indexable": 993,
     "noindex": 28
   },
   "entries": {
@@ -7207,6 +7207,16 @@
         "substantialParagraphs": 16
       }
     },
+    "guide/en/seedance-2-5-camera-angle-edit-workflow": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 1100,
+        "characters": 5640,
+        "headings": 10,
+        "substantialParagraphs": 20
+      }
+    },
     "guide/en/seedance-2-5-first-last-frame-transition-guide": {
       "indexable": true,
       "reasons": [],
@@ -9973,6 +9983,16 @@
         "substantialParagraphs": 15
       }
     },
+    "guide/zh-cn/seedance-2-5-camera-angle-edit-workflow": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 1252,
+        "characters": 2411,
+        "headings": 9,
+        "substantialParagraphs": 18
+      }
+    },
     "guide/zh-cn/seedance-2-5-first-last-frame-transition-guide": {
       "indexable": true,
       "reasons": [],
@@ -10161,6 +10181,16 @@
         "characters": 1887,
         "headings": 9,
         "substantialParagraphs": 15
+      }
+    },
+    "guide/zh-tw/seedance-2-5-camera-angle-edit-workflow": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 1221,
+        "characters": 2411,
+        "headings": 9,
+        "substantialParagraphs": 18
       }
     },
     "guide/zh-tw/seedance-2-5-first-last-frame-transition-guide": {
