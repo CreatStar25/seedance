@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bgDrama1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="400" rx="20" fill="url(#bgDrama1)"/>
+  <text x="48" y="50" fill="#f8fafc" font-size="22" font-weight="800">5-Stage Seedance 2.5 AI Short Drama Pipeline</text>
+  <text x="48" y="76" fill="#94a3b8" font-size="13">End-to-end micro-drama workflow from script breakdown to 30s Extend and multi-shot assembly</text>
+
+  <!-- Step 1 -->
+  <rect x="44" y="108" width="156" height="214" rx="12" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="60" y="136" fill="#38bdf8" font-size="14" font-weight="800">1. Script Breakdown</text>
+  <text x="60" y="164" fill="#cbd5e1" font-size="12">Episode-Scene-Shot</text>
+  <text x="60" y="186" fill="#94a3b8" font-size="11">5-8 shots per 30-60s</text>
+  <text x="60" y="206" fill="#94a3b8" font-size="11">3s opening hook</text>
+  <text x="60" y="226" fill="#94a3b8" font-size="11">Line word-rate budget</text>
+  <text x="60" y="296" fill="#38bdf8" font-size="11" font-weight="700">Lock shot list first</text>
+
+  <line x1="204" y1="215" x2="222" y2="215" stroke="#64748b" stroke-width="2"/>
+  <polygon points="220,210 230,215 220,220" fill="#64748b"/>
+
+  <!-- Step 2 -->
+  <rect x="232" y="108" width="156" height="214" rx="12" fill="#1e293b" stroke="#c084fc" stroke-width="1.5"/>
+  <text x="248" y="136" fill="#c084fc" font-size="14" font-weight="800">2. Asset Bible</text>
+  <text x="248" y="164" fill="#cbd5e1" font-size="12">Up to 30 @Image</text>
+  <text x="248" y="186" fill="#94a3b8" font-size="11">Cast turnarounds</text>
+  <text x="248" y="206" fill="#94a3b8" font-size="11">Wardrobe &amp; props</text>
+  <text x="248" y="226" fill="#94a3b8" font-size="11">Dry @Audio voices</text>
+  <text x="248" y="296" fill="#c084fc" font-size="11" font-weight="700">Zero identity drift</text>
+
+  <line x1="392" y1="215" x2="410" y2="215" stroke="#64748b" stroke-width="2"/>
+  <polygon points="408,210 418,215 408,220" fill="#64748b"/>
+
+  <!-- Step 3 -->
+  <rect x="420" y="108" width="156" height="214" rx="12" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="436" y="136" fill="#38bdf8" font-size="14" font-weight="800">3. Flash Pre-Vis</text>
+  <text x="436" y="164" fill="#cbd5e1" font-size="12">2.5 Flash (720p)</text>
+  <text x="436" y="186" fill="#94a3b8" font-size="11">~2x faster blocking</text>
+  <text x="436" y="206" fill="#94a3b8" font-size="11">Verify [0-10s] beats</text>
+  <text x="436" y="226" fill="#94a3b8" font-size="11">Check two-shot turns</text>
+  <text x="436" y="296" fill="#38bdf8" font-size="11" font-weight="700">Low-cost iteration</text>
+
+  <line x1="580" y1="215" x2="598" y2="215" stroke="#64748b" stroke-width="2"/>
+  <polygon points="596,210 606,215 596,220" fill="#64748b"/>
+
+  <!-- Step 4 -->
+  <rect x="608" y="108" width="160" height="214" rx="12" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="624" y="136" fill="#fbbf24" font-size="14" font-weight="800">4. Pro + Extend</text>
+  <text x="624" y="164" fill="#cbd5e1" font-size="12">2.5 Pro (1080p/4K)</text>
+  <text x="624" y="186" fill="#94a3b8" font-size="11">Full 50-asset lock</text>
+  <text x="624" y="206" fill="#94a3b8" font-size="11">10+ lang lip-sync</text>
+  <text x="624" y="226" fill="#94a3b8" font-size="11">Edit / Extend &gt;30s</text>
+  <text x="624" y="296" fill="#fbbf24" font-size="11" font-weight="700">Master shot output</text>
+
+  <line x1="772" y1="215" x2="790" y2="215" stroke="#64748b" stroke-width="2"/>
+  <polygon points="788,210 798,215 788,220" fill="#64748b"/>
+
+  <!-- Step 5 -->
+  <rect x="800" y="108" width="116" height="214" rx="12" fill="#1e293b" stroke="#10b981" stroke-width="1.5"/>
+  <text x="814" y="136" fill="#34d399" font-size="14" font-weight="800">5. Final Cut</text>
+  <text x="814" y="164" fill="#cbd5e1" font-size="12">CapCut / NLE</text>
+  <text x="814" y="186" fill="#94a3b8" font-size="11">Tighten pacing</text>
+  <text x="814" y="206" fill="#94a3b8" font-size="11">Subtitles &amp; BGM</text>
+  <text x="814" y="226" fill="#94a3b8" font-size="11">9:16 cliffhanger</text>
+  <text x="814" y="296" fill="#34d399" font-size="11" font-weight="700">1-2 days / ep</text>
+
+  <text x="48" y="366" fill="#64748b" font-size="12">Sources: Seedance 2.5 Pro/Flash specs (up to 30s single-pass, 50 multimodal assets) &amp; 2026 micro-drama workflows.</text>
+</svg>

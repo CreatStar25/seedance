@@ -72,8 +72,8 @@
       "secondaryKeywords": ["ai micro drama workflow", "seedance character consistency", "多镜头短剧制作"],
       "angle": "从剧本分镜、30 图锁人设、@Audio 跨镜锁音到 30s 尾帧续写，完整梳理 AI 微短剧团队的降本增效流水线。",
       "isPillar": false,
-      "status": "pending",
-      "completedAt": null
+      "status": "done",
+      "completedAt": "2026-12-22"
     },
     {
       "slug": "seedance-2-5-green-screen-vfx-editing-review",

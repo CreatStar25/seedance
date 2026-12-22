@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bgDrama2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="400" rx="20" fill="url(#bgDrama2)"/>
+  <text x="48" y="50" fill="#f8fafc" font-size="22" font-weight="800">50-Asset Drama Bible Allocation (30 @Image + 10 @Audio + 10 @Video)</text>
+  <text x="48" y="76" fill="#94a3b8" font-size="13">How micro-drama teams organize reference slots so characters and voices never drift across cuts</text>
+
+  <!-- Band 1: Character Identity -->
+  <rect x="48" y="106" width="420" height="114" rx="14" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="68" y="136" fill="#fbbf24" font-size="15" font-weight="800">@Image1 - @Image15: Cast Identity Sheets</text>
+  <text x="68" y="162" fill="#cbd5e1" font-size="12">- Lead A &amp; B: front, 45-deg, profile, neutral &amp; emotional close-ups</text>
+  <text x="68" y="184" fill="#94a3b8" font-size="12">- Supporting roles under consistent studio key lighting</text>
+  <text x="68" y="206" fill="#fbbf24" font-size="11" font-weight="700">Prevents face morphing on shot/reverse-shot cuts</text>
+
+  <!-- Band 2: Wardrobe & Props -->
+  <rect x="492" y="106" width="420" height="114" rx="14" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="512" y="136" fill="#38bdf8" font-size="15" font-weight="800">@Image16 - @Image30: Wardrobe, Props &amp; Sets</text>
+  <text x="512" y="162" fill="#cbd5e1" font-size="12">- 5 slots: fabric textures, signature jewelry, key story props</text>
+  <text x="512" y="184" fill="#94a3b8" font-size="12">- 5-10 slots: recurring room angles (office, rainy alley, cafe)</text>
+  <text x="512" y="206" fill="#38bdf8" font-size="11" font-weight="700">Locks color grade and spatial continuity across episodes</text>
+
+  <!-- Band 3: @Audio -->
+  <rect x="48" y="238" width="420" height="110" rx="14" fill="#1e293b" stroke="#c084fc" stroke-width="1.5"/>
+  <text x="68" y="268" fill="#c084fc" font-size="15" font-weight="800">@Audio1 - @Audio10: Cross-Shot Voice &amp; SFX</text>
+  <text x="68" y="294" fill="#cbd5e1" font-size="12">- Pair @Image1 + @Audio1 per speaker (6-12s dry vocal WAV)</text>
+  <text x="68" y="316" fill="#94a3b8" font-size="12">- Keep spoken turns separated by 0.5-1s silent listener buffer</text>
+  <text x="68" y="336" fill="#c084fc" font-size="11" font-weight="700">Stops voice swapping in 2-person dialogue scenes</text>
+
+  <!-- Band 4: @Video -->
+  <rect x="492" y="238" width="420" height="110" rx="14" fill="#1e293b" stroke="#34d399" stroke-width="1.5"/>
+  <text x="512" y="268" fill="#34d399" font-size="15" font-weight="800">@Video1 - @Video10: Camera &amp; Extend Anchors</text>
+  <text x="512" y="294" fill="#cbd5e1" font-size="12">- Feed rough phone walkthroughs or 3D previs to lock camera arc</text>
+  <text x="512" y="316" fill="#94a3b8" font-size="12">- Pass previous 30s master into Edit or Extend for Episode Part 2</text>
+  <text x="512" y="336" fill="#34d399" font-size="11" font-weight="700">Reuses proven blocking across multi-episode seasons</text>
+
+  <text x="48" y="378" fill="#64748b" font-size="12">Tip: Keep per-image size &lt;= 30MB and name asset index ranges explicitly in your prompt header.</text>
+</svg>
