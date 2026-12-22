@@ -72,8 +72,8 @@
       "secondaryKeywords": ["blender clay render seedance", "white model r2v guide", "预演转成片"],
       "angle": "从导出低模运镜白模视频到绑定 @Image 风格参考图，一步步跑通 Seedance 2.5 3D 预演转成片流程。",
       "isPillar": false,
-      "status": "pending",
-      "completedAt": null
+      "status": "done",
+      "completedAt": "2026-12-22"
     },
     {
       "slug": "seedance-2-5-green-screen-replacement-tutorial",

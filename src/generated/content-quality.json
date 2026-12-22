@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-22T00:02:31.169Z",
+  "generatedAt": "2026-12-22T00:32:02.171Z",
   "policyVersion": 2,
   "summary": {
-    "total": 1024,
-    "indexable": 996,
+    "total": 1027,
+    "indexable": 999,
     "noindex": 28
   },
   "entries": {
@@ -7247,6 +7247,16 @@
         "substantialParagraphs": 20
       }
     },
+    "guide/en/seedance-2-5-clay-render-to-final-animation-guide": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 1082,
+        "characters": 5843,
+        "headings": 10,
+        "substantialParagraphs": 21
+      }
+    },
     "guide/en/seedance-2-5-first-last-frame-transition-guide": {
       "indexable": true,
       "reasons": [],
@@ -10023,6 +10033,16 @@
         "substantialParagraphs": 18
       }
     },
+    "guide/zh-cn/seedance-2-5-clay-render-to-final-animation-guide": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 1250,
+        "characters": 2402,
+        "headings": 9,
+        "substantialParagraphs": 18
+      }
+    },
     "guide/zh-cn/seedance-2-5-first-last-frame-transition-guide": {
       "indexable": true,
       "reasons": [],
@@ -10219,6 +10239,16 @@
       "metrics": {
         "words": 1221,
         "characters": 2411,
+        "headings": 9,
+        "substantialParagraphs": 18
+      }
+    },
+    "guide/zh-tw/seedance-2-5-clay-render-to-final-animation-guide": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 1208,
+        "characters": 2402,
         "headings": 9,
         "substantialParagraphs": 18
       }
