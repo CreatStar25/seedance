@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-23T03:04:49.949Z",
+  "generatedAt": "2026-12-23T13:22:48.325Z",
   "policyVersion": 2,
   "summary": {
-    "total": 1030,
-    "indexable": 1002,
+    "total": 1033,
+    "indexable": 1005,
     "noindex": 28
   },
   "entries": {
@@ -785,6 +785,16 @@
         "characters": 5932,
         "headings": 12,
         "substantialParagraphs": 22
+      }
+    },
+    "blog/en/seedance-2-5-green-screen-vfx-editing-review": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 1162,
+        "characters": 6508,
+        "headings": 11,
+        "substantialParagraphs": 21
       }
     },
     "blog/en/seedance-2-5-launch-30s-50-assets-preview": {
@@ -6367,6 +6377,16 @@
         "substantialParagraphs": 21
       }
     },
+    "blog/zh-cn/seedance-2-5-green-screen-vfx-editing-review": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 1374,
+        "characters": 2651,
+        "headings": 10,
+        "substantialParagraphs": 21
+      }
+    },
     "blog/zh-cn/seedance-2-5-launch-30s-50-assets-preview": {
       "indexable": true,
       "reasons": [],
@@ -6715,6 +6735,16 @@
         "characters": 2783,
         "headings": 12,
         "substantialParagraphs": 21
+      }
+    },
+    "blog/zh-tw/seedance-2-5-green-screen-vfx-editing-review": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 1331,
+        "characters": 2632,
+        "headings": 10,
+        "substantialParagraphs": 20
       }
     },
     "blog/zh-tw/seedance-2-5-launch-30s-50-assets-preview": {
