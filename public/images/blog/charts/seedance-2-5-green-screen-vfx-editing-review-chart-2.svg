@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 380" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bgVfx2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="380" rx="20" fill="url(#bgVfx2)"/>
+  <text x="48" y="50" fill="#f8fafc" font-size="22" font-weight="800">4-Layer Green-Screen Prompt Stack &amp; Spill Guardrails</text>
+  <text x="48" y="76" fill="#94a3b8" font-size="13">Controlling background, obstacles, wardrobe, and physical lighting inside one @Video1 Edit pass</text>
+
+  <rect x="48" y="106" width="420" height="106" rx="14" fill="#1e293b" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="68" y="136" fill="#38bdf8" font-size="15" font-weight="800">1. Plate &amp; Motion Lock (@Video1)</text>
+  <text x="68" y="162" fill="#cbd5e1" font-size="12">- Preserve athlete kick kinematics, camera arc &amp; speed</text>
+  <text x="68" y="184" fill="#94a3b8" font-size="12">- Keep facial expressions &amp; clip timing intact (2-30s)</text>
+
+  <rect x="492" y="106" width="420" height="106" rx="14" fill="#1e293b" stroke="#fbbf24" stroke-width="1.5"/>
+  <text x="512" y="136" fill="#fbbf24" font-size="15" font-weight="800">2. Set &amp; Obstacle Swap (@Image1-2)</text>
+  <text x="512" y="162" fill="#cbd5e1" font-size="12">- Replace green studio wall with floodlit stadium</text>
+  <text x="512" y="184" fill="#94a3b8" font-size="12">- Swap green training cones/boxes for goalposts or walls</text>
+
+  <rect x="48" y="228" width="420" height="106" rx="14" fill="#1e293b" stroke="#c084fc" stroke-width="1.5"/>
+  <text x="68" y="258" fill="#c084fc" font-size="15" font-weight="800">3. Wardrobe &amp; Prop Edit (@Image3)</text>
+  <text x="68" y="284" fill="#cbd5e1" font-size="12">- Swap plain jersey for club kit or tailored jacket</text>
+  <text x="68" y="306" fill="#94a3b8" font-size="12">- Maintain natural fabric creases during fast sprints</text>
+
+  <rect x="492" y="228" width="420" height="106" rx="14" fill="#1e293b" stroke="#10b981" stroke-width="1.5"/>
+  <text x="512" y="258" fill="#34d399" font-size="15" font-weight="800">4. Relight &amp; Despill Guardrails</text>
+  <text x="512" y="284" fill="#cbd5e1" font-size="12">- Explicit guard: "Zero green tint on hair or edges"</text>
+  <text x="512" y="306" fill="#94a3b8" font-size="12">- Add ground contact shadows &amp; matching rim light</text>
+
+  <text x="48" y="362" fill="#64748b" font-size="12">Workflow tip: Verify edge extraction and tracking on 2.5 Flash (720p) before rendering Pro 1080p/4K masters.</text>
+</svg>

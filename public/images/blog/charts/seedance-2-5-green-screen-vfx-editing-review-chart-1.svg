@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bgVfx1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="400" rx="20" fill="url(#bgVfx1)"/>
+  <text x="48" y="50" fill="#f8fafc" font-size="22" font-weight="800">Traditional Chroma Keying vs. Seedance 2.5 Relit VFX Edit</text>
+  <text x="48" y="76" fill="#94a3b8" font-size="13">Comparing multi-pass rotoscoping and spill cleanup against unified multimodal compositing</text>
+
+  <!-- Row 1: Traditional VFX -->
+  <rect x="48" y="106" width="864" height="106" rx="14" fill="#1e293b" stroke="#64748b" stroke-width="1.5"/>
+  <text x="68" y="134" fill="#cbd5e1" font-size="14" font-weight="800">Traditional Post Pipeline (Keyer + Roto + Manual Relight)</text>
+  <rect x="68" y="150" width="150" height="42" rx="8" fill="#0f172a"/>
+  <text x="82" y="175" fill="#94a3b8" font-size="12" font-weight="600">1. Pull Green Matte</text>
+  <text x="228" y="175" fill="#64748b" font-size="14">-&gt;</text>
+  <rect x="248" y="150" width="150" height="42" rx="8" fill="#0f172a"/>
+  <text x="262" y="175" fill="#94a3b8" font-size="12" font-weight="600">2. Despill &amp; Hair Edge</text>
+  <text x="408" y="175" fill="#64748b" font-size="14">-&gt;</text>
+  <rect x="428" y="150" width="150" height="42" rx="8" fill="#0f172a"/>
+  <text x="442" y="175" fill="#94a3b8" font-size="12" font-weight="600">3. Roto Obstacles</text>
+  <text x="588" y="175" fill="#64748b" font-size="14">-&gt;</text>
+  <rect x="608" y="150" width="150" height="42" rx="8" fill="#0f172a"/>
+  <text x="622" y="175" fill="#94a3b8" font-size="12" font-weight="600">4. Paint Shadows/Rim</text>
+  <text x="768" y="175" fill="#64748b" font-size="14">-&gt;</text>
+  <rect x="788" y="150" width="104" height="42" rx="8" fill="#0f172a"/>
+  <text x="802" y="175" fill="#f87171" font-size="12" font-weight="700">Hours / Shot</text>
+
+  <!-- Row 2: Seedance 2.5 VFX Edit -->
+  <rect x="48" y="232" width="864" height="114" rx="14" fill="#1e293b" stroke="#10b981" stroke-width="1.5"/>
+  <text x="68" y="260" fill="#34d399" font-size="14" font-weight="800">Seedance 2.5 Multimodal R2V / Edit Pipeline (Single Unified Pass)</text>
+  <rect x="68" y="276" width="194" height="48" rx="8" fill="#0f172a" stroke="#38bdf8" stroke-width="1"/>
+  <text x="82" y="297" fill="#f8fafc" font-size="12" font-weight="700">@Video1 Green Plate</text>
+  <text x="82" y="314" fill="#94a3b8" font-size="11">Locks motion &amp; timing</text>
+  <text x="272" y="304" fill="#34d399" font-size="14">+</text>
+  <rect x="290" y="276" width="214" height="48" rx="8" fill="#0f172a" stroke="#fbbf24" stroke-width="1"/>
+  <text x="304" y="297" fill="#f8fafc" font-size="12" font-weight="700">@Image1-N Targets</text>
+  <text x="304" y="314" fill="#94a3b8" font-size="11">Stadium, barrier, jersey</text>
+  <text x="514" y="304" fill="#34d399" font-size="14">-&gt;</text>
+  <rect x="534" y="276" width="214" height="48" rx="8" fill="#0f172a" stroke="#10b981" stroke-width="1"/>
+  <text x="548" y="297" fill="#34d399" font-size="12" font-weight="700">Auto Despill &amp; Relight</text>
+  <text x="548" y="314" fill="#cbd5e1" font-size="11">Matches rim light &amp; turf</text>
+  <text x="758" y="304" fill="#34d399" font-size="14">-&gt;</text>
+  <rect x="778" y="276" width="114" height="48" rx="8" fill="#064e3b"/>
+  <text x="792" y="297" fill="#34d399" font-size="12" font-weight="800">1080p / 4K</text>
+  <text x="792" y="314" fill="#e2e8f0" font-size="11">Up to 30s clip</text>
+
+  <text x="48" y="378" fill="#64748b" font-size="12">Source: ByteDance Seedance 2.5 multimodal Edit &amp; green-screen R2V specifications (seed.bytedance.com).</text>
+</svg>
