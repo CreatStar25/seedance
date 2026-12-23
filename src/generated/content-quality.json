@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-22T00:32:02.171Z",
+  "generatedAt": "2026-12-23T03:04:49.949Z",
   "policyVersion": 2,
   "summary": {
-    "total": 1027,
-    "indexable": 999,
+    "total": 1030,
+    "indexable": 1002,
     "noindex": 28
   },
   "entries": {
@@ -7267,6 +7267,16 @@
         "substantialParagraphs": 15
       }
     },
+    "guide/en/seedance-2-5-green-screen-replacement-tutorial": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 1055,
+        "characters": 5761,
+        "headings": 10,
+        "substantialParagraphs": 21
+      }
+    },
     "guide/en/seedance-2-5-image-to-video-step-by-step-guide": {
       "indexable": true,
       "reasons": [],
@@ -10053,6 +10063,16 @@
         "substantialParagraphs": 14
       }
     },
+    "guide/zh-cn/seedance-2-5-green-screen-replacement-tutorial": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 1293,
+        "characters": 2342,
+        "headings": 9,
+        "substantialParagraphs": 18
+      }
+    },
     "guide/zh-cn/seedance-2-5-image-to-video-step-by-step-guide": {
       "indexable": true,
       "reasons": [],
@@ -10261,6 +10281,16 @@
         "characters": 2122,
         "headings": 9,
         "substantialParagraphs": 14
+      }
+    },
+    "guide/zh-tw/seedance-2-5-green-screen-replacement-tutorial": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 1253,
+        "characters": 2343,
+        "headings": 9,
+        "substantialParagraphs": 18
       }
     },
     "guide/zh-tw/seedance-2-5-image-to-video-step-by-step-guide": {

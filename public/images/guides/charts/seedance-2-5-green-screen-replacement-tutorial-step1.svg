@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+  <rect width="960" height="400" rx="20" fill="#f8fafc" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="44" y="48" fill="#0f172a" font-size="22" font-weight="800">Seedance 2.5 绿幕素材规范与分项替换工作流</text>
+  <text x="44" y="74" fill="#64748b" font-size="14">不同于传统色键硬抠，Seedance 2.5 可同时完成背景、前景障碍物、服装与环境反光的重打光融合</text>
+
+  <!-- Step Card 1 -->
+  <rect x="44" y="106" width="248" height="226" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <circle cx="72" cy="136" r="14" fill="#10b981"/>
+  <text x="72" y="141" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="800">1</text>
+  <text x="96" y="141" fill="#0f172a" font-size="15" font-weight="700">实拍绿幕上传规范</text>
+  <rect x="64" y="162" width="208" height="82" rx="10" fill="#dcfce7"/>
+  <text x="168" y="196" text-anchor="middle" fill="#166534" font-size="15" font-weight="800">@Video1（4–30 秒）</text>
+  <text x="168" y="220" text-anchor="middle" fill="#15803d" font-size="12">均匀布光绿幕 / 绿布道具</text>
+  <text x="64" y="274" fill="#475569" font-size="12">• 人物别穿同色荧光绿衣服</text>
+  <text x="64" y="296" fill="#475569" font-size="12">• 可保留真实地面投影与护栏</text>
+  <text x="64" y="318" fill="#475569" font-size="12">• 尽量用 720p/1080p 清晰原片</text>
+
+  <!-- Arrow 1 -->
+  <path d="M300 218 L334 218" stroke="#10b981" stroke-width="3" stroke-linecap="round"/>
+  <polygon points="332,210 348,218 332,226" fill="#10b981"/>
+
+  <!-- Step Card 2 -->
+  <rect x="356" y="106" width="268" height="226" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <circle cx="384" cy="136" r="14" fill="#0ea5e9"/>
+  <text x="384" y="141" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="800">2</text>
+  <text x="408" y="141" fill="#0f172a" font-size="15" font-weight="700">分项替换 + 去除溢色</text>
+  <rect x="376" y="162" width="228" height="96" rx="10" fill="#0f172a"/>
+  <text x="390" y="188" fill="#38bdf8" font-size="12" font-family="ui-monospace, monospace">保留 @Video1 人物动作与五官；</text>
+  <text x="390" y="210" fill="#fbbf24" font-size="12" font-family="ui-monospace, monospace">绿幕背景 → @Image1 球场；</text>
+  <text x="390" y="232" fill="#34d399" font-size="12" font-family="ui-monospace, monospace">绿色箱体障碍物 → 泥泞土坡。</text>
+  <text x="376" y="286" fill="#475569" font-size="12">• 必须明写“清除发梢与皮肤绿边”</text>
+  <text x="376" y="308" fill="#475569" font-size="12">• 支持同时绑定 @Image2 换服装</text>
+
+  <!-- Arrow 2 -->
+  <path d="M632 218 L666 218" stroke="#0ea5e9" stroke-width="3" stroke-linecap="round"/>
+  <polygon points="664,210 680,218 664,226" fill="#0ea5e9"/>
+
+  <!-- Step Card 3 -->
+  <rect x="688" y="106" width="228" height="226" rx="16" fill="#0f172a"/>
+  <circle cx="716" cy="136" r="14" fill="#f59e0b"/>
+  <text x="716" y="141" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="800">3</text>
+  <text x="740" y="141" fill="#f8fafc" font-size="15" font-weight="700">光影融合与声场同步</text>
+  <rect x="708" y="162" width="188" height="82" rx="10" fill="#1e293b" stroke="#334155"/>
+  <text x="802" y="196" text-anchor="middle" fill="#fbbf24" font-size="15" font-weight="800">2.5 Pro 原生 1080p</text>
+  <text x="802" y="220" text-anchor="middle" fill="#cbd5e1" font-size="12">边缘轮廓光 + 脚底交互重绘</text>
+  <text x="708" y="274" fill="#cbd5e1" font-size="12">• 自动补全草屑、尘土与水花</text>
+  <text x="708" y="296" fill="#cbd5e1" font-size="12">• 棚拍干声自动升级现场声场</text>
+  <text x="708" y="318" fill="#cbd5e1" font-size="12">• 保留原片动作节奏（Edit Mode）</text>
+
+  <text x="44" y="370" fill="#64748b" font-size="12">提示：在拍摄阶段用绿色木箱/垫子充当交互障碍物，Seedance 2.5 可将其直接重绘成真实岩石、楼梯或赛场道具。</text>
+</svg>

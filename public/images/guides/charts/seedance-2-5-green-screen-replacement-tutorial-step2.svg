@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+  <rect width="960" height="400" rx="20" fill="#f8fafc" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="44" y="48" fill="#0f172a" font-size="22" font-weight="800">绿幕边缘融合与光影匹配调优矩阵（Spill &amp; Relight）</text>
+  <text x="44" y="74" fill="#64748b" font-size="14">解决「人像像贴纸」和「发丝泛绿光」的核心在于：去绿溢 + 主光源方向对齐 + 地面接触交互</text>
+
+  <!-- Left: Clean Relight Checklist -->
+  <rect x="44" y="106" width="424" height="226" rx="16" fill="#ffffff" stroke="#16a34a" stroke-width="2"/>
+  <rect x="44" y="106" width="424" height="44" rx="16" fill="#dcfce7"/>
+  <text x="68" y="134" fill="#166534" font-size="16" font-weight="800">自然融合必写 4 条调优词</text>
+  <text x="68" y="182" fill="#0f172a" font-size="13.5" font-weight="700">1. 去绿溢：彻底移除发丝、肩部与皮肤表面的绿色溢光</text>
+  <text x="68" y="212" fill="#0f172a" font-size="13.5" font-weight="700">2. 重打光：人物轮廓光随新背景（夕阳/霓虹）重新着色</text>
+  <text x="68" y="242" fill="#0f172a" font-size="13.5" font-weight="700">3. 物理交互：鞋底与新地面产生接触阴影、草屑或水花</text>
+  <text x="68" y="272" fill="#0f172a" font-size="13.5" font-weight="700">4. 景深统一：背景做与前景镜头焦段一致的浅景深虚化</text>
+  <text x="68" y="302" fill="#15803d" font-size="13" font-weight="700">→ 建议先用 2.5 Flash 测 6s 抠像边缘，再切 Pro 1080p</text>
+
+  <!-- Right: Common Failures -->
+  <rect x="492" y="106" width="424" height="226" rx="16" fill="#0f172a" stroke="#dc2626" stroke-width="2"/>
+  <rect x="492" y="106" width="424" height="44" rx="16" fill="#991b1b"/>
+  <text x="516" y="134" fill="#ffffff" font-size="16" font-weight="800">绿幕翻车高频雷区（务必避开）</text>
+  <text x="516" y="182" fill="#fca5a5" font-size="13.5" font-weight="700">× 人物穿着偏绿衣物 → 易连衣服一起被替换穿透</text>
+  <text x="516" y="212" fill="#fca5a5" font-size="13.5" font-weight="700">× 棚拍顶光配强逆光海边 → 主体与背景明暗格格不入</text>
+  <text x="516" y="242" fill="#fca5a5" font-size="13.5" font-weight="700">× 一次同时替换背景+换 3 套衣服+改运镜 → 易换脸</text>
+  <text x="516" y="272" fill="#fca5a5" font-size="13.5" font-weight="700">× 忘记上传正面 @Image1 → 大动作转头时五官易失真</text>
+  <text x="516" y="302" fill="#cbd5e1" font-size="13">→ 多人/复杂动作务必保留干净绿幕原片 + 正脸锚点图</text>
+
+  <text x="44" y="372" fill="#64748b" font-size="12">实用技巧：若背景是夜间赛博街道，记得在提示词写明“人物脸部与衣料边缘映出微弱蓝紫霓虹反光”。</text>
+</svg>
