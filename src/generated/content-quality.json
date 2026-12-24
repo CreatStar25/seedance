@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-24T02:47:23.801Z",
+  "generatedAt": "2026-12-24T05:01:26.658Z",
   "policyVersion": 2,
   "summary": {
-    "total": 1036,
-    "indexable": 1008,
+    "total": 1039,
+    "indexable": 1011,
     "noindex": 28
   },
   "entries": {
@@ -774,6 +774,16 @@
         "words": 1105,
         "characters": 5829,
         "headings": 12,
+        "substantialParagraphs": 19
+      }
+    },
+    "blog/en/seedance-2-5-clay-render-3d-animation-workflow": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 1084,
+        "characters": 5821,
+        "headings": 11,
         "substantialParagraphs": 19
       }
     },
@@ -6367,6 +6377,16 @@
         "substantialParagraphs": 18
       }
     },
+    "blog/zh-cn/seedance-2-5-clay-render-3d-animation-workflow": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 1311,
+        "characters": 2617,
+        "headings": 11,
+        "substantialParagraphs": 18
+      }
+    },
     "blog/zh-cn/seedance-2-5-ecommerce-product-video-ads": {
       "indexable": true,
       "reasons": [],
@@ -6724,6 +6744,16 @@
         "words": 1372,
         "characters": 2653,
         "headings": 12,
+        "substantialParagraphs": 18
+      }
+    },
+    "blog/zh-tw/seedance-2-5-clay-render-3d-animation-workflow": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 1261,
+        "characters": 2610,
+        "headings": 11,
         "substantialParagraphs": 18
       }
     },

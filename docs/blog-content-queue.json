@@ -90,8 +90,8 @@
       "secondaryKeywords": ["clay render to 3d animation ai", "blender white model seedance", "seedance 3d previs"],
       "angle": "解析如何将 Blender/C4D 粗模白模视频作为参考驱动 Seedance 2.5 直出电影级 3D 奇幻动画短片。",
       "isPillar": false,
-      "status": "pending",
-      "completedAt": null
+      "status": "done",
+      "completedAt": "2026-12-24"
     },
     {
       "slug": "seedance-2-5-native-audio-multilingual-lip-sync",

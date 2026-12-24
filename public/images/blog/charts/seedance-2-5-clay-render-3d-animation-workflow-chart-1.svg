@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bgClay1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="400" rx="20" fill="url(#bgClay1)"/>
+  <text x="48" y="50" fill="#f8fafc" font-size="22" font-weight="800">Full 3D CGI vs. Text-Only AI vs. Seedance 2.5 Clay R2V</text>
+  <text x="48" y="76" fill="#94a3b8" font-size="13">Comparing camera determinacy, look-dev speed, and compute waste across 3D animation pipelines</text>
+
+  <!-- Column 1: Traditional 3D -->
+  <rect x="48" y="106" width="276" height="238" rx="14" fill="#1e293b" stroke="#64748b" stroke-width="1.5"/>
+  <text x="68" y="136" fill="#cbd5e1" font-size="15" font-weight="800">Traditional 3D CGI Render</text>
+  <text x="68" y="164" fill="#94a3b8" font-size="12">- Hours/days for Cycles/Octane</text>
+  <text x="68" y="188" fill="#94a3b8" font-size="12">- Heavy UV, groom, cloth sims</text>
+  <text x="68" y="212" fill="#94a3b8" font-size="12">- Costly render-farm revisions</text>
+  <text x="68" y="236" fill="#94a3b8" font-size="12">- 100% deterministic camera</text>
+  <rect x="68" y="274" width="236" height="46" rx="8" fill="#0f172a"/>
+  <text x="82" y="302" fill="#cbd5e1" font-size="12" font-weight="700">High control, slowest turnaround</text>
+
+  <!-- Column 2: Pure Text-to-Video -->
+  <rect x="342" y="106" width="276" height="238" rx="14" fill="#1e293b" stroke="#ef4444" stroke-width="1.5"/>
+  <text x="362" y="136" fill="#f87171" font-size="15" font-weight="800">Pure Text-Only AI Video</text>
+  <text x="362" y="164" fill="#94a3b8" font-size="12">- Unpredictable camera curves</text>
+  <text x="362" y="188" fill="#94a3b8" font-size="12">- Geometry clips &amp; spatial drift</text>
+  <text x="362" y="212" fill="#94a3b8" font-size="12">- Many wasted blind re-rolls</text>
+  <text x="362" y="236" fill="#94a3b8" font-size="12">- Hard to match director previs</text>
+  <rect x="362" y="274" width="236" height="46" rx="8" fill="#0f172a"/>
+  <text x="376" y="302" fill="#f87171" font-size="12" font-weight="700">Fast start, lowest camera control</text>
+
+  <!-- Column 3: Seedance 2.5 Clay R2V -->
+  <rect x="636" y="106" width="276" height="238" rx="14" fill="#1e293b" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="656" y="136" fill="#fbbf24" font-size="15" font-weight="800">Seedance 2.5 Clay Previs R2V</text>
+  <text x="656" y="164" fill="#cbd5e1" font-size="12">- 10-min Blender/C4D blockout</text>
+  <text x="656" y="188" fill="#cbd5e1" font-size="12">- @Video1 locks camera &amp; depth</text>
+  <text x="656" y="212" fill="#cbd5e1" font-size="12">- @Image drives cinema textures</text>
+  <text x="656" y="236" fill="#cbd5e1" font-size="12">- Up to 30s + native Foley SFX</text>
+  <rect x="656" y="274" width="236" height="46" rx="8" fill="#451a03"/>
+  <text x="670" y="302" fill="#fbbf24" font-size="12" font-weight="800">Exact blocking + AI look-dev speed</text>
+
+  <text x="48" y="376" fill="#64748b" font-size="12">Source: ByteDance Seedance 2.5 R2V multimodal architecture &amp; 2026 3D previs benchmarks.</text>
+</svg>
