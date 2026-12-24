@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+  <rect width="960" height="400" rx="20" fill="#f8fafc" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="44" y="48" fill="#0f172a" font-size="22" font-weight="800">Seedance 2.5「Flash 试构图 → Pro 1080p 出终稿」两阶段省积分流程</text>
+  <text x="44" y="74" fill="#64748b" font-size="14">用 5–8 秒低耗 Flash 锁定运镜与物理动作，确认无误后再切 2.5 Pro 原生 1080p 渲染 15–30 秒成片</text>
+
+  <!-- Step Card 1 -->
+  <rect x="44" y="106" width="248" height="226" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <circle cx="72" cy="136" r="14" fill="#f59e0b"/>
+  <text x="72" y="141" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="800">1</text>
+  <text x="96" y="141" fill="#0f172a" font-size="15" font-weight="700">阶段一：Flash 低耗试拍</text>
+  <rect x="64" y="162" width="208" height="82" rx="10" fill="#fef3c7"/>
+  <text x="168" y="196" text-anchor="middle" fill="#92400e" font-size="15" font-weight="800">2.5 Flash（5–8 秒）</text>
+  <text x="168" y="220" text-anchor="middle" fill="#b45309" font-size="12">480p / 720p 极速验证构图</text>
+  <text x="64" y="274" fill="#475569" font-size="12">• 验证主体走位与镜头方向</text>
+  <text x="64" y="296" fill="#475569" font-size="12">• 验证双人站位与音频节奏</text>
+  <text x="64" y="318" fill="#475569" font-size="12">• 不在 480p 纠结瓶身小字</text>
+
+  <!-- Arrow 1 -->
+  <path d="M300 218 L334 218" stroke="#f59e0b" stroke-width="3" stroke-linecap="round"/>
+  <polygon points="332,210 348,218 332,226" fill="#f59e0b"/>
+
+  <!-- Step Card 2 -->
+  <rect x="356" y="106" width="268" height="226" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <circle cx="384" cy="136" r="14" fill="#0ea5e9"/>
+  <text x="384" y="141" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="800">2</text>
+  <text x="408" y="141" fill="#0f172a" font-size="15" font-weight="700">单变量微调锁定提示词</text>
+  <rect x="376" y="162" width="228" height="96" rx="10" fill="#0f172a"/>
+  <text x="390" y="188" fill="#38bdf8" font-size="12" font-family="ui-monospace, monospace">每次只改 1 个变量避免乱抽：</text>
+  <text x="390" y="210" fill="#fbbf24" font-size="12" font-family="ui-monospace, monospace">① 删掉冲突参考图（留 1–3 张）</text>
+  <text x="390" y="232" fill="#34d399" font-size="12" font-family="ui-monospace, monospace">② 把快甩镜改「30° 缓绕推近」</text>
+  <text x="376" y="286" fill="#475569" font-size="12">• 补齐 @Image1 正面锚点防飘</text>
+  <text x="376" y="308" fill="#475569" font-size="12">• 扩展 10–30s 分段时间戳骨架</text>
+
+  <!-- Arrow 2 -->
+  <path d="M632 218 L666 218" stroke="#0ea5e9" stroke-width="3" stroke-linecap="round"/>
+  <polygon points="664,210 680,218 664,226" fill="#0ea5e9"/>
+
+  <!-- Step Card 3 -->
+  <rect x="688" y="106" width="228" height="226" rx="16" fill="#0f172a"/>
+  <circle cx="716" cy="136" r="14" fill="#10b981"/>
+  <text x="716" y="141" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="800">3</text>
+  <text x="740" y="141" fill="#f8fafc" font-size="15" font-weight="700">阶段二：Pro 1080p 终稿</text>
+  <rect x="708" y="162" width="188" height="82" rx="10" fill="#1e293b" stroke="#334155"/>
+  <text x="802" y="196" text-anchor="middle" fill="#34d399" font-size="15" font-weight="800">2.5 Pro（15–30 秒）</text>
+  <text x="802" y="220" text-anchor="middle" fill="#cbd5e1" font-size="12">原生 1080p 一次出商业终稿</text>
+  <text x="708" y="274" fill="#cbd5e1" font-size="12">• 小瑕疵用 @Video1 Edit 局部修</text>
+  <text x="708" y="296" fill="#cbd5e1" font-size="12">• 禁止整段推倒盲目抽卡</text>
+  <text x="708" y="318" fill="#cbd5e1" font-size="12">• 实测综合积分节省 40–70%</text>
+
+  <text x="44" y="370" fill="#64748b" font-size="12">核心原则：用 Flash 买试错确定性，只把 Pro 积分花在已经验证过构图与运动曲线的定稿渲染上。</text>
+</svg>

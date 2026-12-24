@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+  <rect width="960" height="400" rx="20" fill="#f8fafc" stroke="#e2e8f0" stroke-width="2"/>
+  <text x="44" y="48" fill="#0f172a" font-size="22" font-weight="800">Seedance 2.5 Pro / Flash / Lite 三档选型与返修省钱矩阵</text>
+  <text x="44" y="74" fill="#64748b" font-size="14">盲目全程跑 Pro 30s 是积分浪费最大黑洞；按场景分层选档，成片局部瑕疵优先走 Edit Mode</text>
+
+  <!-- Left: Model Tier Matrix -->
+  <rect x="44" y="106" width="424" height="226" rx="16" fill="#ffffff" stroke="#0ea5e9" stroke-width="2"/>
+  <rect x="44" y="106" width="424" height="44" rx="16" fill="#e0f2fe"/>
+  <text x="68" y="134" fill="#075985" font-size="16" font-weight="800">三档引擎正确分工（不花冤枉积分）</text>
+  <text x="68" y="180" fill="#0f172a" font-size="13.5" font-weight="700">• 2.5 Lite：仅用于超快社媒梗图、草拟分镜节奏预览</text>
+  <text x="68" y="212" fill="#0f172a" font-size="13.5" font-weight="700">• 2.5 Flash：支持最多 10 张 @Image，5–8s 试构图/光影主力</text>
+  <text x="68" y="244" fill="#0f172a" font-size="13.5" font-weight="700">• 2.5 Pro：支持 50 全模态（30 图 + 10 视频 + 10 音频）</text>
+  <text x="68" y="276" fill="#0f172a" font-size="13.5" font-weight="700">  → 原生 1080p、复杂 30s 多镜头叙事与电商小字终稿专用</text>
+  <text x="68" y="308" fill="#0369a1" font-size="13" font-weight="700">黄金配比：4 次 6s Flash 试拍 + 1 次 15–30s Pro 定稿</text>
+
+  <!-- Right: Post-Generation Cost Savers -->
+  <rect x="492" y="106" width="424" height="226" rx="16" fill="#0f172a" stroke="#10b981" stroke-width="2"/>
+  <rect x="492" y="106" width="424" height="44" rx="16" fill="#065f46"/>
+  <text x="516" y="134" fill="#ffffff" font-size="16" font-weight="800">成片微瑕时的 3 个零重抽省钱动作</text>
+  <text x="516" y="180" fill="#34d399" font-size="14" font-weight="700">1. 只改衣服/道具/背景 → 用 @Video1 Edit Mode 原位改</text>
+  <text x="516" y="212" fill="#cbd5e1" font-size="13.5">2. 前 10 秒很棒但结尾太短 → 用 Extend Mode 尾帧续写</text>
+  <text x="516" y="244" fill="#cbd5e1" font-size="13.5">3. 动作极佳但运镜太平 → 用 @Video1 改运镜不必重抽动作</text>
+  <text x="516" y="276" fill="#fca5a5" font-size="13.5">× 忌：一不满意就直接点“重新生成”30s Pro 盲赌</text>
+  <text x="516" y="308" fill="#fbbf24" font-size="13" font-weight="700">记住：用好首帧/尾帧或白模预演，把抽卡随机性降到最低</text>
+
+  <text x="44" y="372" fill="#64748b" font-size="12">建议团队建立「Prompt 模板库 + Flash 预览清单」，每次正式扣费渲染 1080p 前先过一遍 4 项预检。</text>
+</svg>

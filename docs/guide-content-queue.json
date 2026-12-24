@@ -90,8 +90,8 @@
       "secondaryKeywords": ["flash to pro workflow", "seedance 2.5 抽卡技巧", "低成本出片流程"],
       "angle": "用流程图与实测消耗表演示「5–8s Flash 试构图 → 锁定提示词 → 2.5 Pro 1080p 出终稿」的两阶段省钱工作流。",
       "isPillar": false,
-      "status": "pending",
-      "completedAt": null
+      "status": "done",
+      "completedAt": "2026-12-24"
     },
     {
       "slug": "seedance-2-5-multi-character-dialogue-blocking",

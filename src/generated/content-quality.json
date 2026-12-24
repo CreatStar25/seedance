@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-23T13:22:48.325Z",
+  "generatedAt": "2026-12-24T02:47:23.801Z",
   "policyVersion": 2,
   "summary": {
-    "total": 1033,
-    "indexable": 1005,
+    "total": 1036,
+    "indexable": 1008,
     "noindex": 28
   },
   "entries": {
@@ -7297,6 +7297,16 @@
         "substantialParagraphs": 15
       }
     },
+    "guide/en/seedance-2-5-flash-to-pro-credit-saving-workflow": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 1172,
+        "characters": 5829,
+        "headings": 11,
+        "substantialParagraphs": 24
+      }
+    },
     "guide/en/seedance-2-5-green-screen-replacement-tutorial": {
       "indexable": true,
       "reasons": [],
@@ -10093,6 +10103,16 @@
         "substantialParagraphs": 14
       }
     },
+    "guide/zh-cn/seedance-2-5-flash-to-pro-credit-saving-workflow": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 1318,
+        "characters": 2594,
+        "headings": 10,
+        "substantialParagraphs": 21
+      }
+    },
     "guide/zh-cn/seedance-2-5-green-screen-replacement-tutorial": {
       "indexable": true,
       "reasons": [],
@@ -10311,6 +10331,16 @@
         "characters": 2122,
         "headings": 9,
         "substantialParagraphs": 14
+      }
+    },
+    "guide/zh-tw/seedance-2-5-flash-to-pro-credit-saving-workflow": {
+      "indexable": true,
+      "reasons": [],
+      "metrics": {
+        "words": 1281,
+        "characters": 2594,
+        "headings": 10,
+        "substantialParagraphs": 21
       }
     },
     "guide/zh-tw/seedance-2-5-green-screen-replacement-tutorial": {
