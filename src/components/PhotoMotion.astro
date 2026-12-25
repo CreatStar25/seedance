@@ -1,0 +1,48 @@
+---
+const copy = {
+ en: ['Animate a photo','Choose a photo','Portrait','Landscape','Product','Keep the face consistent. A soft blink, then a small smile. Fixed camera.','Move slowly toward the horizon. Clouds drift gently while the skyline stays stable.','Orbit slightly to the right. Keep the product shape and lettering unchanged.','Motion instructions','Copy instructions','Copied','Preview stays on this device. In the studio, upload your original and paste the instructions. Check the price before generating.','Choose a valid JPG, PNG or WebP up to 10 MB.','Remove photo','Select the text and copy it manually.'],
+ ru: ['Оживить фото','Выбрать фото','Портрет','Пейзаж','Товар','Сохрани черты лица. Человек моргает и слегка улыбается. Камера неподвижна.','Плавное движение к горизонту. Облака медленно плывут, линия горизонта неподвижна.','Камера слегка огибает товар справа. Сохрани форму и надписи.','Описание движения','Скопировать описание','Скопировано','Предпросмотр остаётся на устройстве. В студии загрузите оригинал и вставьте описание. Перед запуском проверьте стоимость.','Выберите JPG, PNG или WebP до 10 МБ.','Убрать фото','Выделите и скопируйте текст вручную.'],
+ es: ['Animar una foto','Elegir foto','Retrato','Paisaje','Producto','Mantén los rasgos del rostro. Un parpadeo suave y una ligera sonrisa. Cámara fija.','Avanza lentamente hacia el horizonte. Las nubes se desplazan sin alterar la línea del horizonte.','Gira la cámara ligeramente hacia la derecha. Conserva la forma y las letras del producto.','Descripción del movimiento','Copiar descripción','Copiado','La vista previa se queda en tu dispositivo. Sube el original y pega la descripción en el estudio. Revisa el precio antes de generar.','Elige un archivo JPG, PNG o WebP de hasta 10 MB.','Quitar foto','Selecciona y copia el texto manualmente.'],
+};
+const t = copy[Astro.props.lang as keyof typeof copy];
+---
+{t && <div class="motion-box" data-motion>
+ <h3>{t[0]}</h3>
+ <label>{t[1]}<input type="file" accept="image/jpeg,image/png,image/webp" /></label>
+ <img hidden alt={t[1]} />
+ <button hidden type="button" data-remove>{t[13]}</button>
+ <div class="choices">{t.slice(2,5).map((label,i)=><button type="button" data-preset={t[i+5]} aria-pressed={i===0}>{label}</button>)}</div>
+ <label>{t[8]}<textarea rows="4" maxlength="600">{t[5]}</textarea></label>
+ <button type="button" data-copy data-ok={t[10]} data-fail={t[14]}>{t[9]}</button>
+ <div role="status" data-invalid={t[12]}></div>
+ <p>{t[11]}</p>
+</div>}
+<style>
+.motion-box{padding:1.1rem;border-radius:1.2rem;background:#fffbeb;border:1px solid #fde68a;margin-bottom:1rem;color:#292524;overflow-wrap:anywhere}
+h3{font-size:1.45rem;font-weight:800}label{display:block;font-weight:650;margin:12px 0}
+input,textarea{display:block;width:100%;font:inherit;font-weight:400;padding:10px;background:white;border:1px solid #d6d3d1;border-radius:12px;margin-top:6px}
+.choices{display:flex;gap:6px;flex-wrap:wrap}button{min-height:44px;padding:8px 13px;border-radius:12px;background:white;border:1px solid #d6d3d1}
+button[aria-pressed=true],[data-copy]{background:#292524;color:white}button:disabled{opacity:.55}
+img{max-height:260px;width:100%;object-fit:contain}p,[role=status]{font-size:.94rem;line-height:1.5;margin-top:8px}
+</style>
+<script>
+for (const box of document.querySelectorAll('[data-motion]')) {
+ const input=box.querySelector('input')!, img=box.querySelector('img')!, area=box.querySelector('textarea')!;
+ const remove=box.querySelector<HTMLButtonElement>('[data-remove]')!, status=box.querySelector<HTMLElement>('[role=status]')!;
+ const copy=box.querySelector<HTMLButtonElement>('[data-copy]')!;
+ const clear=()=>{if(img.src) URL.revokeObjectURL(img.src); img.removeAttribute('src'); img.hidden=remove.hidden=true;status.textContent='';};
+ remove.onclick=()=>{clear();input.value='';input.focus()};
+ input.onchange=()=>{
+   const f=input.files?.[0];clear();
+   if(!f)return;
+   const invalid=()=>{clear();input.value='';status.textContent=status.dataset.invalid!};
+   if(!['image/jpeg','image/png','image/webp'].includes(f.type)||f.size>10*1024*1024)return invalid();
+   img.onerror=invalid;img.onload=()=>{img.hidden=remove.hidden=false};img.src=URL.createObjectURL(f);
+ };
+ const presets=box.querySelectorAll<HTMLButtonElement>('[data-preset]');
+ function sync(){status.textContent='';copy.disabled=!area.value.trim();presets.forEach(b=>b.setAttribute('aria-pressed',String(area.value===b.dataset.preset)))}
+ area.oninput=sync;
+ presets.forEach(b=>b.onclick=()=>{area.value=b.dataset.preset!;sync()});
+ copy.onclick=async()=>{try{await navigator.clipboard.writeText(area.value);status.textContent=copy.dataset.ok!}catch{area.select();status.textContent=copy.dataset.fail!}};
+}
+</script>
