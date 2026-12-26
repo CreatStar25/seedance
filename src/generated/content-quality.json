@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T05:01:26.658Z",
+  "generatedAt": "2026-12-26T03:50:04.837Z",
   "policyVersion": 2,
   "summary": {
     "total": 1039,
@@ -7501,10 +7501,10 @@
       "indexable": true,
       "reasons": [],
       "metrics": {
-        "words": 367,
-        "characters": 1898,
-        "headings": 4,
-        "substantialParagraphs": 10
+        "words": 530,
+        "characters": 2662,
+        "headings": 5,
+        "substantialParagraphs": 14
       }
     },
     "guide/es/seedance-2-0-vlog-tutorial": {

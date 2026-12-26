@@ -1,11 +1,21 @@
 ---
 title: "Manual de uso de Seedance 2.0"
-description: "Manual y guía de Seedance: referencia multimodal de Seedance 2.0, redacción de prompts, extensión y edición de video, replicación creativa. Todo sobre el uso de Seedance 2.0."
+description: "Aprende a animar una foto con Seedance 2.0, asignar una función a cada referencia y corregir movimientos de cámara con un ejemplo paso a paso."
 pubDate: "2026-03-15"
 heroImage: "https://img.seedance22.com/aiweb/seedance-5.mp4"
 ---
 
-Seedance 2.0 admite audio, video, texto e imagen como referencia para generar video. Este **manual de Seedance** y **guía de Seedance** resume las funciones principales y cómo usarlas.
+## Cómo animar una foto sin que cambie el encuadre
+
+1. Elige una foto en la que se vea una taza sobre una mesa. Si tu interfaz permite elegir la versión, selecciona Seedance 2.0 para seguir este ejemplo.
+2. Adjunta la foto como referencia. Selecciona su etiqueta en el editor en lugar de escribir el nombre del archivo.
+3. Prueba este prompt con la etiqueta de tu imagen:
+
+> Conserva la taza y el fondo de @image1. La cámara permanece fija. Solo se mueve el vapor, que sube lentamente y se disipa. La taza no gira ni cambia de forma.
+
+Si la cámara se acerca, elimina primero las instrucciones de zoom. Si la taza se deforma, quita las demás referencias y prueba de nuevo con la foto original. Cambia una sola indicación por intento para identificar qué funcionó.
+
+Para añadir movimiento de cámara, sustituye «La cámara permanece fija» por «La cámara se acerca lentamente a la taza». Consulta la [guía de prompts de Seedance 2.0](/es/guide/seedance-2-0-prompt-manual/) para combinar movimientos.
 
 ## 1. Novedades: capacidad de referencia
 
@@ -44,8 +54,10 @@ Primer/último fotograma + video de referencia; extender video; fusionar varios 
 - Si no te gusta la voz por defecto del video generado, sube una referencia y descríbela en el prompt.  
 - También puedes usar un video existente como entrada y cambiar solo un fragmento, movimiento o ritmo sin regenerar todo.
 
-Con esta **guía de Seedance** y los patrones anteriores puedes ir de la idea al video final de forma eficiente.
+Antes de generar, revisa los créditos que indica el editor para la duración elegida. Puedes [comparar las opciones de Seedance 2.0 y 2.5](/es/blog/seedance-2-5-vs-2-0-pricing-comparison-guide/).
+
+El botón abre Seedance 2.5. Si necesitas reproducir el ejemplo en 2.0, comprueba antes qué versiones ofrece tu cuenta.
 
 <div style="text-align:center; margin: 2rem 0;">
-  <a href="https://app.seedance22.com/es/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=es_guide_detail&utm_content=article_body" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2rem; background: linear-gradient(135deg, #eab308 0%, #f59e0b 100%); color: #000; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 14px rgba(234,179,8,0.4);">Empezar con Seedance</a>
+  <a href="https://app.seedance22.com/es/generate/video-tools/seedance/?model=seedance-2.5&utm_source=seedance22&utm_medium=seo&utm_campaign=es_guide_detail&utm_content=article_body" target="_blank" rel="noopener noreferrer" style="display:inline-block; padding: 1rem 2rem; background: linear-gradient(135deg, #eab308 0%, #f59e0b 100%); color: #000; font-weight: 800; font-size: 1.125rem; border-radius: 9999px; text-decoration: none; box-shadow: 0 4px 14px rgba(234,179,8,0.4);">Abrir el editor de Seedance 2.5</a>
 </div>
