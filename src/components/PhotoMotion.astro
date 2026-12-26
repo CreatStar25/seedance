@@ -1,5 +1,14 @@
 ---
 const copy = {
+ id: [
+   'Ubah foto menjadi video', 'Pilih foto untuk pratinjau', 'Potret', 'Wisata', 'Iklan produk',
+   'Kamera diam. Subjek berkedip sekali lalu tersenyum tipis. Pertahankan bentuk wajah dan arah cahaya.',
+   'Kamera bergerak perlahan ke depan. Awan bergeser sedikit, garis cakrawala tetap rata. Akhiri dengan pemandangan yang stabil.',
+   'Video vertikal 9:16 untuk iklan singkat. Kamera mendekat perlahan ke produk, lalu berhenti. Jaga bentuk kemasan dan tulisan pada label agar tetap jelas.',
+   'Arahan gerak yang bisa diedit', 'Salin arahan', 'Arahan disalin. Tempelkan di studio.',
+   'Pratinjau hanya di perangkat ini. Di studio, unggah foto asli dan tempelkan arahan. Untuk iklan vertikal, pilih 9:16 jika tersedia. Periksa biaya sebelum membuat video.',
+   'Pilih gambar JPG, PNG, atau WebP yang valid, maksimal 10 MB.', 'Hapus foto', 'Teks sudah dipilih. Salin secara manual.'
+ ],
  en: ['Animate a photo','Choose a photo','Portrait','Landscape','Product','Keep the face consistent. A soft blink, then a small smile. Fixed camera.','Move slowly toward the horizon. Clouds drift gently while the skyline stays stable.','Orbit slightly to the right. Keep the product shape and lettering unchanged.','Motion instructions','Copy instructions','Copied','Preview stays on this device. In the studio, upload your original and paste the instructions. Check the price before generating.','Choose a valid JPG, PNG or WebP up to 10 MB.','Remove photo','Select the text and copy it manually.'],
  ru: ['Оживить фото','Выбрать фото','Портрет','Пейзаж','Товар','Сохрани черты лица. Человек моргает и слегка улыбается. Камера неподвижна.','Плавное движение к горизонту. Облака медленно плывут, линия горизонта неподвижна.','Камера слегка огибает товар справа. Сохрани форму и надписи.','Описание движения','Скопировать описание','Скопировано','Предпросмотр остаётся на устройстве. В студии загрузите оригинал и вставьте описание. Перед запуском проверьте стоимость.','Выберите JPG, PNG или WebP до 10 МБ.','Убрать фото','Выделите и скопируйте текст вручную.'],
  es: ['Animar una foto','Elegir foto','Retrato','Paisaje','Producto','Mantén los rasgos del rostro. Un parpadeo suave y una ligera sonrisa. Cámara fija.','Avanza lentamente hacia el horizonte. Las nubes se desplazan sin alterar la línea del horizonte.','Gira la cámara ligeramente hacia la derecha. Conserva la forma y las letras del producto.','Descripción del movimiento','Copiar descripción','Copiado','La vista previa se queda en tu dispositivo. Sube el original y pega la descripción en el estudio. Revisa el precio antes de generar.','Elige un archivo JPG, PNG o WebP de hasta 10 MB.','Quitar foto','Selecciona y copia el texto manualmente.'],
@@ -20,7 +29,7 @@ const t = copy[Astro.props.lang as keyof typeof copy];
 <style>
 .motion-box{padding:1.1rem;border-radius:1.2rem;background:#fffbeb;border:1px solid #fde68a;margin-bottom:1rem;color:#292524;overflow-wrap:anywhere}
 h3{font-size:1.45rem;font-weight:800}label{display:block;font-weight:650;margin:12px 0}
-input,textarea{display:block;width:100%;font:inherit;font-weight:400;padding:10px;background:white;border:1px solid #d6d3d1;border-radius:12px;margin-top:6px}
+input,textarea{display:block;min-width:0;max-width:100%;width:100%;font:inherit;font-weight:400;padding:10px;background:white;border:1px solid #d6d3d1;border-radius:12px;margin-top:6px}
 .choices{display:flex;gap:6px;flex-wrap:wrap}button{min-height:44px;padding:8px 13px;border-radius:12px;background:white;border:1px solid #d6d3d1}
 button[aria-pressed=true],[data-copy]{background:#292524;color:white}button:disabled{opacity:.55}
 img{max-height:260px;width:100%;object-fit:contain}p,[role=status]{font-size:.94rem;line-height:1.5;margin-top:8px}
@@ -40,9 +49,16 @@ for (const box of document.querySelectorAll('[data-motion]')) {
    img.onerror=invalid;img.onload=()=>{img.hidden=remove.hidden=false};img.src=URL.createObjectURL(f);
  };
  const presets=box.querySelectorAll<HTMLButtonElement>('[data-preset]');
- function sync(){status.textContent='';copy.disabled=!area.value.trim();presets.forEach(b=>b.setAttribute('aria-pressed',String(area.value===b.dataset.preset)))}
+ function sync(){status.textContent='';copy.disabled=!area.value.trim();presets.forEach(b=>b.setAttribute('aria-pressed',String(b===current)))}
  area.oninput=sync;
- presets.forEach(b=>b.onclick=()=>{area.value=b.dataset.preset!;sync()});
+ const drafts = new Map<HTMLButtonElement,string>();
+ let current = presets[0];
+ presets.forEach(b=>b.onclick=()=>{
+   drafts.set(current,area.value);
+   current=b;
+   area.value=drafts.get(b) ?? b.dataset.preset!;
+   sync();
+ });
  copy.onclick=async()=>{try{await navigator.clipboard.writeText(area.value);status.textContent=copy.dataset.ok!}catch{area.select();status.textContent=copy.dataset.fail!}};
 }
 </script>

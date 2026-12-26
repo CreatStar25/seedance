@@ -56,7 +56,19 @@ cleanPath = cleanPath.replace(/\/\/+/g, '/');
       <span class="text-2xl font-black tracking-tighter text-gray-900">Seed<span class="text-yellow-500">ance</span></span>
     </a>
 
-    <nav class="hidden md:flex items-center gap-8">
+    {lang === 'id' && (
+      <details class="lg:hidden">
+        <summary class="cursor-pointer rounded-lg bg-amber-100 px-3 py-3 text-sm font-bold">Menu</summary>
+        <nav aria-label="Navigasi utama" class="absolute inset-x-3 top-full grid max-h-[70vh] overflow-y-auto rounded-xl bg-white p-3 shadow-xl">
+          <a class="p-3 font-semibold" href="/id/">{t.nav.home}</a>
+          <a class="p-3 font-semibold" href="/id/tools/image-to-video/">{t.nav.image_to_video}</a>
+          {toolLinks.filter(item => item.slug !== 'image-to-video').map(item => <a class="p-3" href={item.href}>{item.label}</a>)}
+          <a class="p-3 font-semibold" href="/id/guide/">{t.nav.guide}</a>
+          <a class="p-3 font-semibold" href="/id/blog/">{t.nav.blog}</a>
+        </nav>
+      </details>
+    )}
+    <nav class:list={['hidden items-center gap-8',lang === 'id' ? 'lg:flex' : 'md:flex']}>
       <a href={lang === 'en' ? '/' : `/${lang}/`} class="text-base lg:text-lg font-bold text-gray-700 hover:text-yellow-600 transition-colors">
         {t.nav.home}
       </a>
@@ -91,12 +103,13 @@ cleanPath = cleanPath.replace(/\/\/+/g, '/');
       
       <div class="relative group">
         <button class="flex items-center gap-2 text-base font-bold text-gray-700 hover:text-black py-2 px-3 rounded-lg hover:bg-gray-100 transition-colors">
-          <span>{languages[lang as keyof typeof languages]}</span>
+          <span class:list={{'hidden sm:inline': lang === 'id'}}>{languages[lang as keyof typeof languages]}</span>
+          {lang === 'id' && <span class="sm:hidden" aria-label="Bahasa Indonesia">ID</span>}
           <svg class="w-4 h-4 text-gray-400 group-hover:rotate-180 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
         </button>
         
-        <div class="absolute right-0 mt-2 w-[600px] bg-white border border-gray-100 rounded-2xl shadow-2xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 transform origin-top-right scale-95 group-hover:scale-100 z-50 p-4">
-          <div class="grid grid-cols-3 gap-2">
+        <div class="absolute right-0 mt-2 w-[600px] max-w-[calc(100vw-3rem)] max-h-[70vh] overflow-y-auto bg-white border border-gray-100 rounded-2xl shadow-2xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 transform origin-top-right scale-95 group-hover:scale-100 z-50 p-4">
+          <div class="grid grid-cols-2 sm:grid-cols-3 gap-2">
             {Object.entries(languages).map(([code, name]) => {
               // 构建目标链接 - 完全重写逻辑，保证不会叠加语言前缀
               const isRoot = cleanPath === '' || cleanPath === '/';
