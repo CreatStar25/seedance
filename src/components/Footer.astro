@@ -91,12 +91,12 @@ function pickLinks(collection: 'guide' | 'blog', entries: typeof allGuides | typ
 
 const guideLinks = [
   { label: h.allGuides, href: `${prefix}/guide/` },
-  ...pickLinks('guide', allGuides, featuredGuideSlugs),
+  ...pickLinks('guide', allGuides, featuredGuideSlugs).slice(0, 3),
 ];
 
 const blogLinks = [
   { label: h.allBlogs, href: `${prefix}/blog/` },
-  ...pickLinks('blog', allBlogs, featuredBlogSlugs),
+  ...pickLinks('blog', allBlogs, featuredBlogSlugs).slice(0, 1),
 ];
 
 const pathname = Astro.url.pathname;
@@ -145,7 +145,6 @@ const columns = [
   {
     title: companyI18n.title ?? h.company,
     links: [
-      { label: (t.nav?.home as string) || 'Home', href: homeHref },
       ...legalLinks,
     ],
   },
