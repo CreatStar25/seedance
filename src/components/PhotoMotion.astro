@@ -1,5 +1,23 @@
 ---
 const copy = {
+ th: [
+   'เปลี่ยนภาพนิ่งเป็นวิดีโอ', 'เลือกรูปเพื่อดูตัวอย่าง', 'ไอน้ำ', 'เลื่อนกล้อง', 'แสงเงา',
+   'ล็อกกล้องให้นิ่ง ไอน้ำบาง ๆ ลอยขึ้นจากกาแฟแล้วค่อย ๆ จางไป แก้วและฉากหลังอยู่กับที่',
+   'ค่อย ๆ เลื่อนกล้องเข้าใกล้แก้วกาแฟ หยุดก่อนที่ขอบแก้วจะหลุดจากเฟรม รักษารูปทรงของแก้วไว้',
+   'กล้องอยู่นิ่ง เงาใบไม้ค่อย ๆ เคลื่อนผ่านโต๊ะ แก้วกาแฟอยู่ตำแหน่งเดิมตลอดทั้งคลิป',
+   'แก้ไขพรอมต์', 'คัดลอกพรอมต์', 'คัดลอกแล้ว นำไปวางในสตูดิโอได้เลย',
+   'รูปตัวอย่างอยู่ในอุปกรณ์ของคุณเท่านั้น เมื่อเปิดสตูดิโอ ให้อัปโหลดรูปต้นฉบับและวางพรอมต์ เลือกระยะเวลาคลิปแล้วตรวจสอบเครดิตก่อนสร้างวิดีโอ',
+   'เลือกรูป JPG, PNG หรือ WebP ขนาดไม่เกิน 10 MB', 'ลบรูป', 'โปรดคัดลอกข้อความที่เลือกไว้ด้วยตนเอง'
+ ],
+ vi: [
+   'So sánh chuyển động máy quay', 'Chọn ảnh sản phẩm để xem trước', 'Máy cố định', 'Máy tiến gần', 'Máy trượt ngang',
+   'Giữ máy cố định. Chai đứng yên giữa khung hình, nhãn hướng thẳng về phía máy. Ánh sáng không đổi.',
+   'Máy tiến chậm về phía chai. Chai đứng yên giữa khung hình, nhãn hướng thẳng về phía máy. Ánh sáng không đổi.',
+   'Máy trượt nhẹ sang phải. Chai đứng yên trên bàn. Giữ nguyên chữ trên nhãn và ánh sáng.',
+   'Mô tả chuyển động', 'Sao chép mô tả', 'Đã sao chép. Hãy dán vào trình tạo video.',
+   'Ảnh xem trước chỉ lưu trên thiết bị này. Trong trình tạo video, tải lại ảnh gốc và dán mô tả. Giữ nguyên thời lượng cho cả hai lần thử và kiểm tra chi phí trước mỗi lần tạo.',
+   'Chọn ảnh JPG, PNG hoặc WebP tối đa 10 MB.', 'Xóa ảnh', 'Hãy sao chép thủ công phần văn bản đã chọn.'
+ ],
  id: [
    'Ubah foto menjadi video', 'Pilih foto untuk pratinjau', 'Potret', 'Wisata', 'Iklan produk',
    'Kamera diam. Subjek berkedip sekali lalu tersenyum tipis. Pertahankan bentuk wajah dan arah cahaya.',
@@ -13,21 +31,28 @@ const copy = {
  ru: ['Оживить фото','Выбрать фото','Портрет','Пейзаж','Товар','Сохрани черты лица. Человек моргает и слегка улыбается. Камера неподвижна.','Плавное движение к горизонту. Облака медленно плывут, линия горизонта неподвижна.','Камера слегка огибает товар справа. Сохрани форму и надписи.','Описание движения','Скопировать описание','Скопировано','Предпросмотр остаётся на устройстве. В студии загрузите оригинал и вставьте описание. Перед запуском проверьте стоимость.','Выберите JPG, PNG или WebP до 10 МБ.','Убрать фото','Выделите и скопируйте текст вручную.'],
  es: ['Animar una foto','Elegir foto','Retrato','Paisaje','Producto','Mantén los rasgos del rostro. Un parpadeo suave y una ligera sonrisa. Cámara fija.','Avanza lentamente hacia el horizonte. Las nubes se desplazan sin alterar la línea del horizonte.','Gira la cámara ligeramente hacia la derecha. Conserva la forma y las letras del producto.','Descripción del movimiento','Copiar descripción','Copiado','La vista previa se queda en tu dispositivo. Sube el original y pega la descripción en el estudio. Revisa el precio antes de generar.','Elige un archivo JPG, PNG o WebP de hasta 10 MB.','Quitar foto','Selecciona y copia el texto manualmente.'],
 };
-const t = copy[Astro.props.lang as keyof typeof copy];
+const base = copy[Astro.props.lang as keyof typeof copy];
+const t = Astro.props.coffee ? [
+  'Prueba con una taza de café', base[1], 'Vapor', 'Acercamiento', 'Luz',
+  'Conserva la taza y el fondo de @image1. La cámara permanece fija. Solo se mueve el vapor, que sube lentamente y se disipa. La taza no gira ni cambia de forma.',
+  'La cámara se acerca lentamente a la taza de @image1. Mantén el asa y el borde dentro del encuadre.',
+  'Mantén la cámara fija. La sombra de una hoja se desplaza por la mesa sin cubrir la taza de @image1.',
+  ...base.slice(8)
+] : base;
 ---
-{t && <div class="motion-box" data-motion>
+{t && <div id="motion-practice" tabindex="-1" class="motion-box" data-motion>
  <h3>{t[0]}</h3>
- <label>{t[1]}<input type="file" accept="image/jpeg,image/png,image/webp" /></label>
+ <label>{t[1]}<input name="preview" type="file" accept="image/jpeg,image/png,image/webp" /></label>
  <img hidden alt={t[1]} />
  <button hidden type="button" data-remove>{t[13]}</button>
  <div class="choices">{t.slice(2,5).map((label,i)=><button type="button" data-preset={t[i+5]} aria-pressed={i===0}>{label}</button>)}</div>
- <label>{t[8]}<textarea rows="4" maxlength="600">{t[5]}</textarea></label>
+ <label>{t[8]}<textarea name="motion" rows="4" maxlength="600">{t[5]}</textarea></label>
  <button type="button" data-copy data-ok={t[10]} data-fail={t[14]}>{t[9]}</button>
  <div role="status" data-invalid={t[12]}></div>
  <p>{t[11]}</p>
 </div>}
 <style>
-.motion-box{padding:1.1rem;border-radius:1.2rem;background:#fffbeb;border:1px solid #fde68a;margin-bottom:1rem;color:#292524;overflow-wrap:anywhere}
+.motion-box{scroll-margin-top:7rem;padding:1.1rem;border-radius:1.2rem;background:#fffbeb;border:1px solid #fde68a;margin-bottom:1rem;color:#292524;overflow-wrap:anywhere}
 h3{font-size:1.45rem;font-weight:800}label{display:block;font-weight:650;margin:12px 0}
 input,textarea{display:block;min-width:0;max-width:100%;width:100%;font:inherit;font-weight:400;padding:10px;background:white;border:1px solid #d6d3d1;border-radius:12px;margin-top:6px}
 .choices{display:flex;gap:6px;flex-wrap:wrap}button{min-height:44px;padding:8px 13px;border-radius:12px;background:white;border:1px solid #d6d3d1}

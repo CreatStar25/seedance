@@ -813,7 +813,7 @@ const overlays: Record<string, LocaleOverlay> = {
       { q: 'Что такое Seedance 2.5 от ByteDance?', a: 'Seedance 2.5 — флагманская мультимодальная модель генерации видео и звука от ByteDance: ролики до 30 секунд в нативном 1080p, до 50 референсов и точечное редактирование.' },
       { q: 'Чем Seedance 2.5 отличается от Seedance 2.0?', a: 'Увеличена длина кадра с 15 до 30 секунд, расширен лимит референсов с 12 до 50 (30 фото, 10 видео, 10 аудио), добавлены локальное редактирование и бесшовное продление клипов.' },
       { q: 'Как выбрать между Seedance 2.5 Pro, Flash и Lite?', a: '2.5 Pro — для финального рендера 1080p/4K и 50 референсов; Flash (в 2 раза быстрее, 480p/720p, до 20 референсов) — для раскадровки; Lite — для бюджетных массовых черновиков.' },
-      { q: 'Можно ли попробовать Seedance 2.5 бесплатно онлайн?', a: 'Да, нажмите кнопку запуска на странице, чтобы открыть веб-студию Seedance 2.5 без локальной установки.' },
+      { q: 'Можно ли попробовать Seedance 2.5 бесплатно онлайн?', a: 'Здесь можно бесплатно подготовить описание движения. После входа в студию проверьте баланс и стоимость выбранной длительности. Для генерации могут понадобиться платные кредиты.' },
     ],
   },
   th: {
@@ -846,7 +846,7 @@ const overlays: Record<string, LocaleOverlay> = {
       { q: 'Seedance 2.5 ของ ByteDance คืออะไร?', a: 'Seedance 2.5 คือโมเดลสร้างวิดีโอพร้อมเสียงรุ่นเรือธงจาก ByteDance ที่สร้างคลิปต่อเนื่องได้นานสุด 30 วินาทีที่ 1080p และรองรับไฟล์อ้างอิงสูงสุด 50 ไฟล์' },
       { q: 'Seedance 2.5 ต่างจาก 2.0 อย่างไร?', a: 'เพิ่มความยาวจาก 15 เป็น 30 วินาที เพิ่มไฟล์อ้างอิงจาก 12 เป็น 50 ไฟล์ พร้อมฟีเจอร์แก้ไขเฉพาะจุด (Edit) และต่อความยาวคลิป (Extend)' },
       { q: 'เลือกใช้ 2.5 Pro, Flash และ Lite ต่างกันอย่างไร?', a: 'Pro เหมาะกับงานไฟนอล 1080p/4K และ 50 ไฟล์อ้างอิง; Flash เร็วกว่า ~2 เท่าที่ 480p/720p สำหรับทำสตอรี่บอร์ด; Lite ประหยัดงบสำหรับร่างคลิปจำนวนมาก' },
-      { q: 'ทดลองใช้ Seedance 2.5 ออนไลน์ฟรีได้ไหม?', a: 'ได้ กดปุ่มสร้างบนหน้านี้เพื่อเปิดใช้งาน Seedance 2.5 ผ่านเว็บทันทีโดยไม่ต้องติดตั้งโปรแกรม' },
+      { q: 'ทดลองใช้ Seedance 2.5 ออนไลน์ฟรีได้ไหม?', a: 'เตรียมพรอมต์ในหน้านี้ได้ฟรี หลังเข้าสู่ระบบ ให้เลือกรุ่นและความยาวคลิป แล้วเทียบเครดิตที่ต้องใช้กับยอดคงเหลือก่อนยืนยัน อาจต้องซื้อเครดิตเพิ่ม' },
     ],
   },
   vi: {
@@ -879,7 +879,7 @@ const overlays: Record<string, LocaleOverlay> = {
       { q: 'Seedance 2.5 của ByteDance là gì?', a: 'Seedance 2.5 là mô hình tạo video kèm âm thanh đa phương thức hàng đầu của ByteDance, hỗ trợ clip liền mạch tới 30 giây 1080p gốc và tối đa 50 tệp tham chiếu.' },
       { q: 'Seedance 2.5 khác gì Seedance 2.0?', a: 'Tăng gấp đôi thời lượng từ 15 giây lên 30 giây, nâng giới hạn tham chiếu từ 12 lên 50 tệp, bổ sung chỉnh sửa cục bộ (Edit) và nối dài clip mượt mà (Extend).' },
       { q: 'Nên chọn Seedance 2.5 Pro, Flash hay Lite?', a: 'Dùng 2.5 Pro cho thành phẩm 1080p/4K và 50 tham chiếu; Flash (nhanh gấp ~2 lần, 480p/720p) cho phác thảo storyboard; Lite để tạo hàng loạt tiết kiệm chi phí.' },
-      { q: 'Có thể dùng thử Seedance 2.5 miễn phí online không?', a: 'Có, bạn có thể nhấn nút Tạo trên trang để mở trực tiếp không gian web Seedance 2.5 mà không cần cấu hình GPU cục bộ.' },
+      { q: 'Có thể dùng thử Seedance 2.5 miễn phí online không?', a: 'Bạn có thể soạn mô tả chuyển động miễn phí tại đây. Sau khi đăng nhập, hãy kiểm tra số dư và chi phí cho từng lần tạo. Bạn có thể cần mua thêm tín dụng.' },
     ],
   },
   ko: {
@@ -1176,7 +1176,7 @@ const overlays: Record<string, LocaleOverlay> = {
       { q: 'Apa itu Seedance 2.5 dari ByteDance?', a: 'Model AI audio-video multimodal unggulan ByteDance dengan durasi hingga 30s 1080p, 50 referensi, serta edit lokal.' },
       { q: 'Apa perbedaan Seedance 2.5 dan 2.0?', a: 'Durasi naik dua kali lipat dari 15s ke 30s, batas referensi naik dari 12 ke 50 aset, plus fitur Edit dan Extend.' },
       { q: 'Bagaimana memilih antara 2.5 Pro, Flash, dan Lite?', a: 'Pro untuk master 1080p/4K, Flash (2× lebih cepat) untuk storyboard, dan Lite untuk draf hemat biaya.' },
-      { q: 'Bisakah mencoba Seedance 2.5 gratis online?', a: 'Ya, buka langsung studio web Seedance 2.5 di browser tanpa perlu unduh atau GPU lokal.' },
+      { q: 'Bisakah mencoba Seedance 2.5 gratis online?', a: 'Menyusun dan menyalin naskah 30 detik di sini gratis. Setelah masuk ke studio, cek saldo, durasi yang tersedia, dan biaya tiap klip. Kamu mungkin perlu membeli kredit untuk membuat video.' },
     ],
   },
   ms: {

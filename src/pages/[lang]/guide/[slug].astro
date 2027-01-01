@@ -8,6 +8,7 @@ import { loadTranslations } from '../../../i18n/loadTranslations';
 import { toBcp47Lang } from '../../../i18n/locales';
 import { localesForContentSlug } from '../../../i18n/hreflangLocales';
 import GuideArticleShell from '../../../components/guide/GuideArticleShell.astro';
+import PhotoMotion from '../../../components/PhotoMotion.astro';
 import RelatedContent from '../../../components/RelatedContent.astro';
 import { contentRobots } from '../../../utils/contentQuality';
 import { getRelatedContent } from '../../../utils/internalLinks';
@@ -114,6 +115,13 @@ const seoTitle =
         currentSlug={currentSlug!}
         appUrl={appUrl}
       >
+        {lang === 'es' && currentSlug === 'seedance-2-0-usage-manual' && (
+          <div class="not-prose mb-8">
+            <h2 class="mb-3 text-xl font-bold">Anima una foto paso a paso</h2>
+            <PhotoMotion lang="es" coffee />
+            <a href={buildAppUrl('es', {pageType:'guide_detail', placement:'coffee_motion'})} data-cta-placement="coffee_motion" target="_blank" rel="noopener noreferrer" class="inline-flex min-h-12 items-center rounded-full bg-black px-5 py-3 font-semibold text-white">Abrir el estudio de Seedance 2.5</a>
+          </div>
+        )}
         <Content />
         <RelatedContent
           slot="related"

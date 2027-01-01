@@ -1,5 +1,6 @@
 ---
-title: "Manual de uso de Seedance 2.0"
+title: "Manual de uso de Seedance 2.0: cómo animar una foto"
+lastModified: "2027-01-01"
 description: "Aprende a animar una foto con Seedance 2.0, asignar una función a cada referencia y corregir movimientos de cámara con un ejemplo paso a paso."
 pubDate: "2026-03-15"
 heroImage: "https://img.seedance22.com/aiweb/seedance-5.mp4"
@@ -16,6 +17,10 @@ heroImage: "https://img.seedance22.com/aiweb/seedance-5.mp4"
 Si la cámara se acerca, elimina primero las instrucciones de zoom. Si la taza se deforma, quita las demás referencias y prueba de nuevo con la foto original. Cambia una sola indicación por intento para identificar qué funcionó.
 
 Para añadir movimiento de cámara, sustituye «La cámara permanece fija» por «La cámara se acerca lentamente a la taza». Consulta la [guía de prompts de Seedance 2.0](/es/guide/seedance-2-0-prompt-manual/) para combinar movimientos.
+
+[Elige un movimiento y edita el ejemplo con tu foto como referencia](/es/#motion-practice). En el estudio, adjunta la imagen antes de enviar el texto.
+
+¿Ya tienes un vídeo y solo quieres alargar el plano? La referencia fotográfica de este ejercicio sirve para crear una toma nueva. Para conservar el final de un clip existente, consulta la [guía de edición y extensión de Seedance 2.5](/es/guide/seedance-2-5-video-edit-and-extend-tutorial/). Comprueba la versión, la duración y el coste antes de generar.
 
 ## 1. Novedades: capacidad de referencia
 

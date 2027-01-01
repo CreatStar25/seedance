@@ -1,7 +1,7 @@
 {
   "seo": {
-    "title": "Seedance 2.5 Generator Video AI | Gratis & Panduan",
-    "description": "Buat video AI sinematik dari teks, gambar, dan audio dengan Seedance 2.5 & 2.0. Coba gratis, panduan prompt multimodal, kontrol kamera, dan tutorial Indonesia.",
+    "title": "Buat video AI 30 detik dengan Seedance 2.5 | Susun naskah gratis",
+    "description": "Susun naskah video produk 30 detik secara gratis. Edit tiga adegan, salin naskah, lalu cek batas durasi dan biaya pembuatan video di studio.",
     "keywords": "Seedance, Seedance 2.0, AI video, AI video generator, text to video, image to video, multimodal AI"
   },
   "nav": {
@@ -11,7 +11,7 @@
     "text_to_video": "Teks ke Video",
     "image_to_video": "Gambar ke Video",
     "api": "API",
-    "cta": "Coba Gratis"
+    "cta": "Buka studio"
   },
   "guide": {
     "title": "Panduan Seedance",
@@ -80,10 +80,11 @@
     }
   },
   "hero": {
-    "title": "Kontrol Tingkat Sutradara dengan",
+    "practice": "Edit naskah 30 detik gratis",
+    "title": "Buat video AI 30 detik dengan",
     "highlight": "Seedance 2.0",
-    "subtitle": "Arsitektur pembuatan multimoda terpadu. Buat video sinematik dari teks, gambar, dan audio dengan kontrol dan realisme yang belum pernah ada sebelumnya.",
-    "button": "Mulai Membuat",
+    "subtitle": "Susun naskah tiga adegan secara gratis. Untuk membuat videonya, cek durasi dan biaya di studio. Jika perlu, gabungkan beberapa klip di editor.",
+    "button": "Buka studio",
     "users": "Dipercaya oleh Studio Terkemuka",
     "badge": "🚀 Rilis Baru: Seedance 2.0"
   },

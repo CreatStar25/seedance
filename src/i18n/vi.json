@@ -1,7 +1,7 @@
 {
   "seo": {
-    "title": "Seedance 2.5 Tạo Video AI | Dùng Thử Miễn Phí & Hướng Dẫn",
-    "description": "Tạo video AI chuẩn điện ảnh từ văn bản, hình ảnh và âm thanh với Seedance 2.5 & 2.0. Dùng thử miễn phí, hướng dẫn viết prompt, điều khiển camera tiếng Việt.",
+    "title": "Tạo video AI từ ảnh với Seedance 2.5 | Thử chuyển động",
+    "description": "So sánh hai cách quay cùng một sản phẩm. Dùng ảnh gốc, thay đổi một chuyển động và kiểm tra độ rõ của nhãn trước khi chọn cảnh.",
     "keywords": "Seedance, Seedance 2.0, AI video, AI video generator, text to video, image to video, multimodal AI"
   },
   "nav": {
@@ -11,7 +11,7 @@
     "text_to_video": "Văn bản sang Video",
     "image_to_video": "Hình ảnh sang Video",
     "api": "API",
-    "cta": "Dùng thử miễn phí"
+    "cta": "Mở phòng sáng tạo"
   },
   "guide": {
     "title": "Hướng dẫn Seedance",
@@ -80,10 +80,11 @@
     }
   },
   "hero": {
-    "title": "Kiểm soát cấp đạo diễn với",
+    "practice": "Thử hai góc máy với cùng một ảnh",
+    "title": "Tạo video từ ảnh với",
     "highlight": "Seedance 2.0",
-    "subtitle": "Kiến trúc tạo đa phương thức hợp nhất. Tạo video điện ảnh từ văn bản, hình ảnh và âm thanh với khả năng kiểm soát và tính chân thực chưa từng có.",
-    "button": "Bắt đầu tạo",
+    "subtitle": "Bạn đang chọn công cụ tạo video AI? Hãy thử cùng một ảnh sản phẩm với hai góc máy. So sánh chữ trên nhãn và hình dáng chai ở khung hình cuối.",
+    "button": "Mở phòng sáng tạo",
     "users": "Được tin cậy bởi các Studio hàng đầu",
     "badge": "🚀 Phát hành mới: Seedance 2.0"
   },
